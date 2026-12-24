@@ -10,13 +10,13 @@ Ana ERP uygulamasının kaynak kodu bu depoda yer almaz.
 2. Bu klasörden uzak depoyu bağlayıp gönderin:
 
 ```bash
-git remote add origin https://github.com/<KULLANICI_VEYA_ORG>/korven-docs.git
+git remote add origin https://github.com/RidvanAkiff/korven-docs.git
 git push -u origin main
 ```
 
 3. Depo ayarlarında **Settings → Pages → Build and deployment → Source** seçeneğini **GitHub Actions** olarak işaretleyin. `.github/workflows/pages.yml` iş akışı siteyi otomatik yayınlar.
 
-Yayın adresi: `https://<KULLANICI_VEYA_ORG>.github.io/korven-docs/`
+Yayın adresi: `https://ridvanakiff.github.io/korven-docs/`
 
 ## İçerik Özeti
 
