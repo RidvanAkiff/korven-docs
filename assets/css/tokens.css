@@ -1,0 +1,95 @@
+:root {
+  --krv-charcoal: #181A1C;
+  --krv-charcoal-2: #202326;
+  --krv-charcoal-surface: #25292D;
+  --krv-charcoal-border: #363C42;
+
+  --krv-pine: #1E4D40;
+  --krv-pine-dark: #163B31;
+  --krv-pine-mid: #2D6A58;
+  --krv-pine-soft: #EBF3F0;
+  --krv-pine-border: #B7D3C9;
+
+  --krv-bronze: #9A6B32;
+  --krv-bronze-dark: #7E5524;
+  --krv-bronze-soft: #F6F0E6;
+  --krv-bronze-border: #D2BA96;
+
+  --krv-alabaster: #F6F5F1;
+  --krv-paper: #FAF9F6;
+  --krv-card: #FFFFFF;
+  --krv-border: #DCD9D0;
+  --krv-border-strong: #C6C1B5;
+
+  --krv-ink: #1C1F22;
+  --krv-ink-muted: #525961;
+  --krv-ink-on-dark: #F2F1EC;
+  --krv-ink-muted-dark: #B6BCC2;
+
+  --krv-success-bg: #E8F3EE;
+  --krv-success-fg: #1B5E49;
+  --krv-warn-bg: #FDF4E3;
+  --krv-warn-fg: #875410;
+  --krv-neutral-bg: #EEEDE8;
+  --krv-neutral-fg: #3B4148;
+
+  --krv-radius-sm: 4px;
+  --krv-radius-md: 6px;
+  --krv-shadow-subtle: 0 1px 2px rgba(24, 26, 28, 0.05);
+  --krv-shadow-modal: 0 20px 50px rgba(24, 26, 28, 0.28), 0 0 0 1px rgba(24, 26, 28, 0.12);
+
+  --krv-font-sans: 'IBM Plex Sans', 'Segoe UI Variable', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --krv-font-mono: 'IBM Plex Mono', 'Cascadia Mono', 'Consolas', monospace;
+  --krv-max-w: 1240px;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm;
+  }
+
+  body * {
+    visibility: hidden;
+  }
+
+  #report-modal,
+  #report-modal * {
+    visibility: visible;
+  }
+
+  #report-modal {
+    position: static !important;
+    display: block !important;
+    inset: auto !important;
+    background: #FFFFFF !important;
+    padding: 0 !important;
+  }
+
+  #report-modal .modal-dialog {
+    position: static !important;
+    max-width: none !important;
+    max-height: none !important;
+    overflow: visible !important;
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+  }
+
+  #report-modal .modal-header-actions,
+  #report-modal .modal-close {
+    display: none !important;
+  }
+
+  #report-modal .modal-body {
+    overflow: visible !important;
+    padding: 0 !important;
+    max-height: none !important;
+  }
+
+  .md-preview {
+    color: #000000 !important;
+    font-size: 10pt !important;
+    line-height: 1.45 !important;
+  }
+}

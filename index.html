@@ -1,0 +1,629 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KORVEN — Kurumsal Kaynak Planlama ve Hibrit İşletme İşletim Sistemi</title>
+  <meta name="description" content="KORVEN v1.0.0 teknik tanıtım, sistem mimarisi, 145 yetenek kataloğu, güvenlik özeti ve indirilebilir kurumsal rapor arşivi." />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/css/tokens.css" />
+  <link rel="stylesheet" href="./assets/css/site.css" />
+</head>
+<body>
+  <a class="sr-only" href="#icerik">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#ust">
+        <img src="./assets/favicon.svg" alt="KORVEN amblemi" width="30" height="30" />
+        <span class="brand-text">
+          <span class="brand-name">KORVEN</span>
+          <span class="brand-sub">Kurumsal İşletme İşletim Sistemi</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Ana gezinme">
+        <a href="#mimari">Mimari</a>
+        <a href="#moduller">Modüller</a>
+        <a href="#katalog">145 Yetenek</a>
+        <a href="#guvenlik">Güvenlik</a>
+        <a href="#ekranlar">Ekranlar</a>
+        <a href="#raporlar">Rapor Arşivi</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm" href="#raporlar">Raporları İndir</a>
+        <button
+          id="mobile-menu-toggle"
+          class="mobile-menu-btn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >Menü</button>
+      </div>
+    </div>
+
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobil gezinme">
+      <a href="#mimari">Mimari</a>
+      <a href="#moduller">Modüller</a>
+      <a href="#katalog">145 Yetenek</a>
+      <a href="#guvenlik">Güvenlik</a>
+      <a href="#ekranlar">Ekranlar</a>
+      <a href="#raporlar">Rapor Arşivi</a>
+    </nav>
+  </header>
+
+  <main id="icerik">
+    <!-- Hero -->
+    <section id="ust" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1 class="hero-title">Türkiye mevzuatına göre inşa edilmiş kurumsal kaynak planlama ve hibrit işletme işletim sistemi.</h1>
+          <p class="hero-lead">
+            KORVEN; genel muhasebe (TDHP), GİB e-Belge, satış ve tedarik, üretim planlama, insan kaynakları, saha cihaz köprüsü ve çift kilitli kiracı izolasyonunu tek PostgreSQL 17 çekirdeğinde birleştirir. Bulut sunucuda, yerel ağda veya hibrit saha kutusu üzerinde aynı şema ile çalışır.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#raporlar">Rapor Arşivine Git</a>
+            <a class="btn btn-secondary" href="#katalog">145 Yeteneği İncele</a>
+          </div>
+
+          <div class="hero-spec-strip" aria-label="Sürüm ve kapsam özeti">
+            <div class="hero-spec-cell">
+              <span class="hero-spec-label">Yayın sürümü</span>
+              <span class="hero-spec-value mono">v1.0.0</span>
+            </div>
+            <div class="hero-spec-cell">
+              <span class="hero-spec-label">Fonksiyonel kapsam</span>
+              <span class="hero-spec-value tnum">145 yetenek / 12 modül</span>
+            </div>
+            <div class="hero-spec-cell">
+              <span class="hero-spec-label">Veritabanı çekirdeği</span>
+              <span class="hero-spec-value tnum">PostgreSQL 17 (161 tablo)</span>
+            </div>
+            <div class="hero-spec-cell">
+              <span class="hero-spec-label">Doğrulama durumu</span>
+              <span class="hero-spec-value tnum">69/69 test / %0 sızıntı</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="preview-frame" aria-label="Canlı uygulama önizlemesi">
+          <div id="hero-tabs" class="preview-tabs" role="tablist" aria-label="Önizleme ekranları"></div>
+          <div class="preview-stage">
+            <img id="hero-preview-img" src="./assets/screenshots/phase1_live_cockpit.jpg" alt="KORVEN Canlı Kokpit ekran görüntüsü" />
+          </div>
+          <div class="preview-caption">
+            <span id="hero-preview-caption"><strong>Kokpit (Faz 1)</strong> Canlı nakit, onay kuyruğu ve genel durum özeti</span>
+            <button id="hero-zoom-btn" class="btn btn-secondary btn-sm" type="button">Büyüt</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Architecture -->
+    <section id="mimari" class="section dark-band drafting-grid">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Sistem mimarisi ve teknik altyapı</h2>
+          <p class="section-desc">
+            İstemci trafiği TLS sonlandırmasından geçerek yalnızca ters vekil arkasındaki uygulamalara ulaşır. Veritabanı, önbellek, kuyruk ve yan servisler dış ağa kapalı özel Docker ağlarında ayrıştırılmıştır.
+          </p>
+        </div>
+
+        <div class="topology-wrap">
+          <svg class="topology-svg" viewBox="0 0 980 280" role="img" aria-label="KORVEN sistem mimarisi katman şeması">
+            <defs>
+              <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M0 1 L10 5 L0 9 z" fill="#C49A62" />
+              </marker>
+            </defs>
+
+            <!-- Connectors -->
+            <line x1="168" y1="90" x2="212" y2="90" stroke="#C49A62" stroke-width="1.6" marker-end="url(#arr)" />
+            <line x1="364" y1="90" x2="408" y2="90" stroke="#C49A62" stroke-width="1.6" marker-end="url(#arr)" />
+            <line x1="576" y1="90" x2="624" y2="90" stroke="#C49A62" stroke-width="1.6" marker-end="url(#arr)" />
+            <line x1="774" y1="90" x2="818" y2="90" stroke="#C49A62" stroke-width="1.6" marker-end="url(#arr)" />
+
+            <!-- Vertical / Lower connections from API -->
+            <line x1="492" y1="134" x2="492" y2="180" stroke="#8CA89E" stroke-width="1.4" marker-end="url(#arr)" />
+            <line x1="492" y1="156" x2="290" y2="156" stroke="#8CA89E" stroke-width="1.4" />
+            <line x1="290" y1="156" x2="290" y2="180" stroke="#8CA89E" stroke-width="1.4" marker-end="url(#arr)" />
+            <line x1="492" y1="156" x2="700" y2="156" stroke="#8CA89E" stroke-width="1.4" />
+            <line x1="700" y1="156" x2="700" y2="180" stroke="#8CA89E" stroke-width="1.4" marker-end="url(#arr)" />
+            <line x1="700" y1="156" x2="892" y2="156" stroke="#8CA89E" stroke-width="1.4" />
+            <line x1="892" y1="156" x2="892" y2="180" stroke="#8CA89E" stroke-width="1.4" marker-end="url(#arr)" />
+
+            <!-- Top Row -->
+            <g>
+              <rect x="20" y="46" width="148" height="88" rx="5" fill="#25292D" stroke="#536067" stroke-width="1.2" />
+              <text x="94" y="76" text-anchor="middle" fill="#D2BA96" font-family="IBM Plex Mono, monospace" font-size="11">EDGE / TLS 1.3</text>
+              <text x="94" y="98" text-anchor="middle" fill="#F2F1EC" font-family="IBM Plex Sans, sans-serif" font-size="14" font-weight="700">Caddy 2</text>
+              <text x="94" y="118" text-anchor="middle" fill="#B6BCC2" font-family="IBM Plex Sans, sans-serif" font-size="11">HSTS, Let's Encrypt</text>
+            </g>
+
+            <g>
+              <rect x="212" y="46" width="152" height="88" rx="5" fill="#25292D" stroke="#536067" stroke-width="1.2" />
+              <text x="288" y="76" text-anchor="middle" fill="#8FD4BC" font-family="IBM Plex Mono, monospace" font-size="11">WEB / SPA</text>
+              <text x="288" y="98" text-anchor="middle" fill="#F2F1EC" font-family="IBM Plex Sans, sans-serif" font-size="14" font-weight="700">Nginx + React 19</text>
+              <text x="288" y="118" text-anchor="middle" fill="#B6BCC2" font-family="IBM Plex Sans, sans-serif" font-size="11">Tekil CSP, PWA, Print</text>
+            </g>
+
+            <g>
+              <rect x="408" y="46" width="168" height="88" rx="5" fill="#1E4D40" stroke="#8FD4BC" stroke-width="1.4" />
+              <text x="492" y="76" text-anchor="middle" fill="#D2E8DF" font-family="IBM Plex Mono, monospace" font-size="11">CORE API</text>
+              <text x="492" y="98" text-anchor="middle" fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-size="14" font-weight="700">NestJS + Fastify</text>
+              <text x="492" y="118" text-anchor="middle" fill="#D2E8DF" font-family="IBM Plex Sans, sans-serif" font-size="11">339 uç nokta, Zod, RBAC</text>
+            </g>
+
+            <g>
+              <rect x="624" y="46" width="150" height="88" rx="5" fill="#25292D" stroke="#536067" stroke-width="1.2" />
+              <text x="699" y="76" text-anchor="middle" fill="#D2BA96" font-family="IBM Plex Mono, monospace" font-size="11">POOLER</text>
+              <text x="699" y="98" text-anchor="middle" fill="#F2F1EC" font-family="IBM Plex Sans, sans-serif" font-size="14" font-weight="700">PgBouncer</text>
+              <text x="699" y="118" text-anchor="middle" fill="#B6BCC2" font-family="IBM Plex Sans, sans-serif" font-size="11">Transaction pool</text>
+            </g>
+
+            <g>
+              <rect x="818" y="46" width="142" height="88" rx="5" fill="#25292D" stroke="#C49A62" stroke-width="1.4" />
+              <text x="889" y="76" text-anchor="middle" fill="#D2BA96" font-family="IBM Plex Mono, monospace" font-size="11">PRIMARY DB</text>
+              <text x="889" y="98" text-anchor="middle" fill="#F2F1EC" font-family="IBM Plex Sans, sans-serif" font-size="14" font-weight="700">PostgreSQL 17</text>
+              <text x="889" y="118" text-anchor="middle" fill="#B6BCC2" font-family="IBM Plex Sans, sans-serif" font-size="11">FORCE RLS, 161 tablo</text>
+            </g>
+
+            <!-- Bottom Row -->
+            <g>
+              <rect x="20" y="180" width="180" height="76" rx="5" fill="#202326" stroke="#3E464D" stroke-width="1.2" />
+              <text x="110" y="208" text-anchor="middle" fill="#8FD4BC" font-family="IBM Plex Mono, monospace" font-size="11">OBSERVABILITY</text>
+              <text x="110" y="229" text-anchor="middle" fill="#F2F1EC" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="600">Prometheus + Alertmanager</text>
+              <text x="110" y="246" text-anchor="middle" fill="#B6BCC2" font-family="IBM Plex Sans, sans-serif" font-size="10.5">Bearer /metrics, JSON log</text>
+            </g>
+
+            <g>
+              <rect x="216" y="180" width="152" height="76" rx="5" fill="#202326" stroke="#3E464D" stroke-width="1.2" />
+              <text x="292" y="208" text-anchor="middle" fill="#D2BA96" font-family="IBM Plex Mono, monospace" font-size="11">CACHE / QUEUE</text>
+              <text x="292" y="229" text-anchor="middle" fill="#F2F1EC" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="600">Valkey + BullMQ</text>
+              <text x="292" y="246" text-anchor="middle" fill="#B6BCC2" font-family="IBM Plex Sans, sans-serif" font-size="10.5">Outbox, kilit, rate-limit</text>
+            </g>
+
+            <g>
+              <rect x="396" y="180" width="192" height="76" rx="5" fill="#202326" stroke="#3E464D" stroke-width="1.2" />
+              <text x="492" y="208" text-anchor="middle" fill="#8FD4BC" font-family="IBM Plex Mono, monospace" font-size="11">ISOLATED SIDECAR</text>
+              <text x="492" y="229" text-anchor="middle" fill="#F2F1EC" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="600">Python 3.13 + FastAPI</text>
+              <text x="492" y="246" text-anchor="middle" fill="#B6BCC2" font-family="IBM Plex Sans, sans-serif" font-size="10.5">Tesseract tur+eng, HMAC</text>
+            </g>
+
+            <g>
+              <rect x="614" y="180" width="172" height="76" rx="5" fill="#202326" stroke="#3E464D" stroke-width="1.2" />
+              <text x="700" y="208" text-anchor="middle" fill="#D2BA96" font-family="IBM Plex Mono, monospace" font-size="11">LEGACY BRIDGE</text>
+              <text x="700" y="229" text-anchor="middle" fill="#F2F1EC" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="600">MSSQL Göç Köprüsü</text>
+              <text x="700" y="246" text-anchor="middle" fill="#B6BCC2" font-family="IBM Plex Sans, sans-serif" font-size="10.5">Logo, Mikro, Netsis</text>
+            </g>
+
+            <g>
+              <rect x="810" y="180" width="150" height="76" rx="5" fill="#202326" stroke="#3E464D" stroke-width="1.2" />
+              <text x="885" y="208" text-anchor="middle" fill="#8FD4BC" font-family="IBM Plex Mono, monospace" font-size="11">EDGE / OT</text>
+              <text x="885" y="229" text-anchor="middle" fill="#F2F1EC" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="600">Kutu S / M / L-AI</text>
+              <text x="885" y="246" text-anchor="middle" fill="#B6BCC2" font-family="IBM Plex Sans, sans-serif" font-size="10.5">fTPM 2.0, delta senkron</text>
+            </g>
+
+            <line x1="200" y1="218" x2="216" y2="218" stroke="#536067" stroke-width="1.2" stroke-dasharray="3 3" />
+          </svg>
+        </div>
+
+        <div class="arch-table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Katman</th>
+                <th>Teknoloji Yığını</th>
+                <th>Sorumluluk ve Güvenlik Sınırı</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Veritabanı ve Havuz</strong></td>
+                <td class="mono">PostgreSQL 17, PgBouncer, Drizzle ORM</td>
+                <td class="muted-cell">161 tablo (bölümler dahil), 17 checksum doğrulamalı migrasyon, tüm kiracı tablolarında ENABLE + FORCE RLS, <code>SET LOCAL app.tenant_id</code>, WAL arşivleme ve <code>pg_stat_statements</code>.</td>
+              </tr>
+              <tr>
+                <td><strong>Uygulama Sunucusu</strong></td>
+                <td class="mono">Node 22, NestJS, Fastify, Zod</td>
+                <td class="muted-cell">339 istemci-bağlı uç nokta, fail-closed lisans ve rol muhafızları, Maker-Checker onay motoru, SSRF DNS IP-pinning ve küresel hız sınırlama.</td>
+              </tr>
+              <tr>
+                <td><strong>Ön Yüz Arayüzü</strong></td>
+                <td class="mono">React 19, TypeScript, Vite, Tailwind CSS</td>
+                <td class="muted-cell">Kod bölmeli (sourcemap kapalı) SPA, çift yönlü hash yönlendirme, tam ARIA etiketleme, <code>ErrorBoundary</code>, A4 yazdırma CSS'i ve PWA manifesti.</td>
+              </tr>
+              <tr>
+                <td><strong>Olay Kuyruğu ve Önbellek</strong></td>
+                <td class="mono">Valkey, BullMQ</td>
+                <td class="muted-cell">Transactional Outbox işçisi (3 deneme + dead-letter kurtarma), kalıcı brute-force kilidi, dağıtık lisans sürüm anahtarı ve tek kullanımlık Step-Up biletleri.</td>
+              </tr>
+              <tr>
+                <td><strong>İzole Analiz ve OCR Servisi</strong></td>
+                <td class="mono">Python 3.13, FastAPI, Tesseract (tur+eng), pypdf</td>
+                <td class="muted-cell">Method+path HMAC doğrulamalı ve Valkey replay korumalı yan servis; PII maskeleme, Türkçe Unicode prompt-injection taraması ve gerçek görsel/PDF OCR.</td>
+              </tr>
+              <tr>
+                <td><strong>Gözlemlenebilirlik ve DR</strong></td>
+                <td class="mono">Prometheus, Alertmanager, Caddy 2, S3 Object-Lock</td>
+                <td class="muted-cell">Bearer korumalı <code>/metrics</code>, JSON log redaksiyonu, günlük mantıksal dump + fiziksel <code>pg_basebackup</code> ve ACL doğrulamalı geri yükleme tatbikatı.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="metrics-strip">
+          <div class="metric-box">
+            <div class="metric-num mono tnum">625,3 req/sn</div>
+            <div class="metric-label">Çok kiracılı yük testi (64 eşzamanlı, 3000 istek)</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-num mono tnum">339 / 339</div>
+            <div class="metric-label">Arayüze bağlı API metodu (0 kullanılmayan)</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-num mono tnum">161 tablo</div>
+            <div class="metric-label">PITR geri yükleme tatbikatı ve audit DELETE=false</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-num mono tnum">69 / 69 test</div>
+            <div class="metric-label">Shared, DB RLS, API ve Python yan servis testleri</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modules, Suites, Roles -->
+    <section id="moduller" class="section section-paper">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">12 modül, 8 ticari paket ve 7 kurumsal rol</h2>
+          <p class="section-desc">
+            Uygulama çekirdeği üç teslimat fazında (56 Faz 1, 66 Faz 2, 23 Faz 3) kurgulanmıştır. İşletmeler veri taşımadan yalnızca imzalı lisans manifestosunu güncelleyerek büyür.
+          </p>
+        </div>
+
+        <div class="module-explorer">
+          <div id="module-list" class="module-list" role="tablist" aria-label="KORVEN modülleri"></div>
+          <div id="module-detail" class="module-detail" role="tabpanel" aria-live="polite"></div>
+        </div>
+
+        <h3 class="subsection-title">EK-1A Ticari paket yapısı (P1–P8)</h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Kod</th>
+                <th>Paket Adı</th>
+                <th>Faz Kapısı</th>
+                <th>Kapsam Özeti</th>
+              </tr>
+            </thead>
+            <tbody id="suites-tbody"></tbody>
+          </table>
+        </div>
+
+        <h3 class="subsection-title">Kurumsal roller ve koltuk çarpanları</h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Rol</th>
+                <th>Fiyatlandırma Çarpanı</th>
+                <th>Erişim Alanı</th>
+                <th>Sorumluluk Kapsamı</th>
+              </tr>
+            </thead>
+            <tbody id="roles-tbody"></tbody>
+          </table>
+        </div>
+
+        <h3 class="subsection-title">4 kademeli olgunluk profili (veri taşımadan ölçeklenme)</h3>
+        <div class="maturity-grid">
+          <div class="maturity-box">
+            <h4>Başlangıç</h4>
+            <span>1–15 çalışan</span>
+            <p>Rehberli sade ekranlar, temel cari, teklif, e-Belge, kasa/banka ve hızlı göç araçları.</p>
+          </div>
+          <div class="maturity-box">
+            <h4>KOBİ</h4>
+            <span>16–75 çalışan</span>
+            <p>Çoklu depo, onay kuralları, TDHP muhasebe, SMMM çalışma alanı ve e-ticaret entegrasyonu.</p>
+          </div>
+          <div class="maturity-box">
+            <h4>Orta Ölçek</h4>
+            <span>76–500 çalışan</span>
+            <p>MRP ve maliyet sapması, bütçe/hazine, EDYS/KEP, vardiya/PDKS ve şube bazlı yetkilendirme.</p>
+          </div>
+          <div class="maturity-box">
+            <h4>Kurumsal / Holding</h4>
+            <span>500+ çalışan</span>
+            <p>Çoklu tüzel kişilik konsolidasyonu, VUK+IFRS, BYOK/CMEK, SIEM, Geo-DR ve saha kutu filosu.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 15 Guarantees & 145 Capabilities Catalog -->
+    <section id="katalog" class="section section-white">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">15 Bölüm 0 garantisi ve 145 tekil yetenek kataloğu</h2>
+          <p class="section-desc">
+            Aşağıdaki liste doğrudan KORVEN ortak kataloğundan (<code>catalog.data.ts</code>) üretilmiştir. Tüm yetenekler faz kapısı, bağımlılık kuralı ve lisanslama biçimiyle birlikte filtrelenebilir.
+          </p>
+        </div>
+
+        <div class="tab-bar" role="tablist" aria-label="Katalog görünümleri">
+          <button id="cat-tab-b0" class="tab-btn" type="button" role="tab" aria-selected="true" aria-controls="cat-panel-b0">15 Bölüm 0 Sabit Garantisi</button>
+          <button id="cat-tab-145" class="tab-btn" type="button" role="tab" aria-selected="false" aria-controls="cat-panel-145">145 Tekil Yetenek (EK-1B)</button>
+        </div>
+
+        <div id="cat-panel-b0" role="tabpanel" aria-labelledby="cat-tab-b0">
+          <div id="b0-grid" class="b0-grid"></div>
+        </div>
+
+        <div id="cat-panel-145" role="tabpanel" aria-labelledby="cat-tab-145" hidden>
+          <div class="catalog-toolbar">
+            <input
+              id="cap-search"
+              class="input-ctrl"
+              type="search"
+              aria-label="Yetenek kodu, başlık veya açıklama ara"
+              placeholder="Kod veya anahtar kelime ara (ör. 03.01, e-Defter, FIFO)"
+            />
+            <select id="cap-domain" class="select-ctrl" aria-label="Alan filtresi">
+              <option value="ALL">Tüm alanlar (13 alan)</option>
+            </select>
+            <div class="filter-group" role="group" aria-label="Faz filtresi">
+              <button class="filter-btn is-active" type="button" data-phase="ALL">Tümü (145)</button>
+              <button class="filter-btn" type="button" data-phase="Faz 1">Faz 1 (56)</button>
+              <button class="filter-btn" type="button" data-phase="Faz 2">Faz 2 (66)</button>
+              <button class="filter-btn" type="button" data-phase="Faz 3">Faz 3 (23)</button>
+            </div>
+          </div>
+          <div id="cap-count" class="catalog-count tnum">145 yetenek gösteriliyor.</div>
+          <div class="table-wrap catalog-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Kod</th>
+                  <th>Yetenek ve Açıklama</th>
+                  <th>Faz</th>
+                  <th>Bağımlılık</th>
+                  <th>Lisans Modeli</th>
+                </tr>
+              </thead>
+              <tbody id="cap-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Security & Compliance -->
+    <section id="guvenlik" class="section section-paper">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Güvenlik, kriptografi, 6698 KVKK ve Türkiye mevzuatı</h2>
+          <p class="section-desc">
+            Güvenlik kontrolleri sonradan eklenmiş ayarlar değil, veritabanı politikaları, tip doğrulaması ve kriptografik imza doğrulamasıyla zorlanan çekirdek kurallardır.
+          </p>
+        </div>
+
+        <div class="security-grid">
+          <article class="sec-panel">
+            <h3>Çift kilitli kiracı izolasyonu</h3>
+            <ul class="sec-list">
+              <li><strong>PostgreSQL FORCE RLS:</strong> Tüm kiracı tablolarında <code>app.tenant_id</code> zorunlu satır düzeyi güvenlik; <code>public_lead_inquiries</code> dahil dış yazma kanalları kilitli.</li>
+              <li><strong>PgBouncer Transaction Pooling:</strong> Her işlem içinde kapsamlı <code>SET LOCAL</code> oturum değişkeni; bağlantı havuzundan kiracı sızıntısı engellenir.</li>
+              <li><strong>Otomatik negatif test:</strong> 50 eşzamanlı bağlantıda IDOR/BOLA çapraz kiracı sızıntı testi (<code>%0</code> sızıntı) CI aşamasında koşar.</li>
+              <li><strong>Rol bazlı kapsam:</strong> <code>CapabilityGuard</code> metadata eksikliğinde <code>fail-closed</code> (<code>403</code>) döner; <code>MAVI_YAKA_SAHA</code> ve <code>CALISAN_SELF_SERVIS</code> yalnızca izinli alanları görür.</li>
+            </ul>
+          </article>
+
+          <article class="sec-panel">
+            <h3>Kimlik doğrulama ve kriptografi</h3>
+            <ul class="sec-list">
+              <li><strong>Ed25519 lisans manifestosu:</strong> Özel anahtar üretim sunucusuna konmaz; sunucu yalnızca açık anahtarla imza ve SHA-256 doğrulaması yapar.</li>
+              <li><strong>TOTP 2FA ve Passkey (WebAuthn):</strong> Replay korumalı RFC-6238 TOTP, yedek kodlar, donanım/cihaz Passkey ve tek kullanımlık Step-Up doğrulama biletleri.</li>
+              <li><strong>Refresh token aile rotasyonu:</strong> Cookie-only <code>refreshToken</code>, çalınma tespitinde tüm oturum ailesinin iptali ve tek tıkla Acil Panik Kilidi (B0.03).</li>
+              <li><strong>Kiracı DEK ve BYOK/CMEK:</strong> TCKN, IBAN ve özel nitelikli verilerde AES-256-GCM + kör indeks; Azure Key Vault, GCP KMS ve Vault Transit kancaları.</li>
+            </ul>
+          </article>
+
+          <article class="sec-panel">
+            <h3>Değiştirilemez denetim ve yedekleme (PITR/WORM)</h3>
+            <ul class="sec-list">
+              <li><strong>Sıralı Merkle zinciri:</strong> <code>audit_logs_seq</code> toplam sıralama anahtarı, kanonik JSON özetleme ve <code>REVOKE UPDATE, DELETE</code> kısıtı.</li>
+              <li><strong>RFC-3161 zaman damgası:</strong> ASN.1 DER <code>TimeStampReq</code> üreticisiyle hukuki delil paketi ve 5651 uyumlu zaman damgası adaptörü.</li>
+              <li><strong>Fiziksel + mantıksal yedek:</strong> Günlük <code>pg_dump -Fc</code>, fiziksel <code>pg_basebackup</code>, <code>pg_archivecleanup</code> ve sahiplik/ACL korumalı geri yükleme tatbikatı.</li>
+              <li><strong>Off-site Object-Lock:</strong> Opsiyonel AWS S3 Object-Lock (<code>COMPLIANCE</code> + KMS) yüklemesi ve <code>docker-compose.backup-cron.yml</code> otomasyonu.</li>
+            </ul>
+          </article>
+
+          <article class="sec-panel">
+            <h3>Türkiye mevzuatı ve dış protokol adaptörleri</h3>
+            <ul class="sec-list">
+              <li><strong>GİB e-Belge ve e-Defter:</strong> 16 haneli seri izolasyonlu UBL-TR 1.2 + XAdES-BES XML ve XBRL-GL Yevmiye/Kebir + Berat üretimi.</li>
+              <li><strong>2026 kümülatif TR bordro:</strong> %15–%40 GVK dilimleri, asgari ücret istisnası, SGK tavan/teşvik hesabı, MUHSGK XML ve banka EFT CSV çıktısı.</li>
+              <li><strong>Bankacılık ve TCMB:</strong> XXE korumalı <code>today.xml</code>/EVDS kur senkronizasyonu, ISO 20022 <code>camt.053</code> ve SWIFT <code>MT940</code> salt-okunur ekstre içe aktarma.</li>
+              <li><strong>KVKK, PCI-DSS ve göç:</strong> Danıştay 2026/921 biyometrik PDKS engeli (kart/QR/PIN), PCI-DSS SAQ-A Luhn denetimi ve Logo/Mikro/Netsis MSSQL köprüsü.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Screenshots Gallery -->
+    <section id="ekranlar" class="section section-white">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Canlı uygulama ekranları</h2>
+          <p class="section-desc">
+            Aşağıdaki 15 görüntü doğrudan çalışan <code>v1.0.0</code> KORVEN uygulamasından alınmış gerçek ekran görüntüleridir; büyütmek için herhangi bir ekrana tıklayın (klavyeden ok tuşları ve <code>Esc</code> desteklenir).
+          </p>
+        </div>
+
+        <div class="filter-group" role="group" aria-label="Ekran görüntüsü faz filtresi">
+          <button class="filter-btn is-active" type="button" data-shot-filter="ALL">Tümü (15)</button>
+          <button class="filter-btn" type="button" data-shot-filter="f1">Faz 0–1 (6)</button>
+          <button class="filter-btn" type="button" data-shot-filter="f2">Faz 2 (4)</button>
+          <button class="filter-btn" type="button" data-shot-filter="f3">Faz 3 (5)</button>
+        </div>
+
+        <div id="gallery-grid" class="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- Reports Download Center -->
+    <section id="raporlar" class="section section-paper">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Kurumsal rapor ve doküman indirme merkezi</h2>
+          <p class="section-desc">
+            Projenin mimari planı, arayüz ve güvenlik raporları, çerçeve sözleşme eki ve üretim dağıtım kılavuzu doğrudan bu sayfadan indirilebilir. Markdown biçimindeki raporları tarayıcıda önizleyebilir veya A4 PDF olarak yazdırabilirsiniz.
+          </p>
+        </div>
+
+        <div class="bundle-bar">
+          <div>
+            <h3 id="bundle-title">Tüm Kurumsal Raporlar Paketi (v1.0.0)</h3>
+            <p id="bundle-meta">7 rapor (3 DOCX + 4 Markdown) tek ZIP arşivinde paketlenmiştir.</p>
+          </div>
+          <a id="bundle-download" class="btn btn-dark" href="./reports/KORVEN_Tum_Raporlar_Paketi_v1.0.0.zip" download>
+            Tüm Raporları İndir (ZIP)
+          </a>
+        </div>
+
+        <div id="report-filters" class="filter-group" role="group" aria-label="Rapor kategorisi filtresi" style="margin-bottom: 16px;">
+          <button class="filter-btn is-active" type="button" data-rep-cat="ALL">Tümü (7)</button>
+          <button class="filter-btn" type="button" data-rep-cat="Mimari & Strateji">Mimari & Strateji</button>
+          <button class="filter-btn" type="button" data-rep-cat="Sözleşme & Tasarım">Sözleşme & Tasarım</button>
+          <button class="filter-btn" type="button" data-rep-cat="Güvenlik & Denetim">Güvenlik & Denetim</button>
+          <button class="filter-btn" type="button" data-rep-cat="Dağıtım & Operasyon">Dağıtım & Operasyon</button>
+        </div>
+
+        <div id="report-list" class="report-list"></div>
+
+        <p class="report-disclaimer">
+          Paylaşılan tüm belgeler kamuya açık inceleme kopyasıdır; yerel geliştirme yolları, gizli anahtarlar ve canlı müşteri verileri içermez. Sözleşme şablonu hukuki danışmanlık yerine geçmez ve imza öncesi kurum hukuk birimi incelemesine tabidir.
+        </p>
+      </div>
+    </section>
+
+    <!-- Deployment Options -->
+    <section id="kurulum" class="section section-white">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Kurulum modelleri</h2>
+          <p class="section-desc">
+            Aynı konteyner yığını hem Türkiye lokasyonlu üretim sunucularında hem de müşteri içi ağlarda veya saha donanımlarında tutarlı şekilde çalıştırılabilir.
+          </p>
+        </div>
+
+        <div class="deploy-grid">
+          <article class="deploy-col">
+            <h3>Kurumsal Sunucu (HTTPS)</h3>
+            <p>Caddy 2 ile otomatik Let's Encrypt TLS sonlandırma, <code>KORVEN_AUTO_SEED=false</code> ve çevrimdışı Ed25519 özel anahtar izolasyonu.</p>
+            <ul>
+              <li>Ubuntu 24.04 LTS / Debian 12+, 4+ vCPU</li>
+              <li>Sıfır-demo <code>bootstrap.js</code> ilk kiracı kurulumu</li>
+              <li>Prometheus, Alertmanager ve günlük yedek cron</li>
+            </ul>
+            <pre class="code-block">docker compose --env-file .env.docker \
+  -f infra/docker/docker-compose.yml \
+  -f infra/docker/docker-compose.server.yml \
+  -f infra/docker/docker-compose.tls.yml up -d</pre>
+          </article>
+
+          <article class="deploy-col">
+            <h3>Yerel Ofis / Fabrika Ağı</h3>
+            <p>Tek komutluk kurulum sihirbazı ile şirket içi sunucuda çalışır; isteğe bağlı Logo, Mikro ve Netsis MSSQL göç köprüsü eklenebilir.</p>
+            <ul>
+              <li>Windows (PowerShell) ve Linux desteği</li>
+              <li>PostgreSQL 17 yerel veri yerleşimi</li>
+              <li>İsteğe bağlı <code>mssql-bridge</code> konteyner profili</li>
+            </ul>
+            <pre class="code-block">.\korven-setup.ps1 -Mode local -Port 8080
+# Linux / macOS:
+sh ./korven-setup.sh --mode local --port 8080</pre>
+          </article>
+
+          <article class="deploy-col">
+            <h3>Hibrit Kutu (S / M / L-AI)</h3>
+            <p>İnternet kesintilerinde fabrika ve depo operasyonlarının durmadan sürmesini sağlayan yerel donanım katmanı.</p>
+            <ul>
+              <li>Kart/QR PDKS, barkod ve kantar entegrasyonu</li>
+              <li>İmzalı delta senkron ve çevrimdışı kiralama</li>
+              <li>Kutu L-AI ile hava boşluklu yerel model desteği</li>
+            </ul>
+            <pre class="code-block"># Kutu S/M/L-AI filosu yönetim paneli:
+Kutu / OT → Filo, OTA ve BYOK ekranı</pre>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color: #F2F1EC;">KORVEN</strong> — Kurumsal Kaynak Planlama ve Hibrit İşletme İşletim Sistemi (<code>v1.0.0</code>)
+      </div>
+      <div class="footer-links">
+        <a href="#mimari">Mimari</a>
+        <a href="#moduller">Modüller</a>
+        <a href="#katalog">145 Yetenek</a>
+        <a href="#guvenlik">Güvenlik</a>
+        <a href="#raporlar">Rapor Arşivi</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="modal-dialog lightbox-dialog">
+      <div class="modal-header">
+        <h3 id="lightbox-title" class="modal-title">Ekran Önizleme</h3>
+        <div class="modal-header-actions">
+          <button id="lightbox-prev" class="btn btn-ghost-dark btn-sm" type="button">Önceki</button>
+          <button id="lightbox-next" class="btn btn-ghost-dark btn-sm" type="button">Sonraki</button>
+          <button id="lightbox-close" class="modal-close" type="button">Kapat (Esc)</button>
+        </div>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightbox-img" alt="" />
+        <div class="lightbox-footer">
+          <span id="lightbox-desc"></span>
+          <span id="lightbox-index" class="mono tnum"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Report Preview Modal -->
+  <div id="report-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="report-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="report-modal-title" class="modal-title">Rapor Önizleme</h3>
+        <div class="modal-header-actions">
+          <button id="report-print-btn" class="btn btn-secondary btn-sm" type="button">PDF Yazdır</button>
+          <a id="report-modal-dl" class="btn btn-primary btn-sm" href="#" download>Dosyayı İndir</a>
+          <button id="report-modal-close" class="modal-close" type="button">Kapat</button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div id="report-modal-content" class="md-preview"></div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./assets/js/app.js"></script>
+</body>
+</html>
