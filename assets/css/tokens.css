@@ -41,6 +41,13 @@
   --krv-font-sans: 'IBM Plex Sans', 'Segoe UI Variable', 'Segoe UI', system-ui, -apple-system, sans-serif;
   --krv-font-mono: 'IBM Plex Mono', 'Cascadia Mono', 'Consolas', monospace;
   --krv-max-w: 1240px;
+
+  --krv-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --krv-ease-exit: cubic-bezier(0.4, 0, 1, 1);
+  --krv-dur-fast: 150ms;
+  --krv-dur-normal: 240ms;
+  --krv-dur-reveal: 420ms;
+  --krv-shadow-header: 0 6px 20px rgba(24, 26, 28, 0.22);
 }
 
 @media print {
