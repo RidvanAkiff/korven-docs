@@ -880,6 +880,22 @@ repModal?.addEventListener('click', (e) => {
 });
 renderReports();
 
+/* Highlight recommended desktop OS download card */
+(function highlightRecommendedOs() {
+  const ua = (navigator.userAgent || '').toLowerCase();
+  const plat = (navigator.platform || '').toLowerCase();
+  let key = '';
+  if (plat.includes('win') || ua.includes('windows')) key = 'win';
+  else if (plat.includes('mac') || ua.includes('macintosh')) key = 'mac';
+  else if (plat.includes('linux') || ua.includes('linux')) key = 'linux';
+  if (!key) return;
+  const card = document.querySelector(`[data-os-card="${key}"]`);
+  if (!card) return;
+  card.classList.add('is-recommended');
+  const badge = card.querySelector('.dl-rec-badge');
+  if (badge) badge.hidden = false;
+})();
+
 /* Global Keyboard Handling */
 document.addEventListener('keydown', (e) => {
   if (lbModal?.classList.contains('is-open')) {

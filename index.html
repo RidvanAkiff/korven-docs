@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>KORVEN v2.0.0 — Kurumsal Kaynak Planlama ve Hibrit İşletme İşletim Sistemi</title>
-  <meta name="description" content="KORVEN v2.0.0 (Faz 0–5): 145+ yetenek, 12 modül, 111+ test, 0 audit açığı, FORCE RLS ve 909,9 req/sn canlı performansla kurumsal ERP vitrini ve rapor arşivi." />
+  <title>KORVEN v2.1.1 — Kurumsal Kaynak Planlama ve Hibrit İşletme İşletim Sistemi</title>
+  <meta name="description" content="KORVEN v2.1.1 (Faz 0–5 + Paket A/B/C): Tek-konteyner Docker mimarisi, Windows/macOS/Linux masaüstü kurulum, 145+ yetenek, 12 modül ve FORCE RLS." />
   <meta name="theme-color" content="#181A1C" />
   <link rel="canonical" href="https://ridvanakiff.github.io/korven-docs/" />
   <meta property="og:type" content="website" />
@@ -26,7 +26,7 @@
     "name": "KORVEN",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "Web, Windows (Electron 45), Linux (Docker)",
-    "softwareVersion": "2.0.0",
+    "softwareVersion": "2.1.1",
     "inLanguage": "tr",
     "url": "https://ridvanakiff.github.io/korven-docs/",
     "description": "Türkiye mevzuatına göre inşa edilmiş çok kiracılı kurumsal kaynak planlama ve hibrit işletme işletim sistemi (Faz 0–5 tam kapsam, 145+ yetenek, 12 modül, FORCE RLS)."
@@ -54,6 +54,7 @@
       </a>
 
       <nav class="site-nav" aria-label="Ana gezinme">
+        <a href="#indir">İndir</a>
         <a href="#mimari">Mimari</a>
         <a href="#faz45">Faz 4–5</a>
         <a href="#moduller">Modüller</a>
@@ -64,7 +65,7 @@
       </nav>
 
       <div class="header-actions">
-        <a class="btn btn-primary btn-sm" href="#raporlar">Raporları İndir</a>
+        <a class="btn btn-primary btn-sm" href="#indir">Uygulamayı İndir</a>
         <button
           id="mobile-menu-toggle"
           class="mobile-menu-btn"
@@ -77,6 +78,7 @@
     </div>
 
     <nav id="mobile-nav" class="mobile-nav" aria-label="Mobil gezinme">
+      <a href="#indir">İndir</a>
       <a href="#mimari">Mimari</a>
       <a href="#faz45">Faz 4–5</a>
       <a href="#moduller">Modüller</a>
@@ -94,18 +96,18 @@
         <div>
           <h1 class="hero-title">Türkiye mevzuatına göre inşa edilmiş kurumsal kaynak planlama ve hibrit işletme işletim sistemi.</h1>
           <p class="hero-lead">
-            KORVEN v2.0.0 (Faz 0–5 Tam Kapsam); genel muhasebe (TDHP), 2026 TR bordro/MUHSGK/e-Bildirge v2, GİB e-Belge/e-Defter, TCMB/BKM ÖHVPS v2.0 mTLS, BYOK/CMEK ve Edge OT köprüsünü çift kilitli PostgreSQL 17 çekirdeğinde birleştirir. Tek tık <strong>Şirket Yöneticisi Hesabı Aç</strong> akışıyla 19 TDHP hesabı, depo, kasa/banka, dönem ve GİB serisi anında hazır başlar.
+            KORVEN v2.1.1 (Faz 0–5 + Paket A/B/C); genel muhasebe (TDHP), 2026 TR bordro/MUHSGK/e-Bildirge v2, GİB e-Belge/e-Defter, TCMB/BKM ÖHVPS v2.0 mTLS, BYOK/CMEK ve Edge OT köprüsünü çift kilitli PostgreSQL 17 çekirdeğinde birleştirir. Tek tık <strong>Şirket Yöneticisi Hesabı Aç</strong> akışıyla 19 TDHP hesabı, depo, kasa/banka, dönem ve GİB serisi anında hazır başlar.
           </p>
 
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#raporlar">Rapor Arşivine Git</a>
-            <a class="btn btn-secondary" href="#katalog">145+ Yeteneği İncele</a>
+            <a class="btn btn-primary" href="#indir">Uygulamayı İndir (v2.1.1)</a>
+            <a class="btn btn-secondary" href="#raporlar">Rapor Arşivi</a>
           </div>
 
           <div class="hero-spec-strip" aria-label="Sürüm ve kapsam özeti">
             <div class="hero-spec-cell">
               <span class="hero-spec-label">Yayın sürümü</span>
-              <span class="hero-spec-value mono">v2.0.0 (Faz 0–5 Tam Kapsam)</span>
+              <span class="hero-spec-value mono">v2.1.1 (Faz 0–5 + Paket A/B/C)</span>
             </div>
             <div class="hero-spec-cell">
               <span class="hero-spec-label">Fonksiyonel kapsam</span>
@@ -130,6 +132,86 @@
           <div class="preview-caption">
             <span id="hero-preview-caption"><strong>Kokpit (Faz 1)</strong> Canlı nakit, onay kuyruğu ve genel durum özeti</span>
             <button id="hero-zoom-btn" class="btn btn-secondary btn-sm" type="button">Büyüt</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download Center (Turnkey Desktop + Single-Container Docker) -->
+    <section id="indir" class="section section-paper">
+      <div class="container">
+        <div class="section-head krv-reveal">
+          <h2 class="section-title">KORVEN uygulamasını indirin (v2.1.1)</h2>
+          <p class="section-desc">
+            Aşağıdaki resmi kurulum paketlerinden işletim sisteminize uygun olanı indirin. Harici eklenti, n8n MCP, manuel veritabanı veya ayrı araç kurmanıza gerek yoktur; yerel tek-konteyner motoru (PostgreSQL 17, PgBouncer, Valkey 8, AI/OCR Tesseract, API ve Web) otomatik hazırlanır.
+          </p>
+        </div>
+
+        <div class="download-grid" role="region" aria-label="Platform kurulum dosyaları">
+          <article class="dl-card krv-reveal" data-os-card="win" data-reveal-delay="0">
+            <div class="dl-card-head">
+              <span class="dl-platform">Windows (64-bit)</span>
+              <span class="badge badge-f1 dl-rec-badge" hidden>Önerilen Platform</span>
+            </div>
+            <h3>Windows Kurulum Paketi</h3>
+            <p>Windows 10 / 11 (x64) için Türkçe kurulum sihirbazı. Masaüstü ve Başlat menüsü kısayolu oluşturur.</p>
+            <div class="dl-meta mono">KORVEN-Setup-2.1.1.exe · NSIS</div>
+            <a class="btn btn-primary dl-btn" href="https://github.com/RidvanAkiff/korven-docs/releases/download/v2.1.1/KORVEN-Setup-2.1.1.exe" rel="noopener">Windows İçin İndir (.exe)</a>
+          </article>
+
+          <article class="dl-card krv-reveal" data-os-card="mac" data-reveal-delay="1">
+            <div class="dl-card-head">
+              <span class="dl-platform">macOS (Apple Silicon)</span>
+              <span class="badge badge-f1 dl-rec-badge" hidden>Önerilen Platform</span>
+            </div>
+            <h3>macOS Uygulama İmajı</h3>
+            <p>M1 / M2 / M3 / M4 işlemcili Mac bilgisayarlar için sürükle-bırak DMG kurulum paketi.</p>
+            <div class="dl-meta mono">KORVEN-2.1.1-arm64.dmg · arm64</div>
+            <a class="btn btn-primary dl-btn" href="https://github.com/RidvanAkiff/korven-docs/releases/download/v2.1.1/KORVEN-2.1.1-arm64.dmg" rel="noopener">macOS İçin İndir (.dmg)</a>
+          </article>
+
+          <article class="dl-card krv-reveal" data-os-card="linux" data-reveal-delay="2">
+            <div class="dl-card-head">
+              <span class="dl-platform">Linux (x64)</span>
+              <span class="badge badge-f1 dl-rec-badge" hidden>Önerilen Platform</span>
+            </div>
+            <h3>Linux Masaüstü Paketleri</h3>
+            <p>Ubuntu / Debian ve tüm modern dağıtımlar için taşınabilir AppImage veya yerel DEB paketi.</p>
+            <div class="dl-meta mono">AppImage &amp; .deb · amd64</div>
+            <div class="dl-btn-pair">
+              <a class="btn btn-primary" href="https://github.com/RidvanAkiff/korven-docs/releases/download/v2.1.1/KORVEN-2.1.1.AppImage" rel="noopener">AppImage İndir</a>
+              <a class="btn btn-secondary" href="https://github.com/RidvanAkiff/korven-docs/releases/download/v2.1.1/KORVEN-2.1.1-amd64.deb" rel="noopener">.deb İndir</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="dl-steps-grid krv-reveal" data-reveal-delay="1">
+          <div class="dl-step">
+            <span class="dl-step-num mono">01</span>
+            <h4>Kurun ve Açın</h4>
+            <p>Kurulum dosyasını çalıştırın; harici eklenti, Node.js, Python veya veritabanı kurulumu gerekmez.</p>
+          </div>
+          <div class="dl-step">
+            <span class="dl-step-num mono">02</span>
+            <h4>&ldquo;Tek Konteyneri Başlat&rdquo;</h4>
+            <p>Docker/Podman yoksa tek tıkla kurulur (Windows <code>winget</code> / macOS <code>brew</code>) ve tüm servisler tek konteynerde otomatik açılır.</p>
+          </div>
+          <div class="dl-step">
+            <span class="dl-step-num mono">03</span>
+            <h4>Yönetici Hesabını Oluşturun</h4>
+            <p>İlk açılışta <strong>Şirket Yöneticisi Hesabı Aç</strong> ekranıyla 19 TDHP hesabı, depo, kasa/banka ve 145+ yetenek + v2.1.0 modülleri hazır olur.</p>
+          </div>
+        </div>
+
+        <div class="dl-extra-bar krv-reveal" data-reveal-delay="2">
+          <div>
+            <strong>Çevrimdışı Tek-Konteyner Paketleri &amp; Doğrulama</strong>
+            <p>Hava boşluklu veya kurumsal sunucu kurulumları için sıkıştırılmış Docker imaj arşivleri ve SHA-256 doğrulama özetleri.</p>
+          </div>
+          <div class="dl-extra-links">
+            <a class="btn btn-secondary btn-sm" href="https://github.com/RidvanAkiff/korven-docs/releases/download/v2.1.1/korven-appliance-amd64.tar.gz" rel="noopener">Appliance (amd64 .tar.gz)</a>
+            <a class="btn btn-secondary btn-sm" href="https://github.com/RidvanAkiff/korven-docs/releases/download/v2.1.1/korven-appliance-arm64.tar.gz" rel="noopener">Appliance (arm64 .tar.gz)</a>
+            <a class="btn btn-dark btn-sm" href="https://github.com/RidvanAkiff/korven-docs/releases/download/v2.1.1/SHA256SUMS.txt" rel="noopener">SHA256SUMS.txt</a>
           </div>
         </div>
       </div>
@@ -704,7 +786,7 @@ docker run -d -p 8080:8080 korven-appliance:local</pre>
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>
-        <strong style="color: #F2F1EC;">KORVEN</strong> — Kurumsal Kaynak Planlama ve Hibrit İşletme İşletim Sistemi (<code>v2.0.0</code>, Faz 0–5 Tam Kapsam)
+        <strong style="color: #F2F1EC;">KORVEN</strong> — Kurumsal Kaynak Planlama ve Hibrit İşletme İşletim Sistemi (<code>v2.1.1</code>, Faz 0–5 + Paket A/B/C)
       </div>
       <div class="footer-links">
         <a href="#mimari">Mimari</a>
