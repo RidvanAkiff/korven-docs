@@ -54,7 +54,7 @@
       </a>
 
       <nav class="site-nav" aria-label="Ana gezinme">
-        <a href="#indir">İndir</a>
+        <a href="#indir" hidden data-public-download-el="true">İndir</a>
         <a href="#mimari">Mimari</a>
         <a href="#faz45">Faz 4–5</a>
         <a href="#moduller">Modüller</a>
@@ -65,7 +65,7 @@
       </nav>
 
       <div class="header-actions">
-        <a class="btn btn-primary btn-sm" href="#indir">Uygulamayı İndir</a>
+        <a class="btn btn-primary btn-sm" href="#raporlar" data-header-cta="true">Raporları İndir</a>
         <button
           id="mobile-menu-toggle"
           class="mobile-menu-btn"
@@ -78,7 +78,7 @@
     </div>
 
     <nav id="mobile-nav" class="mobile-nav" aria-label="Mobil gezinme">
-      <a href="#indir">İndir</a>
+      <a href="#indir" hidden data-public-download-el="true">İndir</a>
       <a href="#mimari">Mimari</a>
       <a href="#faz45">Faz 4–5</a>
       <a href="#moduller">Modüller</a>
@@ -100,8 +100,8 @@
           </p>
 
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#indir">Uygulamayı İndir (v2.1.1)</a>
-            <a class="btn btn-secondary" href="#raporlar">Rapor Arşivi</a>
+            <a class="btn btn-primary" href="#raporlar">Rapor Arşivine Git</a>
+            <a class="btn btn-secondary" href="#katalog">145+ Yeteneği İncele</a>
           </div>
 
           <div class="hero-spec-strip" aria-label="Sürüm ve kapsam özeti">
@@ -137,8 +137,8 @@
       </div>
     </section>
 
-    <!-- Download Center (Turnkey Desktop + Single-Container Docker) -->
-    <section id="indir" class="section section-paper">
+    <!-- Download Center (Turnkey Desktop + Single-Container Docker) — Ready, hidden until public launch -->
+    <section id="indir" class="section section-paper" hidden data-ready-for-launch="true">
       <div class="container">
         <div class="section-head krv-reveal">
           <h2 class="section-title">KORVEN uygulamasını indirin (v2.1.1)</h2>

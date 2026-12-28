@@ -1885,6 +1885,11 @@ table.data-table tbody tr:last-child td {
   display: none !important;
 }
 
+#indir[hidden],
+[data-public-download-el][hidden] {
+  display: none !important;
+}
+
 .dl-card h3 {
   margin: 0 0 6px;
   font-size: 17px;

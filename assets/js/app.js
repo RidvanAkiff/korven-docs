@@ -880,8 +880,20 @@ repModal?.addEventListener('click', (e) => {
 });
 renderReports();
 
+/* Ready-state toggle: flip to true when public launch is approved */
+const PUBLIC_DOWNLOADS_ENABLED = false;
+
+(function applyPublicDownloadVisibility() {
+  const indirSection = document.getElementById('indir');
+  if (indirSection) indirSection.hidden = !PUBLIC_DOWNLOADS_ENABLED;
+  document.querySelectorAll('[data-public-download-el="true"]').forEach((el) => {
+    el.hidden = !PUBLIC_DOWNLOADS_ENABLED;
+  });
+})();
+
 /* Highlight recommended desktop OS download card */
 (function highlightRecommendedOs() {
+  if (!PUBLIC_DOWNLOADS_ENABLED) return;
   const ua = (navigator.userAgent || '').toLowerCase();
   const plat = (navigator.platform || '').toLowerCase();
   let key = '';
