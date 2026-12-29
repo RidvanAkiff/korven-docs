@@ -1,0 +1,13 @@
+{
+  "name": "korven-demo-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "KORVEN vitrin sitesi için yerel MySQL demo talep sunucusu",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "mysql2": "^3.14.0"
+  }
+}

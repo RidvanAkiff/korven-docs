@@ -62,6 +62,7 @@
         <a href="#guvenlik">Güvenlik</a>
         <a href="#ekranlar">Ekranlar</a>
         <a href="#raporlar">Rapor Arşivi</a>
+        <a href="#demo">Demo Talebi</a>
       </nav>
 
       <div class="header-actions">
@@ -86,6 +87,7 @@
       <a href="#guvenlik">Güvenlik</a>
       <a href="#ekranlar">Ekranlar</a>
       <a href="#raporlar">Rapor Arşivi</a>
+      <a href="#demo">Demo Talebi</a>
     </nav>
   </header>
 
@@ -781,6 +783,84 @@ docker run -d -p 8080:8080 korven-appliance:local</pre>
         </div>
       </div>
     </section>
+    <!-- Demo Request -->
+    <section id="demo" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Demo talebi</h2>
+          <p class="section-desc">
+            KORVEN'i kendi senaryonuzda incelemek için kısa formu doldurun. Yerel sunucu çalışırken gönderilen talepler doğrudan bilgisayarınızdaki MySQL veritabanına (<code>korven_demo.demo_requests</code>) kaydedilir.
+          </p>
+        </div>
+
+        <form id="demo-form" class="demo-card" novalidate>
+          <div class="demo-grid">
+            <div class="demo-field">
+              <label for="demo-full-name">Ad Soyad <span aria-hidden="true">*</span></label>
+              <input id="demo-full-name" name="full_name" type="text" required minlength="2" maxlength="120" autocomplete="name" placeholder="Örn. Ahmet Yılmaz" />
+            </div>
+
+            <div class="demo-field">
+              <label for="demo-email">Kurumsal E-Posta <span aria-hidden="true">*</span></label>
+              <input id="demo-email" name="email" type="email" required maxlength="190" autocomplete="email" placeholder="ad.soyad@sirket.com" />
+            </div>
+
+            <div class="demo-field">
+              <label for="demo-phone">Telefon</label>
+              <input id="demo-phone" name="phone" type="tel" maxlength="40" autocomplete="tel" placeholder="+90 5XX XXX XX XX" />
+            </div>
+
+            <div class="demo-field">
+              <label for="demo-company">Şirket Adı <span aria-hidden="true">*</span></label>
+              <input id="demo-company" name="company_name" type="text" required maxlength="160" autocomplete="organization" placeholder="Örn. Anadolu Makina A.Ş." />
+            </div>
+
+            <div class="demo-field">
+              <label for="demo-size">Çalışan Sayısı</label>
+              <select id="demo-size" name="company_size">
+                <option value="">Seçiniz (opsiyonel)</option>
+                <option value="1-10">1–10</option>
+                <option value="11-50">11–50</option>
+                <option value="51-200">51–200</option>
+                <option value="201-1000">201–1000</option>
+                <option value="1000+">1000+</option>
+              </select>
+            </div>
+
+            <div class="demo-field">
+              <label for="demo-interest">Kurulum Tercihi</label>
+              <select id="demo-interest" name="interest">
+                <option value="">Seçiniz (opsiyonel)</option>
+                <option value="Bulut">Bulut</option>
+                <option value="Yerel Kurulum">Yerel Kurulum</option>
+                <option value="Korven Kutu">Korven Kutu</option>
+                <option value="Henüz karar vermedim">Henüz karar vermedim</option>
+              </select>
+            </div>
+
+            <div class="demo-field demo-field-full">
+              <label for="demo-notes">Notlar</label>
+              <textarea id="demo-notes" name="notes" rows="4" maxlength="2000" placeholder="İlgilendiğiniz modüller, entegrasyon beklentileri veya uygun olduğunuz zaman aralığı..."></textarea>
+            </div>
+          </div>
+
+          <div class="demo-hp" aria-hidden="true">
+            <label for="demo-website">Web sitesi</label>
+            <input id="demo-website" name="website" type="text" tabindex="-1" autocomplete="off" />
+          </div>
+
+          <label class="demo-check" for="demo-kvkk">
+            <input id="demo-kvkk" name="kvkk_accepted" type="checkbox" required />
+            <span>KVKK Aydınlatma Metni kapsamında iletişim bilgilerimin yalnızca demo talebimin değerlendirilmesi ve benimle iletişime geçilmesi amacıyla işlenmesini kabul ediyorum. <span aria-hidden="true">*</span></span>
+          </label>
+
+          <div class="demo-actions">
+            <button id="demo-submit" class="btn btn-primary" type="submit">Demo Talep Et</button>
+            <p id="demo-status" class="demo-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -795,6 +875,7 @@ docker run -d -p 8080:8080 korven-appliance:local</pre>
         <a href="#katalog">145+ Yetenek</a>
         <a href="#guvenlik">Güvenlik</a>
         <a href="#raporlar">Rapor Arşivi</a>
+        <a href="#demo">Demo Talebi</a>
       </div>
     </div>
   </footer>
@@ -838,5 +919,6 @@ docker run -d -p 8080:8080 korven-appliance:local</pre>
   </div>
 
   <script type="module" src="./assets/js/app.js"></script>
+  <script type="module" src="./assets/js/demo-form.js"></script>
 </body>
 </html>
