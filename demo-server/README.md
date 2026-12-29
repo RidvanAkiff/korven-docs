@@ -1,47 +1,45 @@
-# KORVEN Yerel Demo Talep Sunucusu
+# KORVEN Demo Talebi ve Yerel MySQL Senkron Sunucusu
 
-Bu klasör, vitrin sitesindeki **Demo Talebi** formunun bilgisayarınızdaki yerel **MySQL 8.0** veritabanına kayıt yapmasını sağlar. Ana `korven` ERP projesinden tamamen bağımsızdır.
+Bu klasör iki akışı tek yerde yönetir ve ana `korven` ERP projesinden tamamen bağımsızdır:
 
-## 3 Adımda Kurulum ve Çalıştırma
+1. **Herkese açık GitHub Pages sitesi (`https://ridvanakiff.github.io/korven-docs/#demo`)**:
+   Form gönderimleri HTTPS üzerinden Supabase Edge Function (`demo-intake`) aracılığıyla RLS kilitli `public.demo_requests` tablosuna yazılır.
+2. **Yerel MySQL köprüsü (`demo-server/server.mjs`)**:
+   Her **10 saniyede bir** `demo-sync` uç noktasından (SHA-256 doğrulamalı Bearer token ile) yeni kayıtları çeker ve bilgisayarınızdaki **MySQL 8.0.46** içindeki `korven_demo.demo_requests` tablosuna aktarır (`remote_id` üzerinde `UNIQUE KEY` ile mükerrer kayıt engellenir).
 
-### 1. MySQL veritabanı ve uygulama kullanıcısını oluşturun
-PowerShell'i `korven-showcase` klasöründe açıp çalıştırın:
+## Kullanım
 
-```powershell
-.\demo-server\setup-mysql.ps1
-```
-
-Bu betik sizden MySQL `root` parolanızı doğrudan `mysql.exe` istemi üzerinden ister; ardından:
-- `korven_demo` veritabanını (`utf8mb4_unicode_ci`) ve `demo_requests` tablosunu oluşturur,
-- Yalnızca `SELECT, INSERT` yetkili `korven_demo_app` kullanıcısını rastgele güçlü bir parolayla tanımlar,
-- Bağlantı bilgilerini `.gitignore` kapsamındaki `demo-server\.env` dosyasına yazar.
-
-### 2. Yerel sunucuyu başlatın
+### Çalıştırma (Bilgisayar yeniden açıldığında)
 
 ```powershell
 .\demo-server\start-demo-server.ps1
 ```
 
-### 3. Formu test edin
+Tek seferlik senkron çalıştırmak için:
 
-Tarayıcınızda şu adresi açın:
+```powershell
+node .\demo-server\server.mjs --sync-once
+```
 
-- `http://127.0.0.1:4173/#demo`
+### MySQL Workbench'te Kayıtları Görüntüleme
 
-## Kayıtları MySQL Workbench'te Görüntüleme
-
-MySQL Workbench veya `mysql.exe` içinde aşağıdaki sorguyu çalıştırın:
+Sol panelde **Schemas → Refresh (yenile)** yaptıktan sonra `korven_demo → Tables → demo_requests` yolunu açın veya şu sorguyu çalıştırın:
 
 ```sql
 SELECT * FROM korven_demo.demo_requests ORDER BY id DESC;
 ```
 
-Yerel JSON görünümü (yalnızca `127.0.0.1` erişimine açıktır):
+### Sıfırdan Kurulum (yeni bir bilgisayar için)
 
-- `http://127.0.0.1:4173/api/demo-requests`
-- `http://127.0.0.1:4173/api/health`
+```powershell
+.\demo-server\setup-mysql.ps1
+```
 
-## Not
+`setup-mysql.ps1`, `schema.sql` ile `korven_demo` veritabanını ve yalnızca `SELECT, INSERT` yetkili `korven_demo_app` kullanıcısını oluşturup parolaları `.gitignore` içindeki `demo-server\.env` dosyasına yazar.
 
-- `demo-server/.env` ve `demo-server/node_modules/` `.gitignore` içindedir; GitHub'a gönderilmez.
-- GitHub Pages üzerindeki herkese açık statik kopya yerel MySQL'e erişemediği için form gönderiminde *"Demo talep sunucusu şu an çevrimdışı"* uyarısını gösterir.
+### Yerel API Uç Noktaları (`127.0.0.1:4173`)
+
+- `GET /api/health` — MySQL ve bulut senkron durumu
+- `GET /api/demo-requests` — Yerel MySQL'deki son 100 talep (yalnızca `127.0.0.1`)
+- `POST /api/demo-requests` — Yerel form üzerinden doğrudan MySQL'e kayıt
+- `POST /api/sync` — Buluttan anında senkron tetikleme (yalnızca `127.0.0.1`)

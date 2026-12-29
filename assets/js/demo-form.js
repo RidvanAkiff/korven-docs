@@ -1,3 +1,4 @@
+const PUBLIC_INTAKE_URL = 'https://rnwqzeocrpimuulxjhqh.supabase.co/functions/v1/demo-intake';
 const OFFLINE_MESSAGE = 'Demo talep sunucusu şu an çevrimdışı; lütfen daha sonra tekrar deneyin.';
 const RATE_LIMIT_MESSAGE = 'Çok fazla deneme yapıldı. Lütfen biraz sonra tekrar deneyin.';
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
@@ -7,6 +8,10 @@ const ALLOWED_INTERESTS = new Set(['', 'Bulut', 'Yerel Kurulum', 'Korven Kutu', 
 function isLocalOrigin() {
   const host = window.location.hostname;
   return host === 'localhost' || host === '127.0.0.1';
+}
+
+function getEndpointUrl() {
+  return isLocalOrigin() ? '/api/demo-requests' : PUBLIC_INTAKE_URL;
 }
 
 function setStatus(el, text, kind) {
@@ -72,18 +77,13 @@ if (form && submitBtn && statusEl) {
       return;
     }
 
-    if (!isLocalOrigin()) {
-      setStatus(statusEl, OFFLINE_MESSAGE, 'error');
-      return;
-    }
-
     submitBtn.disabled = true;
     const prevLabel = submitBtn.textContent;
     submitBtn.textContent = 'Gönderiliyor...';
     setStatus(statusEl, 'Talebiniz kaydediliyor...', '');
 
     try {
-      const response = await fetch('/api/demo-requests', {
+      const response = await fetch(getEndpointUrl(), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload),
