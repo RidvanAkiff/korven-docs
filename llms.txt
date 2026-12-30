@@ -1,0 +1,17 @@
+# KORVEN — Kurumsal Kaynak Planlama ve Hibrit İşletme Platformu
+
+> Türkiye'deki küçük, orta ve büyük ölçekli işletmeler için satış, stok, muhasebe, insan kaynakları, üretim, proje ve saha operasyonlarını tek merkezde birleştiren bütünleşik yönetim platformu.
+
+## Temel Gerçekler
+- 15 sabit platform güvencesi her pakette standart olarak yer alır.
+- 8 ticari paket ve 145 tekil yetenek ile veri taşımadan büyüyen mimari.
+- İki kullanım modeli: Bulut hizmeti veya tek kurulum paketiyle yerel çalışma.
+- Korven Kutu: Ofis ve fabrika ortamında kablolu öncelikli yerel ağ köprüsü; yüz tanıma ve video kaydı KVKK gereği tamamen kapalıdır, iş doğrulama bölüm sorumlusunun onaylarıyla yürütülür.
+- Veri ayrımı: Her kurumun verileri diğer kurumlardan kesin olarak ayrılır; açık dosya formatlarıyla veri özgürlüğü sağlanır.
+
+## Canlı Sayfa Bölümleri
+- Mimari ve Güvenlik: https://ridvanakiff.github.io/korven-docs/#mimari
+- 12 Çalışma Modülü: https://ridvanakiff.github.io/korven-docs/#moduller
+- 15 Güvence ve 145 Yetenek Kataloğu: https://ridvanakiff.github.io/korven-docs/#katalog
+- Kurumsal Raporlar: https://ridvanakiff.github.io/korven-docs/#raporlar
+- Demo Talebi: https://ridvanakiff.github.io/korven-docs/#demo
