@@ -180,13 +180,16 @@ function answerPublicQuestion(rawInput) {
     };
   }
 
-  // Keyword scoring across public knowledge cards
+  // Keyword scoring across public knowledge cards (word-boundary check prevents 'ik' matching 'teknik'/'guvenlik')
   let best = null;
   let bestScore = 0;
   for (const topic of KB_TOPICS) {
     let score = 0;
     for (const kw of topic.keywords) {
-      if (norm.includes(kw)) score += 2 + kw.split(' ').length;
+      const matched = kw.includes(' ')
+        ? norm.includes(kw)
+        : new RegExp(`(?:^|\\s)${kw.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?:$|\\s)`).test(norm);
+      if (matched) score += 2 + kw.split(' ').length;
     }
     if (score > bestScore) {
       bestScore = score;
@@ -231,7 +234,12 @@ function prefillDemoForm({ size, interest, note }) {
   if (note) {
     const ta = form.querySelector('[name="notes"]');
     if (ta && !ta.value.trim()) {
-      ta.value = `Yardımcı üzerinden not: ${note.slice(0, 300)}`;
+      const maskedNote = String(note)
+        .replace(/\bTR(?:[\s._-]?\d){24}\b/gi, '[IBAN_MASKELI]')
+        .replace(/[\w.%+-]+@[\w.-]+\.[A-Za-z]{2,}/g, '[EPOSTA_MASKELI]')
+        .replace(/(?<!\d)(?:(?:\+|00)?90[\s.-]*|0[\s.-]*)?\(?(?:5\d{2}|2\d{2}|3\d{2}|4\d{2}|850)\)?[\s.-]*\d{3}[\s.-]*\d{2}[\s.-]*\d{2}(?!\d)/g, '[TEL_MASKELI]')
+        .replace(/(?<!\d)[1-9]\d{10}(?!\d)/g, '[TCKN_MASKELI]');
+      ta.value = `Yardımcı üzerinden not: ${maskedNote.slice(0, 300)}`;
     }
   }
   const nameInput = form.querySelector('[name="full_name"]');
@@ -276,6 +284,8 @@ function mountWebAssistant() {
 
   const body = document.createElement('div');
   body.className = 'krv-helper-body';
+  body.setAttribute('role', 'log');
+  body.setAttribute('aria-live', 'polite');
 
   const quickWrap = document.createElement('div');
   quickWrap.className = 'krv-helper-quick';
@@ -385,7 +395,13 @@ function mountWebAssistant() {
     handleAsk(val);
   });
 
-  panel.append(head, body, quickWrap, form);
+  const kvkkFoot = document.createElement('p');
+  kvkkFoot.className = 'krv-helper-sub';
+  kvkkFoot.style.padding = '4px 12px 8px';
+  kvkkFoot.style.fontSize = '10.5px';
+  kvkkFoot.textContent = 'Bu yardımcı yalnızca tarayıcınızda çalışır; yazılanlar dış sunucuya gönderilmez. Lütfen TCKN veya şifre paylaşmayın.';
+
+  panel.append(head, body, quickWrap, form, kvkkFoot);
   root.append(panel, fab);
   document.body.appendChild(root);
 }
