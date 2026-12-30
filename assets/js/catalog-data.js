@@ -9,23 +9,23 @@ export const BOLUM_0_GUARANTEES = [
   },
   {
     "code": "B0.02",
-    "title": "RBAC & 4 Kademeli Olgunluk Profili",
-    "summary": "Şube/kayıt/alan bazlı yetki kontrolü + Başlangıç→KOBİ→Orta→Kurumsal arayüz profili (veri taşımadan büyüme)."
+    "title": "Rol Bazlı Yetki & 4 Kademeli Profil",
+    "summary": "Şube/kayıt/alan bazlı yetki kontrolü + Başlangıç→KOBİ→Orta→Kurumsal arayüz profili · veri taşımadan büyüme."
   },
   {
     "code": "B0.03",
-    "title": "2FA / Passkey (WebAuthn), Token Rotasyonu & Panik Kilidi",
-    "summary": "TOTP/Passkey girişi, tek kullanımlık Refresh Token çalınma tespiti ve tek tıkla acil oturum/API/ödeme dondurma."
+    "title": "İki Adımlı Giriş, Cihaz Anahtarı & Panik Kilidi",
+    "summary": "iki adımlı doğrulama girişi, tek kullanımlık oturum yenileme anahtarı çalınma tespiti ve tek tıkla acil oturum/API/ödeme dondurma."
   },
   {
     "code": "B0.04",
     "title": "Çift Hız Veri Girişi, Sabah Brifingi, Belge Soy Ağacı & @Mention",
-    "summary": "Rehberli sade mod + klavye/Excel ızgara (`Ctrl+K`), rol bazlı günlük aksiyon kutusu, uçtan uca belge soy ağacı ve kayıt içi sohbet."
+    "summary": "Rehberli sade mod + klavye/Excel ızgara, rol bazlı günlük aksiyon kutusu, uçtan uca belge soy ağacı ve kayıt içi sohbet."
   },
   {
     "code": "B0.05",
     "title": "Özel Alanlar & Görsel PDF/Etiket Şablon Tasarımcısı",
-    "summary": "JSONB özel alanlar/doğrulamalar ve kurum kimliğine uygun teklif, fatura, irsaliye ve barkod şablon tasarımı."
+    "summary": "esnek özel alanlar/doğrulamalar ve kurum kimliğine uygun teklif, fatura, irsaliye ve barkod şablon tasarımı."
   },
   {
     "code": "B0.06",
@@ -35,47 +35,47 @@ export const BOLUM_0_GUARANTEES = [
   {
     "code": "B0.07",
     "title": "İmzalı Lisans Manifestosu, Sandbox Deneme & 90 Gün Tasarruf Radarı",
-    "summary": "EK-1 ile birebir eşleşen Ed25519 lisans manifestosu, yılda 1 kez Sandbox 14 gün deneme ve 90 gün kullanılmayan aktif modül bildirimi (Madde 10.3 kurallarıyla)."
+    "summary": "lisans kapsamı ile birebir eşleşen dijital imza lisans manifestosu, yılda 1 kez Sandbox 14 gün deneme ve 90 gün kullanılmayan aktif modül bildirimi."
   },
   {
     "code": "B0.08",
     "title": "Tek Tıkla Veri Özgürlüğü & Türkiye Bulut Günlük Yedekleme",
-    "summary": "SQL/CSV/Parquet/PDF açık formatlı tam veri ihracı (sıfır kilitlenme) ve Türkiye içi veri merkezlerinde günlük şifreli yedek."
+    "summary": "açık dosya formatları açık formatlı tam veri ihracı ve Türkiye içi veri merkezlerinde günlük şifreli yedek."
   },
   {
     "code": "B0.09",
-    "title": "Çift Kilitli Kiracı İzolasyonu (FORCE RLS + PgBouncer)",
-    "summary": "PostgreSQL `FORCE ROW LEVEL SECURITY`, transaction-scoped `SET LOCAL app.tenant_id` ve her sürümde otomatik negatif IDOR/BOLA testi."
+    "title": "Çift Kilitli Kurum Veri İzolasyonu",
+    "summary": "veritabanı kurum bazlı veri izolasyonu, işlem kapsamlı işlem bazlı kurum anahtarı ve her sürümde otomatik negatif yetkisiz kayıt erişimi testi."
   },
   {
     "code": "B0.10",
-    "title": "OWASP Güvenliği, Hub AV/CDR Tarama, WAF & PCI-DSS SAQ-A",
-    "summary": "Parametreli Drizzle SQL, Zod beyaz-liste, HttpOnly/SameSite çerezler, sıkı CSP, SSRF çıkış duvarı, Hub dosya taraması ve kart verisine temas etmeyen ödeme izolasyonu."
+    "title": "web güvenlik standartları Güvenliği, dosya güvenlik Tarama, WAF & ödeme güvenliği izolasyonu",
+    "summary": "Parametreli parametreli sorgular, güvenli çerezler, SSRF çıkış duvarı, Hub dosya taraması ve kart verisine temas etmeyen ödeme izolasyonu."
   },
   {
     "code": "B0.11",
-    "title": "Tam Zamanında (JIT) Süreli & Onaylı Teknik Destek Erişimi",
+    "title": "Süreli ve Onaylı Geçici Destek Erişimi",
     "summary": "KORVEN personeli dahil kimsenin müşteri verisine kalıcı erişimi yoktur; yalnızca müşteri onayıyla saat sınırlı ve kayıtlı geçici izin açılır."
   },
   {
     "code": "B0.12",
     "title": "Çok Katmanlı Kriptografi & Sıfır Kodda Sır",
-    "summary": "TLS 1.3 / mTLS / WireGuard; doğrudan tanımlayıcı ve sırlarda (TCKN/IBAN/API/m.6) kiracı DEK AES-256-GCM + kör indeks; maaş/finansta TDE + izole şema/RLS; Vault/KMS rotasyonu."
+    "summary": "şifreli iletişim; doğrudan tanımlayıcı ve sırlarda — kimlik, IBAN ve özel verilerde kiracı DEK güçlü şifreleme + kör indeks; maaş/finansta disk şifreleme + izole şema/RLS; güvenli anahtar kasası rotasyonu."
   },
   {
     "code": "B0.13",
-    "title": "Per-Node Periyodik Merkle Değiştirilemez Denetim İzi",
-    "summary": "Eşzamanlılığı kilitlemeyen ve KVKK m.11 kripto-imha ile uyumlu periyodik Merkle özetli değiştirilemez denetim günlüğü."
+    "title": "Periyodik bütünlük zinciri Değiştirilemez Denetim İzi",
+    "summary": "Eşzamanlılığı kilitlemeyen ve KVKK güvenli veri silme ile uyumlu periyodik bütünlük zinciri özetli değiştirilemez denetim günlüğü."
   },
   {
     "code": "B0.14",
-    "title": "WORM Yedekleme, 3-2-1-1-0 Tatbikatı & DevSecOps",
-    "summary": "Değiştirilemez S3 Object Lock yedek katmanı, periyodik geri yükleme testi, UTC adli kanıt koruması, SAST/SCA/SBOM ve yayınlandıkça pentest özeti."
+    "title": "değiştirilemez Yedekleme, 3-2-1-1-0 Tatbikatı & güvenli geliştirme",
+    "summary": "Değiştirilemez silinemez bulut yedek katmanı, periyodik geri yükleme testi, UTC adli kanıt koruması, otomatik güvenlik taramaları ve yayınlandıkça pentest özeti."
   },
   {
     "code": "B0.15",
-    "title": "6698 KVKK Temel Uyumu, Koşullu AI & Koşullu Korven Kutu Güvenliği",
-    "summary": "Türkiye veri yerleşimi, m.9 SCC (5 iş günü bildirim) & harici kanal aydınlatması, m.6 kasa (biyometrik hariç, WhatsApp bloklu), 36–48s ihlal bildirimi; AI açıkken PII maskeleme/Prompt Injection/RBAC RAG; Kutu açıkken SKU’suna göre Secure Boot/Immutable OS/fTPM 2.0/Offline Lease/M-of-N OTA."
+    "title": "6698 KVKK Temel Uyumu, Koşullu yapay zekâ & Koşullu Korven Kutu Güvenliği",
+    "summary": "Türkiye veri yerleşimi, yurt dışı aktarım kuralları & harici kanal aydınlatması, özel nitelikli veri kasası — biyometrik veriler hariç, 36–48s ihlal bildirimi; yapay zekâ açıkken kişisel veri maskeleme/komut manipülasyonu/rol bazlı yetki kurum içi bilgi arama; Kutu açıkken modeline göre güvenli açılış, kilitli işletim sistemi ve imzalı güncelleme."
   }
 ];
 
@@ -84,13 +84,13 @@ export const COMMERCIAL_SUITES = [
     "code": "P1",
     "name": "Ticari Çekirdek & CRM Başlangıç",
     "releaseGate": "Faz 1",
-    "summary": "Cari 360°, Fırsat Hattı, Akıllı Teklif (Gerçek Kâr/Vade + ATP), Satış Siparişi, Çoklu Depo/FIFO, Satınalma, 16-Hane GİB e-Belge, Cari/Kasa/Banka/Çek, Linkle Tahsilat ve Hızlı Göç."
+    "summary": "Cari 360°, Fırsat Hattı, Akıllı Teklif, Satış Siparişi, Çoklu Depo/ilk giren öncelikli, Satınalma, 16-Hane GİB e-Belge, Cari/Kasa/Banka/Çek, Linkle Tahsilat ve Hızlı Göç."
   },
   {
     "code": "P2",
-    "name": "Genel Muhasebe (TDHP) & SMMM Paketi",
+    "name": "Genel Muhasebe & SMMM Paketi",
     "releaseGate": "Faz 1",
-    "summary": "Değiştirilemez Çift Taraflı TDHP Yevmiye, Mizan/Bilanço/KDV1/7491-KDV2/MUHSGK, e-Defter Entegratör/İkincil Kopya, Masraf Merkezi, Duran Varlık/298-Ç ve Ücretsiz SMMM Büro Alanı."
+    "summary": "Değiştirilemez Çift Taraflı Hesap Planı Yevmiye, Mizan/Bilanço/KDV1/7491-KDV2/MUHSGK, e-Defter Entegratör/İkincil Kopya, Masraf Merkezi, Duran Varlık/298-Ç ve Ücretsiz SMMM Büro Alanı."
   },
   {
     "code": "P3",
@@ -102,31 +102,31 @@ export const COMMERCIAL_SUITES = [
     "code": "P4",
     "name": "Portallar, Perakende POS, E-Ticaret & Servis",
     "releaseGate": "Faz 1–2",
-    "summary": "Magic-Link Müşteri/Bayi/Tedarikçi-RFQ Portalları (Write-OTP), Destek/İç IT Masası, Saha Servis, Offline POS & VUK 507/ÖKC, Pazaryerleri (Trendyol/HB/N11/Amazon/Shopify)."
+    "summary": "güvenli tek tık bağlantılı Müşteri/Bayi/Tedarikçi-teklif toplama Portalları, Destek/İç IT Masası, Saha Servis, Offline POS & VUK 507/ÖKC, Pazaryerleri."
   },
   {
     "code": "P5",
     "name": "Üretim, Kalite, Proje & Sektör Şablonları",
     "releaseGate": "Faz 1–3",
-    "summary": "BOM/İş Emri/Fire [Faz 1], MRP/Kapasite, Fason, Maliyet Sapması, Lot İzlenebilirlik, Kalite/Bakım, Proje/İnşaat Hakediş [Faz 2] ve 5 Sektör Dikey Şablonu [Faz 3]."
+    "summary": "ürün reçetesi/İş Emri/Fire, malzeme planlama/Kapasite, Fason, Maliyet Sapması, Lot İzlenebilirlik, Kalite/Bakım, Proje/İnşaat Hakediş ve 5 Sektör Dikey Şablonu."
   },
   {
     "code": "P6",
     "name": "İnsan Kaynakları, Bordro & Business OS",
     "releaseGate": "Faz 1–3",
-    "summary": "Özlük/Self-Servis/Devir-Teslim, İzin/Vardiya/Puantaj [Faz 1]; EDYS/e-İmza/KEP, Wiki/SOP, Zimmet/Filo, İSG/Nizamiye, İşe Alım, Seyahat/Masraf [Faz 2]; Resmi Bordro/SGK, OKR, ISO/SKDM, Hukuk [Faz 2–3]."
+    "summary": "Özlük/Self-Servis/Devir-Teslim, İzin/Vardiya/Puantaj; EDYS/e-İmza/KEP, Wiki/SOP, Zimmet/Filo, İSG/Nizamiye, İşe Alım, Seyahat/Masraf; Resmi Bordro/SGK, OKR, ISO/SKDM, Hukuk [Faz 2–3]."
   },
   {
     "code": "P7",
-    "name": "Korven AI Pro, Yönetişim & Kurumsal Güvenlik",
+    "name": "Korven yapay zekâ Pro, Yönetişim & Kurumsal Güvenlik",
     "releaseGate": "Faz 1–3",
-    "summary": "Ekran Farkında AI Asistan [Faz 1]; Sesli Komut, Akıllı OCR, Sözleşme Risk Özeti, Sanal CFO/Kaçak Radarı, Tahminleme, SSO/SCIM, DLP, 4-Göz Step-Up, ESHS 5651, SIEM, KVKK m.11/İmha, Geo-DR/İzole DB [Faz 2]; Offline AI & BYOK [Faz 3]."
+    "summary": "Ekran Farkında yapay zekâ Asistan; Sesli Komut, Akıllı OCR, Sözleşme Risk Özeti, Sanal CFO/Kaçak Radarı, Tahminleme, SSO/SCIM, DLP, 4-Göz Step-Up, ESHS 5651, SIEM, KVKK m.11/İmha, Geo-DR/İzole DB; Offline yapay zekâ & BYOK."
   },
   {
     "code": "P8",
     "name": "Hibrit Korven Kutu, OT/IoT & B2B Ağı",
     "releaseGate": "Faz 1–3",
-    "summary": "Mobil Offline, OT/IoT Köprüsü (Pi CM5, DB’siz), Kart/QR PDKS, Kantar/Barkod [Faz 1]; Korven Kutu S/M (x86_64), Delta Senkron, 4G/Matbu Acil Durum, Fleet OTA, PLC/Enerji, Gigabit Drive [Faz 2]; Kutu L/AI & B2B Ağı [Faz 3]."
+    "summary": "Mobil Offline, OT/IoT Köprüsü, Kart/QR kartlı ve QR yoklama, Kantar/Barkod; Korven Kutu S/M, Delta Senkron, 4G/Matbu Acil Durum, Fleet OTA, PLC/Enerji, Gigabit Drive; Kutu L/yapay zekâ & B2B Ağı."
   }
 ];
 
@@ -143,12 +143,12 @@ export const DOMAIN_INDEX = [
   },
   {
     "code": "02",
-    "title": "TİCARİ OPERASYON: SİPARİŞ, STOK/WMS, SATINALMA & LOJİSTİK",
+    "title": "TİCARİ OPERASYON: SİPARİŞ, STOK/depo yönetimi, SATINALMA & LOJİSTİK",
     "count": 12
   },
   {
     "code": "03",
-    "title": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE (GÜNCEL TÜRKİYE MEVZUATI)",
+    "title": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE",
     "count": 24
   },
   {
@@ -158,17 +158,17 @@ export const DOMAIN_INDEX = [
   },
   {
     "code": "05",
-    "title": "SEKTÖREL DERİNLEŞME (ÜRETİM, KALİTE, PROJE & DİKEY ŞABLONLAR)",
+    "title": "SEKTÖREL DERİNLEŞME",
     "count": 14
   },
   {
     "code": "06",
-    "title": "KURUMSAL OPERASYON SİSTEMLERİ (BUSINESS OS)",
+    "title": "KURUMSAL OPERASYON SİSTEMLERİ",
     "count": 17
   },
   {
     "code": "07",
-    "title": "KORVEN AI — HER AN YANINDA YAPAY ZEKA & KARAR DESTEK",
+    "title": "KORVEN yapay zekâ — HER AN YANINDA YAPAY ZEKA & KARAR DESTEK",
     "count": 10
   },
   {
@@ -193,7 +193,7 @@ export const DOMAIN_INDEX = [
   },
   {
     "code": "99",
-    "title": "KURUMA ÖZEL İZOLE EKLENTİLER & ENTEGRASYONLAR (EK-3)",
+    "title": "KURUMA ÖZEL İZOLE EKLENTİLER & ENTEGRASYONLAR",
     "count": 3
   }
 ];
@@ -201,7 +201,7 @@ export const DOMAIN_INDEX = [
 export const ALL_CAPABILITIES = [
   {
     "code": "00.02.01",
-    "title": "Çoklu Tüzel Kişilik & Şirketler Arası (Intercompany) Karşılıklı Fatura",
+    "title": "Çoklu Tüzel Kişilik & Şirketler Arası Karşılıklı Fatura",
     "desc": "Tek hesapla kardeş şirketler arasında anlık geçiş yapar; A şirketinin B şirketine kestiği satış faturası B’de otomatik alış taslağı ve denk cari oluşturur.",
     "release": "Faz 1",
     "dep": "Opsiyonel",
@@ -209,7 +209,7 @@ export const ALL_CAPABILITIES = [
     "domainCode": "00",
     "domainTitle": "PLATFORM, ÇOKLU ŞİRKET, ONAY & ÖLÇEK OPSİYONLARI",
     "subfolderCode": "00.02",
-    "subfolderTitle": "Çoklu Şirket, Grup & Holding Yapısı (`legal_entity_id`)"
+    "subfolderTitle": "Çoklu Şirket, Grup & Holding Yapısı"
   },
   {
     "code": "00.02.02",
@@ -221,11 +221,11 @@ export const ALL_CAPABILITIES = [
     "domainCode": "00",
     "domainTitle": "PLATFORM, ÇOKLU ŞİRKET, ONAY & ÖLÇEK OPSİYONLARI",
     "subfolderCode": "00.02",
-    "subfolderTitle": "Çoklu Şirket, Grup & Holding Yapısı (`legal_entity_id`)"
+    "subfolderTitle": "Çoklu Şirket, Grup & Holding Yapısı"
   },
   {
     "code": "00.03.01",
-    "title": "Korkusuz Önizleme (Etki Simülasyonu) & İzole Personel Eğitim/Kum Alanı",
+    "title": "Korkusuz Önizleme & İzole Personel Eğitim/Kum Alanı",
     "desc": "Toplu zam, dönem kapama veya veri aktarımı öncesi canlı etki özeti üretir; yeni personel ve 14 günlük denemeler için gerçek veriye dokunmayan klon sandbox açar.",
     "release": "Faz 2",
     "dep": "Opsiyonel",
@@ -237,8 +237,8 @@ export const ALL_CAPABILITIES = [
   },
   {
     "code": "00.03.02",
-    "title": "Patron Cep Komutanlığı (Mobil Biyometrik Onay & Salt-Okunur Özet)",
-    "desc": "KORVEN Mobil/PWA içinde FaceID/Passkey ile nakit etkisini görerek tek dokunuş onay; isteğe bağlı salt-okunur günlük özet bildirimi (hassas veri maskeli).",
+    "title": "Patron Cep Komutanlığı",
+    "desc": "KORVEN Mobil/mobil web içinde biyometrik veya cihaz anahtarı ile nakit etkisini görerek tek dokunuş onay; isteğe bağlı salt-okunur günlük özet bildirimi.",
     "release": "Faz 2",
     "dep": "Opsiyonel",
     "price": "Pakete Dahil",
@@ -261,7 +261,7 @@ export const ALL_CAPABILITIES = [
   },
   {
     "code": "00.04.02",
-    "title": "Kural Tabanlı İş Otomasyonu ('Eğer X Olursa → Y Yap, Z’ye Bildir')",
+    "title": "Kural Tabanlı İş Otomasyonu",
     "desc": "Olay tetikleyicileriyle otomatik görev, bildirim, durum değişimi ve açık webhook çağrısı yürütür.",
     "release": "Faz 1",
     "dep": "Opsiyonel",
@@ -273,8 +273,8 @@ export const ALL_CAPABILITIES = [
   },
   {
     "code": "00.05.01",
-    "title": "Sıfır Kod Özel Varlık (Mini-App) Stüdyosu (JSONB Metadata Motoru)",
-    "desc": "Öngörülmemiş niş süreçler için yeni varlık tabloları (JSONB+GIN) ve formlar üretip yetki, arama ve raporlamaya otomatik bağlar.",
+    "title": "Sıfır Kod Özel Varlık Stüdyosu",
+    "desc": "Öngörülmemiş niş süreçler için yeni varlık tabloları ve formlar üretip yetki, arama ve raporlamaya otomatik bağlar.",
     "release": "Faz 3",
     "dep": "Opsiyonel",
     "price": "Sabit Aylık Eklenti",
@@ -285,8 +285,8 @@ export const ALL_CAPABILITIES = [
   },
   {
     "code": "00.05.02",
-    "title": "Kurumsal Marka Giydirme (White-Label: Özel Alan Adı, Logo, E-Posta)",
-    "desc": "Platformu ve portalları kendi alan adınız (erp.firmaniz.com), kurumsal logonuz ve gönderici e-postanızla çalıştırır.",
+    "title": "Kurumsal Marka Giydirme",
+    "desc": "Platformu ve portalları kendi alan adınız, kurumsal logonuz ve gönderici e-postanızla çalıştırır.",
     "release": "Faz 2",
     "dep": "Opsiyonel",
     "price": "Sabit Aylık Eklenti",
@@ -297,8 +297,8 @@ export const ALL_CAPABILITIES = [
   },
   {
     "code": "00.07.01",
-    "title": "Kurumsal İzole Veritabanı / Özel Küme Yerleşimi (Shard Router)",
-    "desc": "Paylaşımlı küme yerine yalnızca kuruma tahsisli ayrı PostgreSQL veritabanı ve kaynak havuzu sağlar (sıfır veri kaybıyla canlı geçiş).",
+    "title": "Kurumsal İzole Veritabanı / Özel Küme Yerleşimi",
+    "desc": "Paylaşımlı küme yerine yalnızca kuruma tahsisli ayrı veritabanı veritabanı ve kaynak havuzu sağlar.",
     "release": "Faz 2",
     "dep": "Opsiyonel",
     "price": "Kullanım / Proje / Donanım",
@@ -317,7 +317,7 @@ export const ALL_CAPABILITIES = [
     "domainCode": "01",
     "domainTitle": "CRM, SATIŞ, AKILLI TEKLİF & PAZARLAMA",
     "subfolderCode": "01.01",
-    "subfolderTitle": "Aday (Lead) & Müşteri 360° İlişki Yönetimi"
+    "subfolderTitle": "Aday & Müşteri 360° İlişki Yönetimi"
   },
   {
     "code": "01.01.02",
@@ -329,7 +329,7 @@ export const ALL_CAPABILITIES = [
     "domainCode": "01",
     "domainTitle": "CRM, SATIŞ, AKILLI TEKLİF & PAZARLAMA",
     "subfolderCode": "01.01",
-    "subfolderTitle": "Aday (Lead) & Müşteri 360° İlişki Yönetimi"
+    "subfolderTitle": "Aday & Müşteri 360° İlişki Yönetimi"
   },
   {
     "code": "01.02.01",
@@ -357,7 +357,7 @@ export const ALL_CAPABILITIES = [
   },
   {
     "code": "01.02.03",
-    "title": "Bulut Santral / VoIP (CTI) Entegrasyonu & İzinli AI Çağrı Özeti",
+    "title": "Bulut Santral / VoIP Entegrasyonu & İzinli yapay zekâ Çağrı Özeti",
     "desc": "Arayan müşterinin 360° kartını anında açar; KVKK aydınlatmalı görüşme kaydından özet ve takip görevi çıkarır.",
     "release": "Faz 2",
     "dep": "Gerektirir: 01.01.01",
@@ -369,7 +369,7 @@ export const ALL_CAPABILITIES = [
   },
   {
     "code": "01.02.04",
-    "title": "Sıcak / Soğuk Saha Satış (Plasiyer), Rut, Araç İçi Depo & Mobil Yazıcı",
+    "title": "Sıcak / Soğuk Saha Satış, Rut, Araç İçi Depo & Mobil Yazıcı",
     "desc": "GPS rut planı, araç içi canlı stok, raf fotoğrafı/rakip fiyat girişi ve Bluetooth yazıcıdan sahada anında belge çıktısı sağlar.",
     "release": "Faz 2",
     "dep": "Gerektirir: 01.01.01 + 02.02.01",
@@ -381,8 +381,8 @@ export const ALL_CAPABILITIES = [
   },
   {
     "code": "01.02.05",
-    "title": "Müşteri Memnuniyeti (NPS / CSAT) & Düşük Puan Kurtarma Alarmı",
-    "desc": "Teslimat veya destek kapanışı sonrası 1 soruluk anket yollar; düşük puan (1–3) veren müşteride yöneticiye anında kurtarma görevi açar.",
+    "title": "Müşteri Memnuniyeti & Düşük Puan Kurtarma Alarmı",
+    "desc": "Teslimat veya destek kapanışı sonrası 1 soruluk anket yollar; düşük puan veren müşteride yöneticiye anında kurtarma görevi açar.",
     "release": "Faz 2",
     "dep": "Gerektirir: 01.01.01",
     "price": "Sabit Aylık Eklenti",
@@ -393,7 +393,7 @@ export const ALL_CAPABILITIES = [
   },
   {
     "code": "01.03.01",
-    "title": "Çok Revizyonlu Teklif & İnteraktif Canlı Teklif Linki (Write-OTP Onaylı)",
+    "title": "Çok Revizyonlu Teklif & İnteraktif Canlı Teklif Linki",
     "desc": "çoklu revizyonlu ve opsiyon satırlı teklif hazırlar; şifresiz mobil linkle açılma takibi yapar, müşteri GSM/e-posta OTP doğrulamasıyla tek tıkta siparişe dönüştürür.",
     "release": "Faz 1",
     "dep": "Gerektirir: 01.01.01",
@@ -405,7 +405,7 @@ export const ALL_CAPABILITIES = [
   },
   {
     "code": "01.03.02",
-    "title": "Gerçek Kâr, Kur & Vade Maliyeti Kontrolü (Enflasyon/Faiz Koruması)",
+    "title": "Gerçek Kâr, Kur & Vade Maliyeti Kontrolü",
     "desc": "Teklif anında güncel yerine koyma maliyetini, döviz kurunu ve seçilen vadenin aylık finansman yükünü hesaplayıp gizli zararı kesilmeden uyarır.",
     "release": "Faz 1",
     "dep": "Gerektirir: 01.03.01",
@@ -417,7 +417,7 @@ export const ALL_CAPABILITIES = [
   },
   {
     "code": "01.03.03",
-    "title": "CRM İçi Canlı Stok/Termin Sözü (ATP) & Risk Limiti İstisna Onayı",
+    "title": "CRM İçi Canlı Stok/Termin Sözü & Risk Limiti İstisna Onayı",
     "desc": "Teklif ekranında canlı depo stoğunu, yoldaki tedarik/üretim tarihini ve cari risk limitini gösterir; limit aşımında finans yöneticisinden tek tık istisna onayı ister.",
     "release": "Faz 1",
     "dep": "Gerektirir: 01.03.01 + 02.02.01",
@@ -442,7 +442,7 @@ export const ALL_CAPABILITIES = [
   {
     "code": "01.04.01",
     "title": "Dinamik RFM Segmentasyonu, Çok Kanallı Kampanya & 6563 İYS İzin/Ret Yönetimi",
-    "desc": "Sipariş sıklığı ve kârlılığa göre canlı müşteri segmentleri oluşturur; 6563 ETK / İYS izin-ret senkronizasyonu (3 iş günü ret işleme takibi) ile kampanya yürütüp ROI ölçer.",
+    "desc": "Sipariş sıklığı ve kârlılığa göre canlı müşteri segmentleri oluşturur; 6563 ETK / İYS izin-ret senkronizasyonu ile kampanya yürütüp ROI ölçer.",
     "release": "Faz 2",
     "dep": "Gerektirir: 01.01.01",
     "price": "Sabit Aylık Eklenti",
@@ -459,33 +459,33 @@ export const ALL_CAPABILITIES = [
     "dep": "Opsiyonel",
     "price": "Pakete Dahil",
     "domainCode": "02",
-    "domainTitle": "TİCARİ OPERASYON: SİPARİŞ, STOK/WMS, SATINALMA & LOJİSTİK",
+    "domainTitle": "TİCARİ OPERASYON: SİPARİŞ, STOK/depo yönetimi, SATINALMA & LOJİSTİK",
     "subfolderCode": "02.01",
     "subfolderTitle": "Satış Siparişi & Fiyatlandırma"
   },
   {
     "code": "02.01.02",
-    "title": "Gelişmiş Fiyat & İskonto Matrisi (Bayi, Miktar, Tarih, Döviz, Kampanya)",
+    "title": "Gelişmiş Fiyat & İskonto Matrisi",
     "desc": "Müşteri grubuna, alım adedine, ödeme vadesine ve geçerlilik tarihine göre çok kademeli fiyat/iskonto kuralları uygular.",
     "release": "Faz 1",
     "dep": "Gerektirir: 02.01.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "02",
-    "domainTitle": "TİCARİ OPERASYON: SİPARİŞ, STOK/WMS, SATINALMA & LOJİSTİK",
+    "domainTitle": "TİCARİ OPERASYON: SİPARİŞ, STOK/depo yönetimi, SATINALMA & LOJİSTİK",
     "subfolderCode": "02.01",
     "subfolderTitle": "Satış Siparişi & Fiyatlandırma"
   },
   {
     "code": "02.02.01",
-    "title": "Çoklu Depo, Varyant/Birim, FIFO/Ortalama Maliyet & Kritik Stok/Reorder",
-    "desc": "Merkez/şube/transfer depoları, renk-beden varyantları, koli-adet çevrimi, Hub-otoriteli FIFO/ortalama + yerine koyma maliyeti ve kritik stok yeniden sipariş uyarısı.",
+    "title": "Çoklu Depo, Varyant/Birim, ilk giren öncelikli/Ortalama Maliyet & Kritik Stok/Reorder",
+    "desc": "Merkez/şube/transfer depoları, renk-beden varyantları, koli-adet çevrimi, Hub-otoriteli ilk giren öncelikli/ortalama + yerine koyma maliyeti ve kritik stok yeniden sipariş uyarısı.",
     "release": "Faz 1",
     "dep": "Opsiyonel",
     "price": "Pakete Dahil",
     "domainCode": "02",
-    "domainTitle": "TİCARİ OPERASYON: SİPARİŞ, STOK/WMS, SATINALMA & LOJİSTİK",
+    "domainTitle": "TİCARİ OPERASYON: SİPARİŞ, STOK/depo yönetimi, SATINALMA & LOJİSTİK",
     "subfolderCode": "02.02",
-    "subfolderTitle": "Stok & Depo Yönetimi (WMS)"
+    "subfolderTitle": "Stok & Depo Yönetimi"
   },
   {
     "code": "02.02.02",
@@ -495,33 +495,33 @@ export const ALL_CAPABILITIES = [
     "dep": "Gerektirir: 02.02.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "02",
-    "domainTitle": "TİCARİ OPERASYON: SİPARİŞ, STOK/WMS, SATINALMA & LOJİSTİK",
+    "domainTitle": "TİCARİ OPERASYON: SİPARİŞ, STOK/depo yönetimi, SATINALMA & LOJİSTİK",
     "subfolderCode": "02.02",
-    "subfolderTitle": "Stok & Depo Yönetimi (WMS)"
+    "subfolderTitle": "Stok & Depo Yönetimi"
   },
   {
     "code": "02.02.03",
-    "title": "Lot / Seri Numarası, Son Kullanma Tarihi (SKT) & FEFO Çıkış Kuralı",
-    "desc": "Parti/seri numarası izler; son kullanma tarihi en yakın lotun önce sevk edilmesini (FEFO) ve ileri/geri izlenebilirliği sağlar.",
+    "title": "Lot / Seri Numarası, Son Kullanma Tarihi & son kullanma öncelikli Çıkış Kuralı",
+    "desc": "Parti/seri numarası izler; son kullanma tarihi en yakın lotun önce sevk edilmesini ve ileri/geri izlenebilirliği sağlar.",
     "release": "Faz 1",
     "dep": "Gerektirir: 02.02.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "02",
-    "domainTitle": "TİCARİ OPERASYON: SİPARİŞ, STOK/WMS, SATINALMA & LOJİSTİK",
+    "domainTitle": "TİCARİ OPERASYON: SİPARİŞ, STOK/depo yönetimi, SATINALMA & LOJİSTİK",
     "subfolderCode": "02.02",
-    "subfolderTitle": "Stok & Depo Yönetimi (WMS)"
+    "subfolderTitle": "Stok & Depo Yönetimi"
   },
   {
     "code": "02.02.04",
-    "title": "Raf / Koridor / Hücre Lokasyon Yönetimi & Dalga (Wave) Toplama",
+    "title": "Raf / Koridor / Hücre Lokasyon Yönetimi & Dalga Toplama",
     "desc": "Ürünlerin raf gözlerini yönetir, depocuya en kısa yürüme rotasıyla toplu sipariş toplama listesi çıkarır.",
     "release": "Faz 2",
     "dep": "Gerektirir: 02.02.02",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "02",
-    "domainTitle": "TİCARİ OPERASYON: SİPARİŞ, STOK/WMS, SATINALMA & LOJİSTİK",
+    "domainTitle": "TİCARİ OPERASYON: SİPARİŞ, STOK/depo yönetimi, SATINALMA & LOJİSTİK",
     "subfolderCode": "02.02",
-    "subfolderTitle": "Stok & Depo Yönetimi (WMS)"
+    "subfolderTitle": "Stok & Depo Yönetimi"
   },
   {
     "code": "02.03.01",
@@ -531,19 +531,19 @@ export const ALL_CAPABILITIES = [
     "dep": "Opsiyonel",
     "price": "Pakete Dahil",
     "domainCode": "02",
-    "domainTitle": "TİCARİ OPERASYON: SİPARİŞ, STOK/WMS, SATINALMA & LOJİSTİK",
+    "domainTitle": "TİCARİ OPERASYON: SİPARİŞ, STOK/depo yönetimi, SATINALMA & LOJİSTİK",
     "subfolderCode": "02.03",
     "subfolderTitle": "Satınalma & İthalat Maliyet Dağıtımı"
   },
   {
     "code": "02.03.02",
-    "title": "İthalat Dosyası & Maliyet Dağıtımı (Landed Cost)",
+    "title": "İthalat Dosyası & Maliyet Dağıtımı",
     "desc": "Gümrük vergisi, navlun, sigorta, ardiye ve müşavirlik masraflarını ağırlık/tutar/hacim anahtarıyla ithal ürünlerin birim maliyetine dağıtır.",
     "release": "Faz 2",
     "dep": "Gerektirir: 02.03.01 + 02.02.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "02",
-    "domainTitle": "TİCARİ OPERASYON: SİPARİŞ, STOK/WMS, SATINALMA & LOJİSTİK",
+    "domainTitle": "TİCARİ OPERASYON: SİPARİŞ, STOK/depo yönetimi, SATINALMA & LOJİSTİK",
     "subfolderCode": "02.03",
     "subfolderTitle": "Satınalma & İthalat Maliyet Dağıtımı"
   },
@@ -555,103 +555,103 @@ export const ALL_CAPABILITIES = [
     "dep": "Gerektirir: 02.01.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "02",
-    "domainTitle": "TİCARİ OPERASYON: SİPARİŞ, STOK/WMS, SATINALMA & LOJİSTİK",
+    "domainTitle": "TİCARİ OPERASYON: SİPARİŞ, STOK/depo yönetimi, SATINALMA & LOJİSTİK",
     "subfolderCode": "02.04",
     "subfolderTitle": "Lojistik, Sevkiyat & Dış Ticaret Evrakları"
   },
   {
     "code": "02.04.02",
-    "title": "Kargo Firmaları Entegrasyon Adaptörü (Barkod & Teslimat Takibi)",
+    "title": "Kargo Firmaları Entegrasyon Adaptörü",
     "desc": "Anlaşmalı kargolara tek tıkla gönderi açar, kargo barkodu basar ve teslimat durumunu müşteriye otomatik bildirir.",
     "release": "Faz 1",
     "dep": "Gerektirir: 02.01.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "02",
-    "domainTitle": "TİCARİ OPERASYON: SİPARİŞ, STOK/WMS, SATINALMA & LOJİSTİK",
+    "domainTitle": "TİCARİ OPERASYON: SİPARİŞ, STOK/depo yönetimi, SATINALMA & LOJİSTİK",
     "subfolderCode": "02.04",
     "subfolderTitle": "Lojistik, Sevkiyat & Dış Ticaret Evrakları"
   },
   {
     "code": "02.04.03",
-    "title": "Kendi Araç Filosuyla Dağıtım & Mobil Teslimat Kanıtı (İmza + Foto + GPS)",
+    "title": "Kendi Araç Filosuyla Dağıtım & Mobil Teslimat Kanıtı",
     "desc": "Şoför mobil ekranından teslimat anında alıcı imzası, koli fotoğrafı ve konum kaydederek teslimat uyuşmazlıklarını azaltır.",
     "release": "Faz 2",
     "dep": "Gerektirir: 02.04.01",
     "price": "Koltuk / Birim Bazlı",
     "domainCode": "02",
-    "domainTitle": "TİCARİ OPERASYON: SİPARİŞ, STOK/WMS, SATINALMA & LOJİSTİK",
+    "domainTitle": "TİCARİ OPERASYON: SİPARİŞ, STOK/depo yönetimi, SATINALMA & LOJİSTİK",
     "subfolderCode": "02.04",
     "subfolderTitle": "Lojistik, Sevkiyat & Dış Ticaret Evrakları"
   },
   {
     "code": "02.04.04",
-    "title": "İthalat / İhracat Evrak Seti (Proforma, Çeki Listesi, ATR, Menşe, GÇB)",
+    "title": "İthalat / İhracat Evrak Seti",
     "desc": "Çok dilli ihracat evraklarını ve GÇB kapanış tarihlerini fatura ve KDV iadesiyle bağlı yönetir.",
     "release": "Faz 2",
     "dep": "Gerektirir: 03.01.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "02",
-    "domainTitle": "TİCARİ OPERASYON: SİPARİŞ, STOK/WMS, SATINALMA & LOJİSTİK",
+    "domainTitle": "TİCARİ OPERASYON: SİPARİŞ, STOK/depo yönetimi, SATINALMA & LOJİSTİK",
     "subfolderCode": "02.04",
     "subfolderTitle": "Lojistik, Sevkiyat & Dış Ticaret Evrakları"
   },
   {
     "code": "03.01.01",
-    "title": "Tüm Fatura Tipleri (Tevkifat/İstisna/ÖTV) & Kur/Vade Farkı Faturası",
-    "desc": "VUK 573/589 (2026 0 TL bilanço e-Arşiv kuralı) ve VUK m.231/5 (7 gün / dönem taşma kontrolü) uyumlu fatura ve otomatik kur/vade farkı hesabı.",
+    "title": "Tüm Fatura Tipleri & Kur/Vade Farkı Faturası",
+    "desc": "VUK 573/589 ve VUK m.231/5 uyumlu fatura ve otomatik kur/vade farkı hesabı.",
     "release": "Faz 1",
     "dep": "Opsiyonel",
     "price": "Pakete Dahil",
     "domainCode": "03",
-    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE (GÜNCEL TÜRKİYE MEVZUATI)",
+    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE",
     "subfolderCode": "03.01",
     "subfolderTitle": "Faturalama, GİB e-Belge Merkezi & Dijital Mutabakat"
   },
   {
     "code": "03.01.02",
     "title": "GİB e-Fatura, e-Arşiv, e-İrsaliye, e-SMM, e-Müstahsil & 8 Gün Ticari SLA",
-    "desc": "16 haneli UBL-TR (F012026000000142) entegratör adaptörü, gelen ticari e-faturalarda 8 günlük kabul/ret SLA alarmı ve e-Arşiv iptal/rapor takibi.",
+    "desc": "16 haneli standart e-Fatura entegratör adaptörü, gelen ticari e-faturalarda 8 günlük kabul/ret SLA alarmı ve e-Arşiv iptal/rapor takibi.",
     "release": "Faz 1",
     "dep": "Gerektirir: 03.01.01",
     "price": "Kullanım / Proje / Donanım",
     "domainCode": "03",
-    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE (GÜNCEL TÜRKİYE MEVZUATI)",
+    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE",
     "subfolderCode": "03.01",
     "subfolderTitle": "Faturalama, GİB e-Belge Merkezi & Dijital Mutabakat"
   },
   {
     "code": "03.01.04",
     "title": "Mobil / WhatsApp Fiş, Alış Faturası & Personel Masraf OCR",
-    "desc": "Fiş/fatura fotoğrafından VKN, tarih, KDV ve tutarı okuyup pHash + mükerrerlik kontrolüyle onay bekleyen taslak oluşturur (ortak OCR kontör havuzu).",
+    "desc": "Fiş/fatura fotoğrafından VKN, tarih, KDV ve tutarı okuyup pHash + mükerrerlik kontrolüyle onay bekleyen taslak oluşturur.",
     "release": "Faz 1",
     "dep": "Gerektirir: 03.01.01",
     "price": "Kullanım / Proje / Donanım",
     "domainCode": "03",
-    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE (GÜNCEL TÜRKİYE MEVZUATI)",
+    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE",
     "subfolderCode": "03.01",
     "subfolderTitle": "Faturalama, GİB e-Belge Merkezi & Dijital Mutabakat"
   },
   {
     "code": "03.01.05",
     "title": "Tek Tıkla Dijital Cari Bakiye & e-Belge Satır Mutabakatı",
-    "desc": "VUK 565 sonrası güncel cari bakiye ve fatura mutabakatı: Write-OTP doğrulamalı 'Mutabıkım / Fark Var + Ekstre Yükle' akışı ve arşiv kaydı.",
+    "desc": "VUK 565 sonrası güncel cari bakiye ve fatura mutabakatı: tek kullanımlık onay kodu doğrulamalı 'Mutabıkım / Fark Var + Ekstre Yükle' akışı ve arşiv kaydı.",
     "release": "Faz 1",
     "dep": "Gerektirir: 03.01.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "03",
-    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE (GÜNCEL TÜRKİYE MEVZUATI)",
+    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE",
     "subfolderCode": "03.01",
     "subfolderTitle": "Faturalama, GİB e-Belge Merkezi & Dijital Mutabakat"
   },
   {
     "code": "03.02.01",
     "title": "Çoklu Döviz Cari Hesap, Kasa, Banka & Dinamik Risk Limiti Blokajı",
-    "desc": "TRY/USD/EUR cari ekstre, yaşlandırma ve (Açık Hesap + Kendi Çeki + Ciro Çeki − Teminat Mektubu) formüllü otomatik sipariş/sevkiyat risk blokajı.",
+    "desc": "TRY/USD/EUR cari ekstre, yaşlandırma ve formüllü otomatik sipariş/sevkiyat risk blokajı.",
     "release": "Faz 1",
     "dep": "Opsiyonel",
     "price": "Pakete Dahil",
     "domainCode": "03",
-    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE (GÜNCEL TÜRKİYE MEVZUATI)",
+    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE",
     "subfolderCode": "03.02",
     "subfolderTitle": "Finans, Nakit Akışı, Çek/Senet & Hazine Yönetimi"
   },
@@ -663,43 +663,43 @@ export const ALL_CAPABILITIES = [
     "dep": "Gerektirir: 03.02.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "03",
-    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE (GÜNCEL TÜRKİYE MEVZUATI)",
+    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE",
     "subfolderCode": "03.02",
     "subfolderTitle": "Finans, Nakit Akışı, Çek/Senet & Hazine Yönetimi"
   },
   {
     "code": "03.02.03",
-    "title": "Banka Entegrasyonu (6493 Uyumlu H2H/YÖS) & Akıllı Fatura Eşleştirme",
-    "desc": "Ekran kazıma yapmadan doğrudan banka API veya TCMB lisanslı YÖS (HBHS) adaptörüyle salt-okunur ekstre çeker, parçalı/toplu EFT’leri faturalarla eşleştirir.",
+    "title": "Banka Entegrasyonu & Akıllı Fatura Eşleştirme",
+    "desc": "Ekran kazıma yapmadan doğrudan banka API veya TCMB lisanslı YÖS adaptörüyle salt-okunur ekstre çeker, parçalı/toplu EFT’leri faturalarla eşleştirir.",
     "release": "Faz 1",
     "dep": "Gerektirir: 03.02.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "03",
-    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE (GÜNCEL TÜRKİYE MEVZUATI)",
+    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE",
     "subfolderCode": "03.02",
     "subfolderTitle": "Finans, Nakit Akışı, Çek/Senet & Hazine Yönetimi"
   },
   {
     "code": "03.02.04",
-    "title": "Sanal POS & Tek Tık Linkle/QR Online Tahsilat (PCI-DSS SAQ-A)",
+    "title": "Sanal POS & Tek Tık Linkle/QR Online Tahsilat",
     "desc": "KORVEN fon tutmadan müşterinin kendi Sanal POS/lisanslı ödeme kuruluşuna yönlendirir; ödeme onaylandığı an cari kapanır ve yevmiye taslağı/fişi oluşur.",
     "release": "Faz 1",
     "dep": "Gerektirir: 03.02.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "03",
-    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE (GÜNCEL TÜRKİYE MEVZUATI)",
+    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE",
     "subfolderCode": "03.02",
     "subfolderTitle": "Finans, Nakit Akışı, Çek/Senet & Hazine Yönetimi"
   },
   {
     "code": "03.02.05",
-    "title": "What-If Nakit Akışı Simülatörü (Kur, Vade & Gecikme Stres Testi)",
+    "title": "What-If Nakit Akışı Simülatörü",
     "desc": "30–180 günlük çek, maaş, vergi ve alacak takviminde kur artışı veya tahsilat gecikmesi senaryolarıyla nakit açığı gününü önceden gösterir.",
     "release": "Faz 2",
     "dep": "Gerektirir: 03.02.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "03",
-    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE (GÜNCEL TÜRKİYE MEVZUATI)",
+    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE",
     "subfolderCode": "03.02",
     "subfolderTitle": "Finans, Nakit Akışı, Çek/Senet & Hazine Yönetimi"
   },
@@ -711,7 +711,7 @@ export const ALL_CAPABILITIES = [
     "dep": "Gerektirir: 03.02.01",
     "price": "Kullanım / Proje / Donanım",
     "domainCode": "03",
-    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE (GÜNCEL TÜRKİYE MEVZUATI)",
+    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE",
     "subfolderCode": "03.02",
     "subfolderTitle": "Finans, Nakit Akışı, Çek/Senet & Hazine Yönetimi"
   },
@@ -723,7 +723,7 @@ export const ALL_CAPABILITIES = [
     "dep": "Gerektirir: 03.02.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "03",
-    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE (GÜNCEL TÜRKİYE MEVZUATI)",
+    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE",
     "subfolderCode": "03.02",
     "subfolderTitle": "Finans, Nakit Akışı, Çek/Senet & Hazine Yönetimi"
   },
@@ -735,7 +735,7 @@ export const ALL_CAPABILITIES = [
     "dep": "Gerektirir: 03.02.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "03",
-    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE (GÜNCEL TÜRKİYE MEVZUATI)",
+    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE",
     "subfolderCode": "03.02",
     "subfolderTitle": "Finans, Nakit Akışı, Çek/Senet & Hazine Yönetimi"
   },
@@ -747,7 +747,7 @@ export const ALL_CAPABILITIES = [
     "dep": "Gerektirir: 03.02.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "03",
-    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE (GÜNCEL TÜRKİYE MEVZUATI)",
+    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE",
     "subfolderCode": "03.02",
     "subfolderTitle": "Finans, Nakit Akışı, Çek/Senet & Hazine Yönetimi"
   },
@@ -759,57 +759,57 @@ export const ALL_CAPABILITIES = [
     "dep": "Gerektirir: 03.02.05",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "03",
-    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE (GÜNCEL TÜRKİYE MEVZUATI)",
+    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE",
     "subfolderCode": "03.02",
     "subfolderTitle": "Finans, Nakit Akışı, Çek/Senet & Hazine Yönetimi"
   },
   {
     "code": "03.03.01",
-    "title": "TDHP Çift Taraflı Yevmiye, Mizan/Bilanço, Dönem Kilidi & Vergi Hazırlığı",
-    "desc": "Otomatik yevmiye, ters kayıt, dönem kilidi, SMM/kur değerleme kapanış fişleri ile KDV1, 7491 KDV-2 (ödeme-indirim kontrolü), MUHSGK, GEKAP ve Geçici/Asgari Kurumlar hazırlığı.",
+    "title": "Hesap Planı Çift Taraflı Yevmiye, Mizan/Bilanço, Dönem Kilidi & Vergi Hazırlığı",
+    "desc": "Otomatik yevmiye, ters kayıt, dönem kilidi, SMM/kur değerleme kapanış fişleri ile KDV1, 7491 KDV-2, MUHSGK, GEKAP ve Geçici/Asgari Kurumlar hazırlığı.",
     "release": "Faz 1",
     "dep": "Opsiyonel",
     "price": "Pakete Dahil",
     "domainCode": "03",
-    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE (GÜNCEL TÜRKİYE MEVZUATI)",
+    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE",
     "subfolderCode": "03.03",
-    "subfolderTitle": "Genel Muhasebe (TDHP), Vergi Hazırlığı & SMMM İş Birliği"
+    "subfolderTitle": "Genel Muhasebe, Vergi Hazırlığı & SMMM İş Birliği"
   },
   {
     "code": "03.03.02",
     "title": "e-Defter & GİB Berat Entegratör Adaptörü + İkincil Kopya Takibi",
-    "desc": "1 Ocak 2025 bilanço zorunluluğuna uyumlu; onaylı özel entegratör üzerinden Aylık/3 Aylık berat (Gelir: 4. ayın 10’u / Kurumlar: 14’ü) ve GİB İkincil Kopya kontrolü.",
+    "desc": "1 Ocak 2025 bilanço zorunluluğuna uyumlu; onaylı özel entegratör üzerinden Aylık/3 Aylık berat ve GİB İkincil Kopya kontrolü.",
     "release": "Faz 1",
     "dep": "Gerektirir: 03.03.01",
     "price": "Kullanım / Proje / Donanım",
     "domainCode": "03",
-    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE (GÜNCEL TÜRKİYE MEVZUATI)",
+    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE",
     "subfolderCode": "03.03",
-    "subfolderTitle": "Genel Muhasebe (TDHP), Vergi Hazırlığı & SMMM İş Birliği"
+    "subfolderTitle": "Genel Muhasebe, Vergi Hazırlığı & SMMM İş Birliği"
   },
   {
     "code": "03.03.03",
-    "title": "Güncel SGK Teşvikleri & KDV İade Taslak Hazırlık Radarı (SMMM/YMM)",
-    "desc": "Tarihe duyarlı yürürlükteki SGK teşviklerini (5510, 6111, 14857, 5746 vb.) ve KDV iadesi listelerini SMMM/yetkili YMM (3568 m.12) tasdikine hazır taslak olarak derler.",
+    "title": "Güncel SGK Teşvikleri & KDV İade Taslak Hazırlık Radarı",
+    "desc": "Tarihe duyarlı yürürlükteki SGK teşviklerini ve KDV iadesi listelerini SMMM/yetkili YMM tasdikine hazır taslak olarak derler.",
     "release": "Faz 2",
     "dep": "Gerektirir: 03.03.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "03",
-    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE (GÜNCEL TÜRKİYE MEVZUATI)",
+    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE",
     "subfolderCode": "03.03",
-    "subfolderTitle": "Genel Muhasebe (TDHP), Vergi Hazırlığı & SMMM İş Birliği"
+    "subfolderTitle": "Genel Muhasebe, Vergi Hazırlığı & SMMM İş Birliği"
   },
   {
     "code": "03.03.04",
-    "title": "Vergi İnceleme Ön Kontrol & Mali Risk Uyarı Radarı (Gece Taraması)",
+    "title": "Vergi İnceleme Ön Kontrol & Mali Risk Uyarı Radarı",
     "desc": "Her gece 100 Kasa/131 Ortaklar adat sinyali, 7 gün e-fatura süresi, eksi stok ve irsaliye-fatura tarih tutarsızlığını tarayıp mali müşavir kontrolüne sunar.",
     "release": "Faz 2",
     "dep": "Gerektirir: 03.03.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "03",
-    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE (GÜNCEL TÜRKİYE MEVZUATI)",
+    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE",
     "subfolderCode": "03.03",
-    "subfolderTitle": "Genel Muhasebe (TDHP), Vergi Hazırlığı & SMMM İş Birliği"
+    "subfolderTitle": "Genel Muhasebe, Vergi Hazırlığı & SMMM İş Birliği"
   },
   {
     "code": "03.03.05",
@@ -819,9 +819,9 @@ export const ALL_CAPABILITIES = [
     "dep": "Gerektirir: 03.03.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "03",
-    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE (GÜNCEL TÜRKİYE MEVZUATI)",
+    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE",
     "subfolderCode": "03.03",
-    "subfolderTitle": "Genel Muhasebe (TDHP), Vergi Hazırlığı & SMMM İş Birliği"
+    "subfolderTitle": "Genel Muhasebe, Vergi Hazırlığı & SMMM İş Birliği"
   },
   {
     "code": "03.03.06",
@@ -831,61 +831,61 @@ export const ALL_CAPABILITIES = [
     "dep": "Gerektirir: 03.03.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "03",
-    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE (GÜNCEL TÜRKİYE MEVZUATI)",
+    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE",
     "subfolderCode": "03.03",
-    "subfolderTitle": "Genel Muhasebe (TDHP), Vergi Hazırlığı & SMMM İş Birliği"
+    "subfolderTitle": "Genel Muhasebe, Vergi Hazırlığı & SMMM İş Birliği"
   },
   {
     "code": "03.03.07",
-    "title": "Ücretsiz Mali Müşavir (SMMM) Canlı Çalışma Alanı & Büro Paneli",
-    "desc": "Mali müşavire ücretsiz çoklu mükellef erişimi, eksik belge bayrağı ve Luca/Zirve fiş dışa aktarımı sunar (3568 uyumlu — ticari komisyon içermez).",
+    "title": "Ücretsiz Mali Müşavir Canlı Çalışma Alanı & Büro Paneli",
+    "desc": "Mali müşavire ücretsiz çoklu mükellef erişimi, eksik belge bayrağı ve Luca/Zirve fiş dışa aktarımı sunar.",
     "release": "Faz 1",
     "dep": "Opsiyonel",
     "price": "Pakete Dahil",
     "domainCode": "03",
-    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE (GÜNCEL TÜRKİYE MEVZUATI)",
+    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE",
     "subfolderCode": "03.03",
-    "subfolderTitle": "Genel Muhasebe (TDHP), Vergi Hazırlığı & SMMM İş Birliği"
+    "subfolderTitle": "Genel Muhasebe, Vergi Hazırlığı & SMMM İş Birliği"
   },
   {
     "code": "03.03.08",
     "title": "VUK + IFRS / UFRS Paralel Defter & Çoklu Ülke/Dil Mali Raporlama",
-    "desc": "Uluslararası ortaklı/şubeli kurumlar için yerel vergi defteri (TDHP) ile IFRS/UFRS raporlamasını aynı kayıttan paralel üretir.",
+    "desc": "Uluslararası ortaklı/şubeli kurumlar için yerel vergi defteri ile IFRS/UFRS raporlamasını aynı kayıttan paralel üretir.",
     "release": "Faz 3",
     "dep": "Gerektirir: 03.03.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "03",
-    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE (GÜNCEL TÜRKİYE MEVZUATI)",
+    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE",
     "subfolderCode": "03.03",
-    "subfolderTitle": "Genel Muhasebe (TDHP), Vergi Hazırlığı & SMMM İş Birliği"
+    "subfolderTitle": "Genel Muhasebe, Vergi Hazırlığı & SMMM İş Birliği"
   },
   {
     "code": "03.04.01",
-    "title": "Self-Servis Veri Göçü (Logo/Mikro/Netsis/Excel/Vergi Levhası) & Mizan Kanıtı",
+    "title": "Self-Servis Veri Göçü & Mizan Kanıtı",
     "desc": "Karakter temizliği, bulanık mükerrer cari birleştirme ve canlıya geçiş öncesi eski sistem ↔ KORVEN %100 mizan eşitlik doğrulama raporu.",
     "release": "Faz 1",
     "dep": "Opsiyonel",
     "price": "Pakete Dahil",
     "domainCode": "03",
-    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE (GÜNCEL TÜRKİYE MEVZUATI)",
+    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE",
     "subfolderCode": "03.04",
-    "subfolderTitle": "Hızlı Veri Göçü & Gölge Modu (Shadow Run)"
+    "subfolderTitle": "Hızlı Veri Göçü & Gölge Modu"
   },
   {
     "code": "03.04.02",
-    "title": "Gölge Modu (Shadow Run — Eski ERP Kapanmadan 30 Gün Paralel İkiz)",
+    "title": "Gölge Modu",
     "desc": "Mevcut ERP kapatılmadan salt-okunur GİB/banka aynasıyla 30 gün paralel çalışır; kurulum bedeli 12 ay aboneliğe geçişte %100 mahsup edilir.",
     "release": "Faz 2",
     "dep": "Opsiyonel",
     "price": "Kullanım / Proje / Donanım",
     "domainCode": "03",
-    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE (GÜNCEL TÜRKİYE MEVZUATI)",
+    "domainTitle": "FATURALAMA, FİNANS, HAZİNE & MUHASEBE",
     "subfolderCode": "03.04",
-    "subfolderTitle": "Hızlı Veri Göçü & Gölge Modu (Shadow Run)"
+    "subfolderTitle": "Hızlı Veri Göçü & Gölge Modu"
   },
   {
     "code": "04.01.01",
-    "title": "Müşteri Self-Servis Portalı (Canlı Ekstre, e-Fatura PDF, Online Ödeme)",
+    "title": "Müşteri Self-Servis Portalı",
     "desc": "Müşteri muhasebeyi aramadan ekstresini ve faturalarını indirir, sipariş durumunu izler ve kredi kartıyla tek tıkla ödeme yapar.",
     "release": "Faz 1",
     "dep": "Opsiyonel",
@@ -893,11 +893,11 @@ export const ALL_CAPABILITIES = [
     "domainCode": "04",
     "domainTitle": "PORTALLAR, PERAKENDE POS, E-TİCARET & DESTEK/SERVİS",
     "subfolderCode": "04.01",
-    "subfolderTitle": "Şifresiz (Magic-Link + Write-OTP) Dış Paydaş Portalları"
+    "subfolderTitle": "Şifresiz Dış Paydaş Portalları"
   },
   {
     "code": "04.01.02",
-    "title": "B2B Bayi Sipariş Portalı (Özel Fiyat, Kampanya, Kredi Limiti, Hızlı Sipariş)",
+    "title": "B2B Bayi Sipariş Portalı",
     "desc": "Bayiler 7/24 kendi fiyat/iskontolarını görerek kredi limitleri dahilinde doğrudan ERP’ye düşen toplu sipariş verir.",
     "release": "Faz 1",
     "dep": "Gerektirir: 04.01.01 + 02.01.01",
@@ -905,11 +905,11 @@ export const ALL_CAPABILITIES = [
     "domainCode": "04",
     "domainTitle": "PORTALLAR, PERAKENDE POS, E-TİCARET & DESTEK/SERVİS",
     "subfolderCode": "04.01",
-    "subfolderTitle": "Şifresiz (Magic-Link + Write-OTP) Dış Paydaş Portalları"
+    "subfolderTitle": "Şifresiz Dış Paydaş Portalları"
   },
   {
     "code": "04.01.03",
-    "title": "Tedarikçi Self-Servis & Şifresiz İhale/Teklif Toplama Portalı (RFQ)",
+    "title": "Tedarikçi Self-Servis & Şifresiz İhale/Teklif Toplama Portalı",
     "desc": "Çoklu tedarikçiye teklif linki yollar; Fiyat + Vade + Teslim Süresi + Performans matrisinde kıyaslayıp sipariş onayı ve ödeme takibini yürütür.",
     "release": "Faz 2",
     "dep": "Gerektirir: 02.03.01",
@@ -917,11 +917,11 @@ export const ALL_CAPABILITIES = [
     "domainCode": "04",
     "domainTitle": "PORTALLAR, PERAKENDE POS, E-TİCARET & DESTEK/SERVİS",
     "subfolderCode": "04.01",
-    "subfolderTitle": "Şifresiz (Magic-Link + Write-OTP) Dış Paydaş Portalları"
+    "subfolderTitle": "Şifresiz Dış Paydaş Portalları"
   },
   {
     "code": "04.02.01",
-    "title": "Çok Kanallı Destek Masası (Müşteri & İç IT/İdari Ticket, SLA, Bilgi Tabanı)",
+    "title": "Çok Kanallı Destek Masası",
     "desc": "Müşteri şikâyetlerini ve şirket içi IT/idari talepleri SLA sayaçlarıyla takip eder; ilgili müşteri/demirbaş geçmişini aynı ekranda açar.",
     "release": "Faz 1",
     "dep": "Opsiyonel",
@@ -929,7 +929,7 @@ export const ALL_CAPABILITIES = [
     "domainCode": "04",
     "domainTitle": "PORTALLAR, PERAKENDE POS, E-TİCARET & DESTEK/SERVİS",
     "subfolderCode": "04.02",
-    "subfolderTitle": "Destek Masası (Müşteri + İç IT) & Saha Servis"
+    "subfolderTitle": "Destek Masası & Saha Servis"
   },
   {
     "code": "04.02.02",
@@ -941,7 +941,7 @@ export const ALL_CAPABILITIES = [
     "domainCode": "04",
     "domainTitle": "PORTALLAR, PERAKENDE POS, E-TİCARET & DESTEK/SERVİS",
     "subfolderCode": "04.02",
-    "subfolderTitle": "Destek Masası (Müşteri + İç IT) & Saha Servis"
+    "subfolderTitle": "Destek Masası & Saha Servis"
   },
   {
     "code": "04.02.03",
@@ -953,12 +953,12 @@ export const ALL_CAPABILITIES = [
     "domainCode": "04",
     "domainTitle": "PORTALLAR, PERAKENDE POS, E-TİCARET & DESTEK/SERVİS",
     "subfolderCode": "04.02",
-    "subfolderTitle": "Destek Masası (Müşteri + İç IT) & Saha Servis"
+    "subfolderTitle": "Destek Masası & Saha Servis"
   },
   {
     "code": "04.03.01",
-    "title": "Offline-First Hızlı Kasa & VUK 507 (GMÖEBYS) Android POS / SoftPOS",
-    "desc": "İnternet kesintisinde yerel kuyrukla satış, çoklu ödeme, vardiya Z-raporu ve donanım kutusu gerektirmeyen bulut/Android POS (VUK 507/598) entegrasyonu.",
+    "title": "Offline-First Hızlı Kasa & VUK 507 Android POS / SoftPOS",
+    "desc": "İnternet kesintisinde yerel kuyrukla satış, çoklu ödeme, vardiya Z-raporu ve donanım kutusu gerektirmeyen bulut/Android POS entegrasyonu.",
     "release": "Faz 1",
     "dep": "Gerektirir: 02.02.01",
     "price": "Koltuk / Birim Bazlı",
@@ -969,7 +969,7 @@ export const ALL_CAPABILITIES = [
   },
   {
     "code": "04.03.02",
-    "title": "Klasik Donanım Yeni Nesil ÖKC (GMP3/TSM) Yerel Kasa Köprüsü",
+    "title": "Klasik Donanım Yeni Nesil ÖKC Yerel Kasa Köprüsü",
     "desc": "Mevcut fiziki YN-ÖKC cihazlarına kasa PC köprüsü veya x86 Korven Kutu üzerinden tutar aktararak hatalı tuşlamayı önler.",
     "release": "Faz 1",
     "dep": "Gerektirir: 04.03.01",
@@ -981,8 +981,8 @@ export const ALL_CAPABILITIES = [
   },
   {
     "code": "04.03.03",
-    "title": "Mağaza Kampanyaları, Sadakat Puanı & Hediye Çeki (Hub-Otoriteli)",
-    "desc": "'3 al 2 öde', sepet indirimi, puan kazanma/harcama ve hediye çeki kuralları (çifte harcamayı önlemek için puan/çek harcaması çevrimiçi Hub doğrulamalıdır).",
+    "title": "Mağaza Kampanyaları, Sadakat Puanı & Hediye Çeki",
+    "desc": "'3 al 2 öde', sepet indirimi, puan kazanma/harcama ve hediye çeki kuralları.",
     "release": "Faz 2",
     "dep": "Gerektirir: 04.03.01",
     "price": "Sabit Aylık Eklenti",
@@ -993,8 +993,8 @@ export const ALL_CAPABILITIES = [
   },
   {
     "code": "04.04.01",
-    "title": "Pazaryeri Merkezi (Trendyol/HB/N11/Amazon TR/Shopify), e-Arşiv & 6502 İade SLA",
-    "desc": "Sipariş toplama, stok/fiyat ve son 30 gün en düşük indirimli fiyat kaydı, toplu kargo/e-Arşiv, komisyon mutabakatı ve 6502 (2026) 14+10+14 gün cayma/iade SLA takibi.",
+    "title": "Pazaryeri Merkezi, e-Arşiv & 6502 İade SLA",
+    "desc": "Sipariş toplama, stok/fiyat ve son 30 gün en düşük indirimli fiyat kaydı, toplu kargo/e-Arşiv, komisyon mutabakatı ve 6502 14+10+14 gün cayma/iade SLA takibi.",
     "release": "Faz 1",
     "dep": "Gerektirir: 02.02.01 + 03.01.02",
     "price": "Sabit Aylık Eklenti",
@@ -1005,39 +1005,39 @@ export const ALL_CAPABILITIES = [
   },
   {
     "code": "05.01.01",
-    "title": "Çok Seviyeli BOM, Rota, Üretim İş Emirleri, Hammadde Çıkışı & Fire/Hurda",
+    "title": "Çok Seviyeli ürün reçetesi, Rota, Üretim İş Emirleri, Hammadde Çıkışı & Fire/Hurda",
     "desc": "Ürün ağaçları, versiyonlar, operasyon rotaları, iş emri bazlı hammadde tüketimi, fire/hurda ve mamul girişi.",
     "release": "Faz 1",
     "dep": "Gerektirir: 02.02.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "05",
-    "domainTitle": "SEKTÖREL DERİNLEŞME (ÜRETİM, KALİTE, PROJE & DİKEY ŞABLONLAR)",
+    "domainTitle": "SEKTÖREL DERİNLEŞME",
     "subfolderCode": "05.01",
-    "subfolderTitle": "Üretim & İmalat (MRP / MES)"
+    "subfolderTitle": "Üretim & İmalat"
   },
   {
     "code": "05.01.02",
-    "title": "MRP (Malzeme İhtiyaç Planlaması) & Makine/İş Gücü Kapasite Çizelgeleme",
+    "title": "malzeme planlama & Makine/İş Gücü Kapasite Çizelgeleme",
     "desc": "Açık siparişlere göre hammadde alım takvimini hesaplar ve iş merkezi/hat darboğazlarını önceden gösterir.",
     "release": "Faz 2",
     "dep": "Gerektirir: 05.01.01 + 02.03.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "05",
-    "domainTitle": "SEKTÖREL DERİNLEŞME (ÜRETİM, KALİTE, PROJE & DİKEY ŞABLONLAR)",
+    "domainTitle": "SEKTÖREL DERİNLEŞME",
     "subfolderCode": "05.01",
-    "subfolderTitle": "Üretim & İmalat (MRP / MES)"
+    "subfolderTitle": "Üretim & İmalat"
   },
   {
     "code": "05.01.03",
-    "title": "Fason Üretim Yönetimi (Fasoncu Deposu, Gönderim, Kabul & İşçilik Faturası)",
+    "title": "Fason Üretim Yönetimi",
     "desc": "Fasoncuya gönderilen hammaddeleri ayrı fason deposunda izler, dönen mamulden tüketimi düşüp işçilik faturasını eşler.",
     "release": "Faz 2",
     "dep": "Gerektirir: 05.01.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "05",
-    "domainTitle": "SEKTÖREL DERİNLEŞME (ÜRETİM, KALİTE, PROJE & DİKEY ŞABLONLAR)",
+    "domainTitle": "SEKTÖREL DERİNLEŞME",
     "subfolderCode": "05.01",
-    "subfolderTitle": "Üretim & İmalat (MRP / MES)"
+    "subfolderTitle": "Üretim & İmalat"
   },
   {
     "code": "05.01.04",
@@ -1047,21 +1047,21 @@ export const ALL_CAPABILITIES = [
     "dep": "Gerektirir: 05.01.01 + 03.03.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "05",
-    "domainTitle": "SEKTÖREL DERİNLEŞME (ÜRETİM, KALİTE, PROJE & DİKEY ŞABLONLAR)",
+    "domainTitle": "SEKTÖREL DERİNLEŞME",
     "subfolderCode": "05.01",
-    "subfolderTitle": "Üretim & İmalat (MRP / MES)"
+    "subfolderTitle": "Üretim & İmalat"
   },
   {
     "code": "05.01.05",
-    "title": "İleri / Geri Üretim Lot İzlenebilirliği (Geri Çağırma Zinciri)",
+    "title": "İleri / Geri Üretim Lot İzlenebilirliği",
     "desc": "Hatalı hammadde lotunun hangi iş emirlerinde kullanıldığını ve hangi müşterilere sevk edildiğini saniyeler içinde listeler.",
     "release": "Faz 2",
     "dep": "Gerektirir: 05.01.01 + 02.02.03",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "05",
-    "domainTitle": "SEKTÖREL DERİNLEŞME (ÜRETİM, KALİTE, PROJE & DİKEY ŞABLONLAR)",
+    "domainTitle": "SEKTÖREL DERİNLEŞME",
     "subfolderCode": "05.01",
-    "subfolderTitle": "Üretim & İmalat (MRP / MES)"
+    "subfolderTitle": "Üretim & İmalat"
   },
   {
     "code": "05.02.01",
@@ -1071,7 +1071,7 @@ export const ALL_CAPABILITIES = [
     "dep": "Gerektirir: 02.02.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "05",
-    "domainTitle": "SEKTÖREL DERİNLEŞME (ÜRETİM, KALİTE, PROJE & DİKEY ŞABLONLAR)",
+    "domainTitle": "SEKTÖREL DERİNLEŞME",
     "subfolderCode": "05.02",
     "subfolderTitle": "Kalite Kontrol & Endüstriyel Bakım"
   },
@@ -1083,7 +1083,7 @@ export const ALL_CAPABILITIES = [
     "dep": "Opsiyonel",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "05",
-    "domainTitle": "SEKTÖREL DERİNLEŞME (ÜRETİM, KALİTE, PROJE & DİKEY ŞABLONLAR)",
+    "domainTitle": "SEKTÖREL DERİNLEŞME",
     "subfolderCode": "05.02",
     "subfolderTitle": "Kalite Kontrol & Endüstriyel Bakım"
   },
@@ -1095,7 +1095,7 @@ export const ALL_CAPABILITIES = [
     "dep": "Opsiyonel",
     "price": "Koltuk / Birim Bazlı",
     "domainCode": "05",
-    "domainTitle": "SEKTÖREL DERİNLEŞME (ÜRETİM, KALİTE, PROJE & DİKEY ŞABLONLAR)",
+    "domainTitle": "SEKTÖREL DERİNLEŞME",
     "subfolderCode": "05.03",
     "subfolderTitle": "Proje, İnşaat & Taahhüt Yönetimi"
   },
@@ -1107,43 +1107,43 @@ export const ALL_CAPABILITIES = [
     "dep": "Gerektirir: 05.03.01 + 03.01.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "05",
-    "domainTitle": "SEKTÖREL DERİNLEŞME (ÜRETİM, KALİTE, PROJE & DİKEY ŞABLONLAR)",
+    "domainTitle": "SEKTÖREL DERİNLEŞME",
     "subfolderCode": "05.03",
     "subfolderTitle": "Proje, İnşaat & Taahhüt Yönetimi"
   },
   {
     "code": "05.04.01",
-    "title": "HoReCa Paketi (Restoran/Kafe Masa, QR Menü, KDS, Porsiyon Reçete & Yemek Platformları)",
+    "title": "restoran ve kafe Paketi",
     "desc": "Salon/masa yönetimi, mutfak ekranı, tabak bazlı reçete/fire maliyeti ve Yemeksepeti/Getir/Trendyol Go entegrasyonu.",
     "release": "Faz 3",
     "dep": "Gerektirir: 04.03.01",
     "price": "Koltuk / Birim Bazlı",
     "domainCode": "05",
-    "domainTitle": "SEKTÖREL DERİNLEŞME (ÜRETİM, KALİTE, PROJE & DİKEY ŞABLONLAR)",
+    "domainTitle": "SEKTÖREL DERİNLEŞME",
     "subfolderCode": "05.04",
     "subfolderTitle": "Dikey Sektör Yapılandırma Paketleri [Faz 3 — Yol Haritası Ön Talebi]"
   },
   {
     "code": "05.05.01",
-    "title": "Randevu & Profesyonel Hizmet Paketi (Uzman/Oda Takvimi, SMS Teyit & Seans Kredisi)",
-    "desc": "Danışmanlık, güzellik, spor ve eğitim kurumları için çoklu uzman/oda randevu, otomatik hatırlatma ve seans/paket takibi (Tıbbi HBYS/e-Nabız kapsam dışıdır).",
+    "title": "Randevu & Profesyonel Hizmet Paketi",
+    "desc": "Danışmanlık, güzellik, spor ve eğitim kurumları için çoklu uzman/oda randevu, otomatik hatırlatma ve seans/paket takibi.",
     "release": "Faz 3",
     "dep": "Opsiyonel",
     "price": "Koltuk / Birim Bazlı",
     "domainCode": "05",
-    "domainTitle": "SEKTÖREL DERİNLEŞME (ÜRETİM, KALİTE, PROJE & DİKEY ŞABLONLAR)",
+    "domainTitle": "SEKTÖREL DERİNLEŞME",
     "subfolderCode": "05.04",
     "subfolderTitle": "Dikey Sektör Yapılandırma Paketleri [Faz 3 — Yol Haritası Ön Talebi]"
   },
   {
     "code": "05.06.01",
-    "title": "Konaklama, Emlak & Mülk/Site Kiralama Paketi (Konaklama Vergisi & TÜFE)",
+    "title": "Konaklama, Emlak & Mülk/Site Kiralama Paketi",
     "desc": "Oda/mülk doluluk ve dinamik fiyat takvimi, otomatik kira/aidat tahakkuku, yasal TÜFE artışı, depozito tutanağı ve Konaklama Vergisi uyumu.",
     "release": "Faz 3",
     "dep": "Gerektirir: 03.01.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "05",
-    "domainTitle": "SEKTÖREL DERİNLEŞME (ÜRETİM, KALİTE, PROJE & DİKEY ŞABLONLAR)",
+    "domainTitle": "SEKTÖREL DERİNLEŞME",
     "subfolderCode": "05.04",
     "subfolderTitle": "Dikey Sektör Yapılandırma Paketleri [Faz 3 — Yol Haritası Ön Talebi]"
   },
@@ -1155,7 +1155,7 @@ export const ALL_CAPABILITIES = [
     "dep": "Gerektirir: 03.01.02",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "05",
-    "domainTitle": "SEKTÖREL DERİNLEŞME (ÜRETİM, KALİTE, PROJE & DİKEY ŞABLONLAR)",
+    "domainTitle": "SEKTÖREL DERİNLEŞME",
     "subfolderCode": "05.04",
     "subfolderTitle": "Dikey Sektör Yapılandırma Paketleri [Faz 3 — Yol Haritası Ön Talebi]"
   },
@@ -1167,7 +1167,7 @@ export const ALL_CAPABILITIES = [
     "dep": "Gerektirir: 02.02.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "05",
-    "domainTitle": "SEKTÖREL DERİNLEŞME (ÜRETİM, KALİTE, PROJE & DİKEY ŞABLONLAR)",
+    "domainTitle": "SEKTÖREL DERİNLEŞME",
     "subfolderCode": "05.04",
     "subfolderTitle": "Dikey Sektör Yapılandırma Paketleri [Faz 3 — Yol Haritası Ön Talebi]"
   },
@@ -1179,19 +1179,19 @@ export const ALL_CAPABILITIES = [
     "dep": "Opsiyonel",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "06",
-    "domainTitle": "KURUMSAL OPERASYON SİSTEMLERİ (BUSINESS OS)",
+    "domainTitle": "KURUMSAL OPERASYON SİSTEMLERİ",
     "subfolderCode": "06.01",
     "subfolderTitle": "EDYS — Kurumsal Doküman, Sözleşme & Dijital Arşiv"
   },
   {
     "code": "06.01.02",
-    "title": "e-İmza & KEP (Kayıtlı Elektronik Posta) Entegrasyon Adaptörü",
+    "title": "e-İmza & KEP Entegrasyon Adaptörü",
     "desc": "Sözleşme, bordro bildirimi ve resmi ihtarların yasal geçerli e-İmza/KEP üzerinden gönderimi ve delil arşivlemesi.",
     "release": "Faz 2",
     "dep": "Gerektirir: 06.01.01",
     "price": "Kullanım / Proje / Donanım",
     "domainCode": "06",
-    "domainTitle": "KURUMSAL OPERASYON SİSTEMLERİ (BUSINESS OS)",
+    "domainTitle": "KURUMSAL OPERASYON SİSTEMLERİ",
     "subfolderCode": "06.01",
     "subfolderTitle": "EDYS — Kurumsal Doküman, Sözleşme & Dijital Arşiv"
   },
@@ -1203,19 +1203,19 @@ export const ALL_CAPABILITIES = [
     "dep": "Opsiyonel",
     "price": "Pakete Dahil",
     "domainCode": "06",
-    "domainTitle": "KURUMSAL OPERASYON SİSTEMLERİ (BUSINESS OS)",
+    "domainTitle": "KURUMSAL OPERASYON SİSTEMLERİ",
     "subfolderCode": "06.02",
     "subfolderTitle": "Görev Yönetimi & Kurumsal Wiki / SOP Merkezi"
   },
   {
     "code": "06.02.02",
-    "title": "Kurumsal Wiki & SOP (Standart İş Prosedürleri — AI Bilgi Kaynağı)",
-    "desc": "Şirket yönetmeliklerini ve iş yapış kılavuzlarını tek yerde toplar; Korven AI açıkken bu onaylı SOP’lardan kaynak göstererek yanıt üretir.",
+    "title": "Kurumsal Wiki & SOP",
+    "desc": "Şirket yönetmeliklerini ve iş yapış kılavuzlarını tek yerde toplar; Korven yapay zekâ açıkken bu onaylı SOP’lardan kaynak göstererek yanıt üretir.",
     "release": "Faz 2",
     "dep": "Opsiyonel",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "06",
-    "domainTitle": "KURUMSAL OPERASYON SİSTEMLERİ (BUSINESS OS)",
+    "domainTitle": "KURUMSAL OPERASYON SİSTEMLERİ",
     "subfolderCode": "06.02",
     "subfolderTitle": "Görev Yönetimi & Kurumsal Wiki / SOP Merkezi"
   },
@@ -1227,7 +1227,7 @@ export const ALL_CAPABILITIES = [
     "dep": "Opsiyonel",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "06",
-    "domainTitle": "KURUMSAL OPERASYON SİSTEMLERİ (BUSINESS OS)",
+    "domainTitle": "KURUMSAL OPERASYON SİSTEMLERİ",
     "subfolderCode": "06.03",
     "subfolderTitle": "OKR, KPI & Strateji Merkezi"
   },
@@ -1239,19 +1239,19 @@ export const ALL_CAPABILITIES = [
     "dep": "Opsiyonel",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "06",
-    "domainTitle": "KURUMSAL OPERASYON SİSTEMLERİ (BUSINESS OS)",
+    "domainTitle": "KURUMSAL OPERASYON SİSTEMLERİ",
     "subfolderCode": "06.04",
     "subfolderTitle": "Varlık, Demirbaş, Dijital Zimmet & Şirket Araç Filosu"
   },
   {
     "code": "06.04.02",
-    "title": "Şirket Araç Filosu (Kasko, Trafik, Muayene, Bakım, HGS/OGS, Yakıt, Ceza)",
+    "title": "Şirket Araç Filosu",
     "desc": "Araçların tüm yasal sürelerini, KM/yakıt tüketimini, trafik cezalarını ve sürücü zimmetlerini tek ekranda yönetir.",
     "release": "Faz 2",
     "dep": "Opsiyonel",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "06",
-    "domainTitle": "KURUMSAL OPERASYON SİSTEMLERİ (BUSINESS OS)",
+    "domainTitle": "KURUMSAL OPERASYON SİSTEMLERİ",
     "subfolderCode": "06.04",
     "subfolderTitle": "Varlık, Demirbaş, Dijital Zimmet & Şirket Araç Filosu"
   },
@@ -1263,9 +1263,9 @@ export const ALL_CAPABILITIES = [
     "dep": "Opsiyonel",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "06",
-    "domainTitle": "KURUMSAL OPERASYON SİSTEMLERİ (BUSINESS OS)",
+    "domainTitle": "KURUMSAL OPERASYON SİSTEMLERİ",
     "subfolderCode": "06.05",
-    "subfolderTitle": "GRC — İSG, ISO Kalite, Risk & AB SKDM (KVKK Araçları 11.03’tedir)"
+    "subfolderTitle": "GRC — İSG, ISO Kalite, Risk & AB SKDM"
   },
   {
     "code": "06.05.02",
@@ -1275,21 +1275,21 @@ export const ALL_CAPABILITIES = [
     "dep": "Opsiyonel",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "06",
-    "domainTitle": "KURUMSAL OPERASYON SİSTEMLERİ (BUSINESS OS)",
+    "domainTitle": "KURUMSAL OPERASYON SİSTEMLERİ",
     "subfolderCode": "06.05",
-    "subfolderTitle": "GRC — İSG, ISO Kalite, Risk & AB SKDM (KVKK Araçları 11.03’tedir)"
+    "subfolderTitle": "GRC — İSG, ISO Kalite, Risk & AB SKDM"
   },
   {
     "code": "06.05.03",
-    "title": "AB Karbon Sınır Vergisi (SKDM / CBAM) & Ürün Karbon Ayak İzi Raporu",
-    "desc": "BOM, enerji faturaları/sayaçları ve ihracat kayıtlarından ürün başına gömülü emisyon taslak raporu üretir (resmi doğrulama akredite kuruluşa aittir).",
+    "title": "AB Karbon Sınır Vergisi & Ürün Karbon Ayak İzi Raporu",
+    "desc": "ürün reçetesi, enerji faturaları/sayaçları ve ihracat kayıtlarından ürün başına gömülü emisyon taslak raporu üretir.",
     "release": "Faz 3",
     "dep": "Gerektirir: 05.01.01 + 03.01.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "06",
-    "domainTitle": "KURUMSAL OPERASYON SİSTEMLERİ (BUSINESS OS)",
+    "domainTitle": "KURUMSAL OPERASYON SİSTEMLERİ",
     "subfolderCode": "06.05",
-    "subfolderTitle": "GRC — İSG, ISO Kalite, Risk & AB SKDM (KVKK Araçları 11.03’tedir)"
+    "subfolderTitle": "GRC — İSG, ISO Kalite, Risk & AB SKDM"
   },
   {
     "code": "06.06.01",
@@ -1299,117 +1299,117 @@ export const ALL_CAPABILITIES = [
     "dep": "Opsiyonel",
     "price": "Pakete Dahil",
     "domainCode": "06",
-    "domainTitle": "KURUMSAL OPERASYON SİSTEMLERİ (BUSINESS OS)",
+    "domainTitle": "KURUMSAL OPERASYON SİSTEMLERİ",
     "subfolderCode": "06.06",
     "subfolderTitle": "İnsan Kaynakları, Puantaj & Türkiye Bordro"
   },
   {
     "code": "06.06.02",
-    "title": "İzin, Vardiya Planlama, Fazla Mesai & Kart/QR PDKS Puantajı",
-    "desc": "Çok vardiyalı çalışma planları, yıllık/mazeret izin hak edişleri ve KVKK uyumlu kartlı/QR PDKS verisiyle otomatik puantaj.",
+    "title": "İzin, Vardiya Planlama, Fazla Mesai & Kart/QR kartlı ve QR yoklama Puantajı",
+    "desc": "Çok vardiyalı çalışma planları, yıllık/mazeret izin hak edişleri ve KVKK uyumlu kartlı/QR kartlı ve QR yoklama verisiyle otomatik puantaj.",
     "release": "Faz 1",
     "dep": "Gerektirir: 06.06.01",
     "price": "Pakete Dahil",
     "domainCode": "06",
-    "domainTitle": "KURUMSAL OPERASYON SİSTEMLERİ (BUSINESS OS)",
+    "domainTitle": "KURUMSAL OPERASYON SİSTEMLERİ",
     "subfolderCode": "06.06",
     "subfolderTitle": "İnsan Kaynakları, Puantaj & Türkiye Bordro"
   },
   {
     "code": "06.06.03",
-    "title": "İşe Alım (ATS), Mülakat & İşe Giriş/Çıkış Otomatik Kontrol Listeleri",
+    "title": "İşe Alım, Mülakat & İşe Giriş/Çıkış Otomatik Kontrol Listeleri",
     "desc": "Aday havuzu ve mülakat takibi; işe alım onayında IT, İSG ve muhasebeye otomatik görevler açar.",
     "release": "Faz 2",
     "dep": "Gerektirir: 06.06.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "06",
-    "domainTitle": "KURUMSAL OPERASYON SİSTEMLERİ (BUSINESS OS)",
+    "domainTitle": "KURUMSAL OPERASYON SİSTEMLERİ",
     "subfolderCode": "06.06",
     "subfolderTitle": "İnsan Kaynakları, Puantaj & Türkiye Bordro"
   },
   {
     "code": "06.06.04",
     "title": "Türkiye Resmi Bordro, SGK, BES, Teşvik & Kıdem/İhbar Karşılığı",
-    "desc": "Güncel vergi dilimleri, asgari ücret istisnası, yürürlükteki SGK teşvikleri ve BES ile bordro, banka ödeme listesi ve mahsup fişi üretir (nihai onay işveren/SMMM’ye aittir).",
+    "desc": "Güncel vergi dilimleri, asgari ücret istisnası, yürürlükteki SGK teşvikleri ve BES ile bordro, banka ödeme listesi ve mahsup fişi üretir.",
     "release": "Faz 3",
     "dep": "Gerektirir: 06.06.02 + 03.03.01",
     "price": "Koltuk / Birim Bazlı",
     "domainCode": "06",
-    "domainTitle": "KURUMSAL OPERASYON SİSTEMLERİ (BUSINESS OS)",
+    "domainTitle": "KURUMSAL OPERASYON SİSTEMLERİ",
     "subfolderCode": "06.06",
     "subfolderTitle": "İnsan Kaynakları, Puantaj & Türkiye Bordro"
   },
   {
     "code": "06.07.01",
     "title": "Seyahat Onayı, İş Avansı, Harcırah Limitleri & Personel Masraf Akışı",
-    "desc": "Unvana/şehre göre konaklama ve yemek limitlerini denetler; ortak OCR motorundan (`03.01.04`) gelen onaylı masrafları personel carisine işler.",
+    "desc": "Unvana/şehre göre konaklama ve yemek limitlerini denetler; ortak OCR motorundan gelen onaylı masrafları personel carisine işler.",
     "release": "Faz 2",
     "dep": "Opsiyonel",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "06",
-    "domainTitle": "KURUMSAL OPERASYON SİSTEMLERİ (BUSINESS OS)",
+    "domainTitle": "KURUMSAL OPERASYON SİSTEMLERİ",
     "subfolderCode": "06.07",
     "subfolderTitle": "Seyahat, İş Avansı & Harcırah Politikaları"
   },
   {
     "code": "06.08.01",
-    "title": "Kurumsal Dava & Arabuluculuk Dosyası Takibi (Muhasebe Karşılığı Bağlı)",
+    "title": "Kurumsal Dava & Arabuluculuk Dosyası Takibi",
     "desc": "İşçi ve ticari davaları, duruşma takvimini ve dış avukat ücretlerini takip eder; riskli davalar için muhasebe karşılık fişi önerir.",
     "release": "Faz 3",
     "dep": "Opsiyonel",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "06",
-    "domainTitle": "KURUMSAL OPERASYON SİSTEMLERİ (BUSINESS OS)",
+    "domainTitle": "KURUMSAL OPERASYON SİSTEMLERİ",
     "subfolderCode": "06.08",
     "subfolderTitle": "Kurumsal Hukuk, Dava & Yönetim Kurulu İşleri"
   },
   {
     "code": "06.08.02",
     "title": "Genel Kurul, Yönetim Kurulu Karar Defteri & İmza Sirküleri Onay Eşlemesi",
-    "desc": "Resmi karar defterlerini ve temsil/ilzam limitlerini arşivler; imza sirküleri tutar sınırlarını doğrudan `00.04.01` onay matrisine bağlar.",
+    "desc": "Resmi karar defterlerini ve temsil/ilzam limitlerini arşivler; imza sirküleri tutar sınırlarını doğrudan 00.04.01 onay matrisine bağlar.",
     "release": "Faz 3",
     "dep": "Gerektirir: 00.04.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "06",
-    "domainTitle": "KURUMSAL OPERASYON SİSTEMLERİ (BUSINESS OS)",
+    "domainTitle": "KURUMSAL OPERASYON SİSTEMLERİ",
     "subfolderCode": "06.08",
     "subfolderTitle": "Kurumsal Hukuk, Dava & Yönetim Kurulu İşleri"
   },
   {
     "code": "07.01.01",
-    "title": "Ekran & Yetki Farkında Canlı AI Asistan + Doğal Dille Rapor/Grafik Sorgulama",
+    "title": "Ekran & Yetki Farkında Canlı yapay zekâ Asistan + Doğal Dille Rapor/Grafik Sorgulama",
     "desc": "Açık kaydı ve yetkinizi bilir; soruları yanıtlar, doğal dille anlık tablo/grafik üretir ve tüm yazma işlemlerini yalnızca onaylı taslak kartıyla sunar.",
     "release": "Faz 1",
     "dep": "Opsiyonel",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "07",
-    "domainTitle": "KORVEN AI — HER AN YANINDA YAPAY ZEKA & KARAR DESTEK",
+    "domainTitle": "KORVEN yapay zekâ — HER AN YANINDA YAPAY ZEKA & KARAR DESTEK",
     "subfolderCode": "07.01",
-    "subfolderTitle": "Bağlamsal Asistan, Sesli Taslak & AI Ekran Tasarımcısı"
+    "subfolderTitle": "Bağlamsal Asistan, Sesli Taslak & yapay zekâ Ekran Tasarımcısı"
   },
   {
     "code": "07.01.02",
-    "title": "Sesli Taslak Üretimi (Voice-to-Action — Oturumlu Uygulama İçi) & Çok Dilli Çeviri",
-    "desc": "KORVEN Mobil/Web içinde konuşarak taslak teklif/tahsilat/görev üretir (ses kimlik doğrulama/onay aracı değildir); yabancı müşterilere akıcı metin hazırlar.",
+    "title": "Sesli Taslak Üretimi & Çok Dilli Çeviri",
+    "desc": "KORVEN Mobil/Web içinde konuşarak taslak teklif/tahsilat/görev üretir; yabancı müşterilere akıcı metin hazırlar.",
     "release": "Faz 2",
     "dep": "Gerektirir: 07.01.01",
     "price": "Kullanım / Proje / Donanım",
     "domainCode": "07",
-    "domainTitle": "KORVEN AI — HER AN YANINDA YAPAY ZEKA & KARAR DESTEK",
+    "domainTitle": "KORVEN yapay zekâ — HER AN YANINDA YAPAY ZEKA & KARAR DESTEK",
     "subfolderCode": "07.01",
-    "subfolderTitle": "Bağlamsal Asistan, Sesli Taslak & AI Ekran Tasarımcısı"
+    "subfolderTitle": "Bağlamsal Asistan, Sesli Taslak & yapay zekâ Ekran Tasarımcısı"
   },
   {
     "code": "07.01.03",
-    "title": "AI ile Konuşarak Özel Ekran & İş Akışı Tasarlama",
+    "title": "yapay zekâ ile Konuşarak Özel Ekran & İş Akışı Tasarlama",
     "desc": "Düz Türkçe tarif edilen sektörel süreci Sıfır Kod Mini-App Stüdyosu içinde taslak ekran ve onay akışına dönüştürür.",
     "release": "Faz 3",
     "dep": "Gerektirir: 07.01.01 + 00.05.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "07",
-    "domainTitle": "KORVEN AI — HER AN YANINDA YAPAY ZEKA & KARAR DESTEK",
+    "domainTitle": "KORVEN yapay zekâ — HER AN YANINDA YAPAY ZEKA & KARAR DESTEK",
     "subfolderCode": "07.01",
-    "subfolderTitle": "Bağlamsal Asistan, Sesli Taslak & AI Ekran Tasarımcısı"
+    "subfolderTitle": "Bağlamsal Asistan, Sesli Taslak & yapay zekâ Ekran Tasarımcısı"
   },
   {
     "code": "07.02.01",
@@ -1419,19 +1419,19 @@ export const ALL_CAPABILITIES = [
     "dep": "Gerektirir: 07.01.01",
     "price": "Kullanım / Proje / Donanım",
     "domainCode": "07",
-    "domainTitle": "KORVEN AI — HER AN YANINDA YAPAY ZEKA & KARAR DESTEK",
+    "domainTitle": "KORVEN yapay zekâ — HER AN YANINDA YAPAY ZEKA & KARAR DESTEK",
     "subfolderCode": "07.02",
     "subfolderTitle": "Belge, Fiyat Listesi & Sözleşme Ön İnceleme Zekâsı"
   },
   {
     "code": "07.02.02",
-    "title": "AI Sözleşme Risk Özeti (Cezai Şart & Otomatik Yenileme Uyarıcısı)",
-    "desc": "EDYS’ye yüklenen sözleşmelerdeki tek taraflı cezai şartları ve fesih sürelerini özetler (hukuki danışmanlık değildir; avukat incelemesine yardımcıdır).",
+    "title": "yapay zekâ Sözleşme Risk Özeti",
+    "desc": "EDYS’ye yüklenen sözleşmelerdeki tek taraflı cezai şartları ve fesih sürelerini özetler.",
     "release": "Faz 2",
     "dep": "Gerektirir: 07.01.01 + 06.01.01",
     "price": "Kullanım / Proje / Donanım",
     "domainCode": "07",
-    "domainTitle": "KORVEN AI — HER AN YANINDA YAPAY ZEKA & KARAR DESTEK",
+    "domainTitle": "KORVEN yapay zekâ — HER AN YANINDA YAPAY ZEKA & KARAR DESTEK",
     "subfolderCode": "07.02",
     "subfolderTitle": "Belge, Fiyat Listesi & Sözleşme Ön İnceleme Zekâsı"
   },
@@ -1443,61 +1443,61 @@ export const ALL_CAPABILITIES = [
     "dep": "Gerektirir: 07.01.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "07",
-    "domainTitle": "KORVEN AI — HER AN YANINDA YAPAY ZEKA & KARAR DESTEK",
+    "domainTitle": "KORVEN yapay zekâ — HER AN YANINDA YAPAY ZEKA & KARAR DESTEK",
     "subfolderCode": "07.03",
     "subfolderTitle": "Yönetici Zekâsı, Kâr Kaçağı & Tahminleme"
   },
   {
     "code": "07.03.02",
-    "title": "Tahminleme Motoru (Talep/Stok, Geç Tahsilat & Müşteri Kaybı/Churn)",
+    "title": "Tahminleme Motoru",
     "desc": "Mevsimsellik ve geçmiş verilere göre stok bitişini, gecikme riski yüksek faturaları ve kayıp riskli müşterileri önceden tahminler.",
     "release": "Faz 2",
     "dep": "Gerektirir: 07.01.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "07",
-    "domainTitle": "KORVEN AI — HER AN YANINDA YAPAY ZEKA & KARAR DESTEK",
+    "domainTitle": "KORVEN yapay zekâ — HER AN YANINDA YAPAY ZEKA & KARAR DESTEK",
     "subfolderCode": "07.03",
     "subfolderTitle": "Yönetici Zekâsı, Kâr Kaçağı & Tahminleme"
   },
   {
     "code": "07.03.03",
-    "title": "Mali / Operasyonel Anomali Radarı (Bölünmüş Fatura & Aşırı İskonto)",
+    "title": "Mali / Operasyonel Anomali Radarı",
     "desc": "Onay limitini aşmamak için bölünmüş satınalma faturalarını ve olağandışı iptal/iskonto kalıplarını şeffaf KVKK kurallarıyla denetime sunar.",
     "release": "Faz 2",
     "dep": "Gerektirir: 07.01.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "07",
-    "domainTitle": "KORVEN AI — HER AN YANINDA YAPAY ZEKA & KARAR DESTEK",
+    "domainTitle": "KORVEN yapay zekâ — HER AN YANINDA YAPAY ZEKA & KARAR DESTEK",
     "subfolderCode": "07.03",
     "subfolderTitle": "Yönetici Zekâsı, Kâr Kaçağı & Tahminleme"
   },
   {
     "code": "07.04.01",
-    "title": "Bulut AI Kredi Paketi veya BYOK (Kurumun Kendi LLM API Anahtarı)",
-    "desc": "KORVEN kredi paketi veya kendi kurumsal API anahtarınızla (Zero-Data-Retention sözleşmeli, PII maskeli) çalışır.",
+    "title": "Bulut yapay zekâ Kredi Paketi veya BYOK",
+    "desc": "KORVEN kredi paketi veya kendi kurumsal API anahtarınızla çalışır.",
     "release": "Faz 1",
     "dep": "Gerektirir: 07.01.01",
     "price": "Kullanım / Proje / Donanım",
     "domainCode": "07",
-    "domainTitle": "KORVEN AI — HER AN YANINDA YAPAY ZEKA & KARAR DESTEK",
+    "domainTitle": "KORVEN yapay zekâ — HER AN YANINDA YAPAY ZEKA & KARAR DESTEK",
     "subfolderCode": "07.04",
-    "subfolderTitle": "AI Çalıştırma & Kredi Tercihi"
+    "subfolderTitle": "yapay zekâ Çalıştırma & Kredi Tercihi"
   },
   {
     "code": "07.04.02",
-    "title": "Offline / Yerel Gizli AI Motoru (Veri Şirket Binasından Çıkmaz)",
-    "desc": "GPU/NPU’lu Korven Kutu L/AI üzerinde tamamen internetsiz yerel açık ağırlıklı LLM çalıştırır; dış AI kredi maliyeti 0’dır.",
+    "title": "Offline / Yerel Gizli yapay zekâ Motoru",
+    "desc": "GPU/NPU’lu Korven Kutu L/yapay zekâ üzerinde tamamen internetsiz yerel açık ağırlıklı LLM çalıştırır; dış yapay zekâ kredi maliyeti 0’dır.",
     "release": "Faz 3",
     "dep": "Gerektirir: 08.03.04",
     "price": "Kullanım / Proje / Donanım",
     "domainCode": "07",
-    "domainTitle": "KORVEN AI — HER AN YANINDA YAPAY ZEKA & KARAR DESTEK",
+    "domainTitle": "KORVEN yapay zekâ — HER AN YANINDA YAPAY ZEKA & KARAR DESTEK",
     "subfolderCode": "07.04",
-    "subfolderTitle": "AI Çalıştırma & Kredi Tercihi"
+    "subfolderTitle": "yapay zekâ Çalıştırma & Kredi Tercihi"
   },
   {
     "code": "08.01.01",
-    "title": "İkinci Veri Merkezi Coğrafi Yedekleme (Geo-DR) & PITR WAL Arşivleme",
+    "title": "İkinci Veri Merkezi Coğrafi Yedekleme & PITR WAL Arşivleme",
     "desc": "Farklı şehirdeki ikinci TR veri merkezine sürekli WAL arşivleme ile düşük RPO/RTO felaket kurtarma hedefler.",
     "release": "Faz 2",
     "dep": "Opsiyonel",
@@ -1509,7 +1509,7 @@ export const ALL_CAPABILITIES = [
   },
   {
     "code": "08.01.02",
-    "title": "Tam Şirket İçi Merkez (On-Premise Hub) Kurulumu",
+    "title": "Tam Şirket İçi Merkez Kurulumu",
     "desc": "Ana veritabanı ve tüm merkezi sistemin tamamen kurumun kendi veri merkezinde veya Korven Kutu L üzerinde çalışması.",
     "release": "Faz 3",
     "dep": "Gerektirir: 08.03.04",
@@ -1521,8 +1521,8 @@ export const ALL_CAPABILITIES = [
   },
   {
     "code": "08.02.01",
-    "title": "Çift Yönlü İmzalı Delta Senkron (Domain Authority) & WireGuard/mTLS Ters Tünel",
-    "desc": "Depo/şube operasyonları yerel otoritede çalışır; TDHP/GİB/kredi limiti Hub otoritesindedir. Sabit IP veya port açma gerektirmez.",
+    "title": "Çift Yönlü İmzalı Delta Senkron & WireGuard/mTLS Ters Tünel",
+    "desc": "Depo/şube operasyonları yerel otoritede çalışır; Hesap Planı/GİB/kredi limiti Hub otoritesindedir. Sabit IP veya port açma gerektirmez.",
     "release": "Faz 2",
     "dep": "Gerektirir: 08.03.02",
     "price": "Pakete Dahil",
@@ -1533,7 +1533,7 @@ export const ALL_CAPABILITIES = [
   },
   {
     "code": "08.02.02",
-    "title": "Offline-First Mobil / Depo / Saha Çalışma Tamponu (PWA / Capacitor)",
+    "title": "Offline-First Mobil / Depo / Saha Çalışma Tamponu",
     "desc": "Depo raf aralarında ve sahada internet çekmediğinde barkod, sipariş ve teslimat verilerini yerel IndexedDB kuyruğunda işleyip senkronlar.",
     "release": "Faz 1",
     "dep": "Opsiyonel",
@@ -1557,63 +1557,63 @@ export const ALL_CAPABILITIES = [
   },
   {
     "code": "08.03.01",
-    "title": "Korven OT/IoT Köprüsü (Nano Bridge — RPi CM5 ARM64, DB’siz, <256 MB Ajan)",
-    "desc": "Yerel veritabanı tutmaz; mağaza/depo/fabrikadaki kantar, barkod yazıcı, kart/QR turnike ve sensörleri buluta güvenli bağlar (Satış veya EK-2B 24 ay HaaS).",
+    "title": "Korven OT/IoT Köprüsü",
+    "desc": "Yerel veritabanı tutmaz; mağaza/depo/fabrikadaki kantar, barkod yazıcı, kart/QR turnike ve sensörleri buluta güvenli bağlar.",
     "release": "Faz 1",
     "dep": "Detay: EK-2A/2B",
     "price": "Kullanım / Proje / Donanım",
     "domainCode": "08",
     "domainTitle": "HİBRİT MİMARİ, KORVEN KUTU DONANIMI, OT/IoT & FİLO YÖNETİMİ",
     "subfolderCode": "08.03",
-    "subfolderTitle": "Korven Kutu Donanım Ailesi (Detaylı Şartname: EK-2A / EK-2B)"
+    "subfolderTitle": "Korven Kutu Donanım Ailesi"
   },
   {
     "code": "08.03.02",
-    "title": "Korven Kutu S (x86_64 N100/N150, 16 GB RAM, RAID-1 NVMe, fTPM 2.0, Dual LAN)",
-    "desc": "15–75 kullanıcı KOBİ/şube Edge sunucusu (UEFI Secure Boot, 4G/LTE, Mini-UPS, Offline Lease; AV/OCR/AI Hub’da koşar). Satış, BYOH veya EK-2B 24 ay HaaS.",
+    "title": "Korven Kutu S",
+    "desc": "15–75 kullanıcı KOBİ/şube Edge sunucusu. Satış, BYOH veya EK-2B 24 ay HaaS.",
     "release": "Faz 2",
     "dep": "Detay: EK-2A/2B",
     "price": "Kullanım / Proje / Donanım",
     "domainCode": "08",
     "domainTitle": "HİBRİT MİMARİ, KORVEN KUTU DONANIMI, OT/IoT & FİLO YÖNETİMİ",
     "subfolderCode": "08.03",
-    "subfolderTitle": "Korven Kutu Donanım Ailesi (Detaylı Şartname: EK-2A / EK-2B)"
+    "subfolderTitle": "Korven Kutu Donanım Ailesi"
   },
   {
     "code": "08.03.03",
-    "title": "Korven Kutu M (x86_64 Xeon/EPYC, 32–64 GB ECC, RAID-1, Discrete TPM 2.0, Tamper)",
-    "desc": "75–500 kullanıcı fabrika/merkez sunucusu (kasa açılma sensörü, IPMI, UPS). Yalnızca Peşin Satış, BYOH veya BDDK Leasing Partneri.",
+    "title": "Korven Kutu M",
+    "desc": "75–500 kullanıcı fabrika/merkez sunucusu. Yalnızca Peşin Satış, BYOH veya BDDK Leasing Partneri.",
     "release": "Faz 2",
     "dep": "Detay: EK-2A",
     "price": "Kullanım / Proje / Donanım",
     "domainCode": "08",
     "domainTitle": "HİBRİT MİMARİ, KORVEN KUTU DONANIMI, OT/IoT & FİLO YÖNETİMİ",
     "subfolderCode": "08.03",
-    "subfolderTitle": "Korven Kutu Donanım Ailesi (Detaylı Şartname: EK-2A / EK-2B)"
+    "subfolderTitle": "Korven Kutu Donanım Ailesi"
   },
   {
     "code": "08.03.04",
-    "title": "Korven Kutu L / AI (HA İkili Küme, 128–512 GB ECC, Discrete TPM 2.0, GPU/NPU)",
-    "desc": "500–10.000+ kullanıcı On-Premise Hub & Offline Yerel AI sunucusu. Yalnızca Kurumsal Satış, BYOH veya BDDK Leasing Partneri.",
+    "title": "Korven Kutu L / yapay zekâ",
+    "desc": "500–10.000+ kullanıcı On-Premise Hub & Offline Yerel yapay zekâ sunucusu. Yalnızca Kurumsal Satış, BYOH veya BDDK Leasing Partneri.",
     "release": "Faz 3",
     "dep": "Detay: EK-2A",
     "price": "Kullanım / Proje / Donanım",
     "domainCode": "08",
     "domainTitle": "HİBRİT MİMARİ, KORVEN KUTU DONANIMI, OT/IoT & FİLO YÖNETİMİ",
     "subfolderCode": "08.03",
-    "subfolderTitle": "Korven Kutu Donanım Ailesi (Detaylı Şartname: EK-2A / EK-2B)"
+    "subfolderTitle": "Korven Kutu Donanım Ailesi"
   },
   {
     "code": "08.04.01",
-    "title": "KVKK Uyumlu PDKS Köprüsü (RFID/NFC Kart, Dinamik QR, Turnike — Biyometrik Hariç)",
-    "desc": "KVKK 2026/921 ilke kararına tam uyumlu: Parmak izi veya yüz verisi TOPLAMAZ; yalnızca kart/QR turnike geçiş olay logunu (`personel_id, zaman, yön`) puantaja aktarır.",
+    "title": "KVKK Uyumlu kartlı ve QR yoklama Köprüsü",
+    "desc": "KVKK 2026/921 ilke kararına tam uyumlu: Parmak izi veya yüz verisi TOPLAMAZ; yalnızca kart/QR turnike geçiş olay logunu puantaja aktarır.",
     "release": "Faz 1",
     "dep": "Gerektirir: 08.03.01 + 06.06.02",
     "price": "Koltuk / Birim Bazlı",
     "domainCode": "08",
     "domainTitle": "HİBRİT MİMARİ, KORVEN KUTU DONANIMI, OT/IoT & FİLO YÖNETİMİ",
     "subfolderCode": "08.04",
-    "subfolderTitle": "Yerel Fiziksel Cihaz (OT / IoT) Köprüleri & Yerel Drive"
+    "subfolderTitle": "Yerel Fiziksel Cihaz Köprüleri & Yerel Drive"
   },
   {
     "code": "08.04.02",
@@ -1625,7 +1625,7 @@ export const ALL_CAPABILITIES = [
     "domainCode": "08",
     "domainTitle": "HİBRİT MİMARİ, KORVEN KUTU DONANIMI, OT/IoT & FİLO YÖNETİMİ",
     "subfolderCode": "08.04",
-    "subfolderTitle": "Yerel Fiziksel Cihaz (OT / IoT) Köprüleri & Yerel Drive"
+    "subfolderTitle": "Yerel Fiziksel Cihaz Köprüleri & Yerel Drive"
   },
   {
     "code": "08.04.03",
@@ -1637,11 +1637,11 @@ export const ALL_CAPABILITIES = [
     "domainCode": "08",
     "domainTitle": "HİBRİT MİMARİ, KORVEN KUTU DONANIMI, OT/IoT & FİLO YÖNETİMİ",
     "subfolderCode": "08.04",
-    "subfolderTitle": "Yerel Fiziksel Cihaz (OT / IoT) Köprüleri & Yerel Drive"
+    "subfolderTitle": "Yerel Fiziksel Cihaz Köprüleri & Yerel Drive"
   },
   {
     "code": "08.04.04",
-    "title": "Akıllı LPR Kamera Olay Alıcı (Plaka Webhook → Mal Kabul / Sevkiyat Sırası)",
+    "title": "Akıllı LPR Kamera Olay Alıcı",
     "desc": "Görüntü işlemeyi LPR kamerada tutar; yalnızca doğrulanmış plaka olayını alıp depo mal kabul/yükleme sırasını açar.",
     "release": "Faz 3",
     "dep": "Gerektirir: 08.03.02",
@@ -1649,11 +1649,11 @@ export const ALL_CAPABILITIES = [
     "domainCode": "08",
     "domainTitle": "HİBRİT MİMARİ, KORVEN KUTU DONANIMI, OT/IoT & FİLO YÖNETİMİ",
     "subfolderCode": "08.04",
-    "subfolderTitle": "Yerel Fiziksel Cihaz (OT / IoT) Köprüleri & Yerel Drive"
+    "subfolderTitle": "Yerel Fiziksel Cihaz Köprüleri & Yerel Drive"
   },
   {
     "code": "08.04.05",
-    "title": "Fabrika Andon TV & Elektronik Raf Etiketi (ESL) Yayın Köprüsü",
+    "title": "Fabrika Andon TV & Elektronik Raf Etiketi Yayın Köprüsü",
     "desc": "Mağaza fiyat değişiminde ESL etiketlerini, fabrika/depo duvar TV ekranlarında canlı üretim/sevkiyat Andon panosunu günceller.",
     "release": "Faz 3",
     "dep": "Gerektirir: 08.03.02",
@@ -1661,11 +1661,11 @@ export const ALL_CAPABILITIES = [
     "domainCode": "08",
     "domainTitle": "HİBRİT MİMARİ, KORVEN KUTU DONANIMI, OT/IoT & FİLO YÖNETİMİ",
     "subfolderCode": "08.04",
-    "subfolderTitle": "Yerel Fiziksel Cihaz (OT / IoT) Köprüleri & Yerel Drive"
+    "subfolderTitle": "Yerel Fiziksel Cihaz Köprüleri & Yerel Drive"
   },
   {
     "code": "08.04.06",
-    "title": "Korven Kutu Yerel Gigabit Şirket Drive’ı (Ransomware Devre Kesicili)",
+    "title": "Korven Kutu Yerel Gigabit Şirket Drive’ı",
     "desc": "Büyük CAD/medya dosyalarını LAN hızında EDYS ile senkronlar; toplu şifreleme/entropi sıçramasında bulut senkronunu otomatik donduran devre kesici içerir.",
     "release": "Faz 2",
     "dep": "Gerektirir: 08.03.03",
@@ -1673,7 +1673,7 @@ export const ALL_CAPABILITIES = [
     "domainCode": "08",
     "domainTitle": "HİBRİT MİMARİ, KORVEN KUTU DONANIMI, OT/IoT & FİLO YÖNETİMİ",
     "subfolderCode": "08.04",
-    "subfolderTitle": "Yerel Fiziksel Cihaz (OT / IoT) Köprüleri & Yerel Drive"
+    "subfolderTitle": "Yerel Fiziksel Cihaz Köprüleri & Yerel Drive"
   },
   {
     "code": "08.05.01",
@@ -1690,31 +1690,31 @@ export const ALL_CAPABILITIES = [
   {
     "code": "09.01.01",
     "title": "Sürükle-Bırak Rapor/Pano Tasarımcısı, Zamanlanmış Gönderim & Aylık Board Pack",
-    "desc": "Özel rapor ve yönetim kurulu aylık özet paketini (Board Pack) oluşturup belirlenen takvimde otomatik iletir.",
+    "desc": "Özel rapor ve yönetim kurulu aylık özet paketini oluşturup belirlenen takvimde otomatik iletir.",
     "release": "Faz 1",
     "dep": "Opsiyonel",
     "price": "Pakete Dahil",
     "domainCode": "09",
     "domainTitle": "RAPORLAMA / BI, İLETİŞİM KANALLARI, API & PROFESYONEL HİZMETLER",
     "subfolderCode": "09.01",
-    "subfolderTitle": "Raporlama, İş Zekâsı (BI) & Güvenli Dış Analitik"
+    "subfolderTitle": "Raporlama, İş Zekâsı & Güvenli Dış Analitik"
   },
   {
     "code": "09.01.02",
-    "title": "Kiracı-İzole Analitik Akışı (Parquet/BI API) veya Dedicated DB Read Replica",
-    "desc": "Power BI/Looker için paylaşımlı bulutta güvenli Parquet/OData/BI API; yalnızca Dedicated DB (`00.07.01`) müşterilerinde rol-kilitli SQL Read Replica sunar.",
+    "title": "Kiracı-İzole Analitik Akışı veya Dedicated DB Read Replica",
+    "desc": "Power BI/Looker için paylaşımlı bulutta güvenli Parquet/OData/BI API; yalnızca Dedicated DB müşterilerinde rol-kilitli SQL Read Replica sunar.",
     "release": "Faz 2",
     "dep": "Opsiyonel",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "09",
     "domainTitle": "RAPORLAMA / BI, İLETİŞİM KANALLARI, API & PROFESYONEL HİZMETLER",
     "subfolderCode": "09.01",
-    "subfolderTitle": "Raporlama, İş Zekâsı (BI) & Güvenli Dış Analitik"
+    "subfolderTitle": "Raporlama, İş Zekâsı & Güvenli Dış Analitik"
   },
   {
     "code": "09.02.01",
-    "title": "WhatsApp Business, SMS & Kurumsal E-Posta (SMTP/OAuth) Adaptörleri",
-    "desc": "Teklif, mutabakat ve bildirim gönderimi (WhatsApp gibi yurtdışı kanallar müşteri tercihi/m.9 sorumluluğundadır; m.6 sağlık verisi gönderimi sistemce bloklanır).",
+    "title": "WhatsApp Business, SMS & Kurumsal E-Posta Adaptörleri",
+    "desc": "Teklif, mutabakat ve bildirim gönderimi.",
     "release": "Faz 1",
     "dep": "Opsiyonel",
     "price": "Kullanım / Proje / Donanım",
@@ -1726,7 +1726,7 @@ export const ALL_CAPABILITIES = [
   {
     "code": "09.02.02",
     "title": "Açık REST API, İmzalı Webhook Motoru & Geliştirici Anahtarları",
-    "desc": "Hız sınırlı, denetlenebilir çift yönlü API ve harici otomasyon araçları (n8n/Make/özel yazılım) için HMAC imzalı webhook akışı.",
+    "desc": "Hız sınırlı, denetlenebilir çift yönlü API ve harici otomasyon araçları için HMAC imzalı webhook akışı.",
     "release": "Faz 1",
     "dep": "Opsiyonel",
     "price": "Sabit Aylık Eklenti",
@@ -1738,38 +1738,38 @@ export const ALL_CAPABILITIES = [
   {
     "code": "09.03.01",
     "title": "Süreç Analizi, Sistem Yapılandırma & Destekli Veri Göçü Hizmeti",
-    "desc": "KORVEN uzmanlarının şablonları uyarlaması ve eski sistem göçünü mizan doğrulamasıyla tamamlaması (Adam/Gün).",
+    "desc": "KORVEN uzmanlarının şablonları uyarlaması ve eski sistem göçünü mizan doğrulamasıyla tamamlaması.",
     "release": "Faz 1",
-    "dep": "Detay: EK-4",
+    "dep": "Detay: ek modüller",
     "price": "Kullanım / Proje / Donanım",
     "domainCode": "09",
     "domainTitle": "RAPORLAMA / BI, İLETİŞİM KANALLARI, API & PROFESYONEL HİZMETLER",
     "subfolderCode": "09.03",
-    "subfolderTitle": "Profesyonel Hizmetler & Destek SLA (Bedeller EK-4’te Netleşir)"
+    "subfolderTitle": "Profesyonel Hizmetler & Destek SLA"
   },
   {
     "code": "09.03.02",
-    "title": "Rol Bazlı Kullanıcı, Yönetici & SMMM Eğitimi (Online / Yerinde)",
+    "title": "Rol Bazlı Kullanıcı, Yönetici & SMMM Eğitimi",
     "desc": "Departman bazlı uygulamalı eğitim oturumları ve kayıtlı video kılavuzlar.",
     "release": "Faz 1",
-    "dep": "Detay: EK-4",
+    "dep": "Detay: ek modüller",
     "price": "Kullanım / Proje / Donanım",
     "domainCode": "09",
     "domainTitle": "RAPORLAMA / BI, İLETİŞİM KANALLARI, API & PROFESYONEL HİZMETLER",
     "subfolderCode": "09.03",
-    "subfolderTitle": "Profesyonel Hizmetler & Destek SLA (Bedeller EK-4’te Netleşir)"
+    "subfolderTitle": "Profesyonel Hizmetler & Destek SLA"
   },
   {
     "code": "09.03.03",
-    "title": "Destek Seviyesi (SLA): Mesai İçi Standart / Öncelikli / Kurumsal 7x24",
-    "desc": "İlk yanıt süreleri, istisnalar ve Hizmet Kredisi tavanı EK-4 ve Madde 7’de tanımlanır.",
+    "title": "Destek Seviyesi: Mesai İçi Standart / Öncelikli / Kurumsal 7x24",
+    "desc": "İlk yanıt süreleri, istisnalar ve Hizmet Kredisi tavanı ek modüller ve Madde 7’de tanımlanır.",
     "release": "Faz 1",
-    "dep": "Detay: EK-4",
+    "dep": "Detay: ek modüller",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "09",
     "domainTitle": "RAPORLAMA / BI, İLETİŞİM KANALLARI, API & PROFESYONEL HİZMETLER",
     "subfolderCode": "09.03",
-    "subfolderTitle": "Profesyonel Hizmetler & Destek SLA (Bedeller EK-4’te Netleşir)"
+    "subfolderTitle": "Profesyonel Hizmetler & Destek SLA"
   },
   {
     "code": "10.01.01",
@@ -1785,7 +1785,7 @@ export const ALL_CAPABILITIES = [
   },
   {
     "code": "10.01.02",
-    "title": "Harici Firmalar İçin Tek Tıkla UBL-TR İçe Aktarım & Ağ Daveti",
+    "title": "Harici Firmalar İçin Tek Tıkla standart e-Fatura İçe Aktarım & Ağ Daveti",
     "desc": "KORVEN kullanmayan karşı tarafa giden teklif/fatura linklerinde ücretsiz hesapla otomatik belge içe aktarım daveti sunar.",
     "release": "Faz 3",
     "dep": "Gerektirir: 10.01.01",
@@ -1797,19 +1797,19 @@ export const ALL_CAPABILITIES = [
   },
   {
     "code": "10.02.01",
-    "title": "T-90 Gün Gecikmeli K-Anonim Sektör Kıyaslama Aynası (Opt-In)",
-    "desc": "En az 15 bağımsız tüzel kişiden (hiçbirinin payı >%25 olmadan, şahıs şirketleri/fiyat/kâr marjı hariç) toplulaştırılmış tahsilat süresi ve stok devir hızı kıyaslaması.",
+    "title": "T-90 Gün Gecikmeli K-Anonim Sektör Kıyaslama Aynası",
+    "desc": "En az 15 bağımsız tüzel kişiden toplulaştırılmış tahsilat süresi ve stok devir hızı kıyaslaması.",
     "release": "Faz 3",
     "dep": "Opt-In + ≥1.000 Firma",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "10",
     "domainTitle": "KORVEN B2B TİCARET AĞI & K-ANONİM SEKTÖR AYNASI [Faz 3 — Ön Talep]",
     "subfolderCode": "10.02",
-    "subfolderTitle": "4054 & KVKK Uyumlu K-Anonim Sektör Aynası (≥1.000 Tüzel Kişi Eşiği)"
+    "subfolderTitle": "4054 & KVKK Uyumlu K-Anonim Sektör Aynası"
   },
   {
     "code": "11.01.01",
-    "title": "Kurumsal Tek Oturum Açma (SSO: SAML 2.0 / OIDC / Azure AD / Google) & SCIM",
+    "title": "Kurumsal Tek Oturum Açma & SCIM",
     "desc": "Mevcut kurumsal dizinle tek tık giriş ve işe giriş/çıkışta otomatik hesap açma/kapama.",
     "release": "Faz 2",
     "dep": "Opsiyonel",
@@ -1821,7 +1821,7 @@ export const ALL_CAPABILITIES = [
   },
   {
     "code": "11.01.02",
-    "title": "Veri Sızıntısı Önleme (DLP): Dinamik Kullanıcı/IP Filigranı & Toplu İhracat Onayı",
+    "title": "Veri Sızıntısı Önleme: Dinamik Kullanıcı/IP Filigranı & Toplu İhracat Onayı",
     "desc": "Müşteri/fiyat/maaş listelerinde kullanıcı+IP filigranı basar; toplu Excel/CSV dışa aktarımını yönetici onayına bağlayarak sızıntıyı caydırır ve izler.",
     "release": "Faz 2",
     "dep": "Opsiyonel",
@@ -1833,7 +1833,7 @@ export const ALL_CAPABILITIES = [
   },
   {
     "code": "11.01.03",
-    "title": "Kritik İşlemde Adım Yükseltme (Step-Up MFA) & Çift Yetkili (4-Göz / Maker-Checker)",
+    "title": "Kritik İşlemde Adım Yükseltme & Çift Yetkili",
     "desc": "Tedarikçi IBAN değişikliği, yüksek tutarlı ödeme veya dönem kilidi açmada taze MFA ve ikinci yönetici onayı zorunlu kılar.",
     "release": "Faz 2",
     "dep": "Opsiyonel",
@@ -1845,31 +1845,31 @@ export const ALL_CAPABILITIES = [
   },
   {
     "code": "11.02.01",
-    "title": "Müşteri Yönetimli Şifreleme Anahtarı (BYOK / CMEK) & Kriptografik İmha",
-    "desc": "Dedicated DB üzerinde müşterinin kendi KMS/HSM anahtarını bağlamasını sağlar; anahtar iptalinde bulut verisi kriptografik olarak kapanır (Edge kutularda ilk bağlantıda/lease bitiminde etkili olur).",
+    "title": "Müşteri Yönetimli Şifreleme Anahtarı & Kriptografik İmha",
+    "desc": "Dedicated DB üzerinde müşterinin kendi KMS/HSM anahtarını bağlamasını sağlar; anahtar iptalinde bulut verisi kriptografik olarak kapanır.",
     "release": "Faz 3",
     "dep": "Gerektirir: 00.07.01",
     "price": "Sabit Aylık Eklenti",
     "domainCode": "11",
     "domainTitle": "KURUMSAL İLERİ GÜVENLİK, KRİPTOGRAFİ, SIEM & KVKK ARAÇLARI",
     "subfolderCode": "11.02",
-    "subfolderTitle": "Kurumsal Anahtar (BYOK), Resmi 5651 Zaman Damgası & SIEM"
+    "subfolderTitle": "Kurumsal Anahtar, Resmi 5651 Zaman Damgası & SIEM"
   },
   {
     "code": "11.02.02",
-    "title": "BTK Lisanslı ESHS Resmi Zaman Damgası Entegrasyonu (5070 / 5651)",
-    "desc": "Periyodik Merkle denetim köklerinin ve kritik sözleşme/mutabakatların BTK yetkili ESHS (KamuSM/Türktrust vb.) ile nitelikli zaman damgasıyla mühürlenmesi.",
+    "title": "BTK Lisanslı ESHS Resmi Zaman Damgası Entegrasyonu",
+    "desc": "Periyodik bütünlük zinciri denetim köklerinin ve kritik sözleşme/mutabakatların BTK yetkili ESHS ile nitelikli zaman damgasıyla mühürlenmesi.",
     "release": "Faz 2",
     "dep": "Opsiyonel",
     "price": "Kullanım / Proje / Donanım",
     "domainCode": "11",
     "domainTitle": "KURUMSAL İLERİ GÜVENLİK, KRİPTOGRAFİ, SIEM & KVKK ARAÇLARI",
     "subfolderCode": "11.02",
-    "subfolderTitle": "Kurumsal Anahtar (BYOK), Resmi 5651 Zaman Damgası & SIEM"
+    "subfolderTitle": "Kurumsal Anahtar, Resmi 5651 Zaman Damgası & SIEM"
   },
   {
     "code": "11.02.03",
-    "title": "Kurumsal SOC / SIEM (Syslog / CEF) Canlı Güvenlik Log Akışı & Anomali Alarmları",
+    "title": "Kurumsal SOC / SIEM Canlı Güvenlik Log Akışı & Anomali Alarmları",
     "desc": "SEV1–SEV4 güvenlik olaylarını ve yetki/oturum loglarını kurumun kendi SIEM sistemine gerçek zamanlı aktarır.",
     "release": "Faz 2",
     "dep": "Opsiyonel",
@@ -1877,7 +1877,7 @@ export const ALL_CAPABILITIES = [
     "domainCode": "11",
     "domainTitle": "KURUMSAL İLERİ GÜVENLİK, KRİPTOGRAFİ, SIEM & KVKK ARAÇLARI",
     "subfolderCode": "11.02",
-    "subfolderTitle": "Kurumsal Anahtar (BYOK), Resmi 5651 Zaman Damgası & SIEM"
+    "subfolderTitle": "Kurumsal Anahtar, Resmi 5651 Zaman Damgası & SIEM"
   },
   {
     "code": "11.03.01",
@@ -1893,7 +1893,7 @@ export const ALL_CAPABILITIES = [
   },
   {
     "code": "11.03.02",
-    "title": "İlgili Kişi Başvuru Portalı (KVKK m.11), VERBİS Envanter Taslağı & 6 Aylık İmha",
+    "title": "İlgili Kişi Başvuru Portalı, VERBİS Envanter Taslağı & 6 Aylık İmha",
     "desc": "30 günlük m.11 başvuru SLA’sını yönetir, VERBİS veri envanteri taslağı çıkarır; TTK/VUK mali belgelerini bozmadan seçici anonimleştirme ve 6 aylık resmi İmha Tutanağı üretir.",
     "release": "Faz 2",
     "dep": "Gerektirir: 11.03.01",
@@ -1908,10 +1908,10 @@ export const ALL_CAPABILITIES = [
     "title": "Kuruma Özel İş Kuralı, Hesaplama veya Süreç-Dışı İzole Eklenti",
     "desc": "Yalnızca ilgili kuruma özgü sektörel hesaplama/akışların çekirdek güncellemelerini etkilemeyecek izole eklenti olarak geliştirilmesi.",
     "release": "Faz 1",
-    "dep": "Detay: EK-3",
+    "dep": "Detay: özel eklentiler",
     "price": "Kullanım / Proje / Donanım",
     "domainCode": "99",
-    "domainTitle": "KURUMA ÖZEL İZOLE EKLENTİLER & ENTEGRASYONLAR (EK-3)",
+    "domainTitle": "KURUMA ÖZEL İZOLE EKLENTİLER & ENTEGRASYONLAR",
     "subfolderCode": "99.01",
     "subfolderTitle": "Kuruma Özel Geliştirme, Entegrasyon & Çıktı Talepleri"
   },
@@ -1920,10 +1920,10 @@ export const ALL_CAPABILITIES = [
     "title": "Özel 3. Parti Yazılım, Eski ERP veya Özel Makine Protokolü Adaptörü",
     "desc": "Kurumun mevcut özel yazılımları veya standart dışı üretim/ölçüm makineleriyle çift yönlü izole adaptör geliştirilmesi.",
     "release": "Faz 1",
-    "dep": "Detay: EK-3",
+    "dep": "Detay: özel eklentiler",
     "price": "Kullanım / Proje / Donanım",
     "domainCode": "99",
-    "domainTitle": "KURUMA ÖZEL İZOLE EKLENTİLER & ENTEGRASYONLAR (EK-3)",
+    "domainTitle": "KURUMA ÖZEL İZOLE EKLENTİLER & ENTEGRASYONLAR",
     "subfolderCode": "99.01",
     "subfolderTitle": "Kuruma Özel Geliştirme, Entegrasyon & Çıktı Talepleri"
   },
@@ -1932,10 +1932,10 @@ export const ALL_CAPABILITIES = [
     "title": "Kuruma Özel Matbu Form, Yönetim Raporu veya Resmi Kurum Çıktısı",
     "desc": "Özel baskı şablonları, ihale/denetim çıktıları veya çok dilli kurumsal evrak tasarımları.",
     "release": "Faz 1",
-    "dep": "Detay: EK-3",
+    "dep": "Detay: özel eklentiler",
     "price": "Kullanım / Proje / Donanım",
     "domainCode": "99",
-    "domainTitle": "KURUMA ÖZEL İZOLE EKLENTİLER & ENTEGRASYONLAR (EK-3)",
+    "domainTitle": "KURUMA ÖZEL İZOLE EKLENTİLER & ENTEGRASYONLAR",
     "subfolderCode": "99.01",
     "subfolderTitle": "Kuruma Özel Geliştirme, Entegrasyon & Çıktı Talepleri"
   }
@@ -1945,50 +1945,50 @@ export const ROLES = [
   {
     "id": "YONETICI_CFO",
     "label": "Yönetici / CFO Paneli",
-    "tier": "Tam (1×)",
-    "modules": "Tümü (12 modül + Hesap)",
+    "tier": "Tam Yetki",
+    "modules": "Tümü",
     "summary": "Yönetici Kokpiti, Onay Kuyruğu, Gerçek Kâr ve Nakit, JIT Onayı ve KVKK Kontrolü."
   },
   {
     "id": "BEYAZ_YAKA_OFIS",
     "label": "Beyaz Yaka / Ofis",
-    "tier": "Tam (1×)",
-    "modules": "10 modül (İK ve KVKK hariç)",
-    "summary": "CRM, Akıllı Teklif (taban kâr dahilinde), Sipariş, Pazaryeri ve Raporlama."
+    "tier": "Tam Yetki",
+    "modules": "10 modül",
+    "summary": "CRM, Akıllı Teklif, Sipariş, Pazaryeri ve Raporlama."
   },
   {
     "id": "SATINALMA_TEDARIK",
     "label": "Satın Alma ve Tedarik",
-    "tier": "Tam (1×)",
-    "modules": "Kokpit, Stok, Portallar, AI",
-    "summary": "Satınalma talepleri, tedarikçi RFQ kıyaslama, sipariş, mal kabul ve tedarikçi portalı."
+    "tier": "Tam Yetki",
+    "modules": "Kokpit, Stok, Portallar, yapay zekâ",
+    "summary": "Satınalma talepleri, tedarikçi teklif toplama kıyaslama, sipariş, mal kabul ve tedarikçi portalı."
   },
   {
     "id": "IK_ISG",
     "label": "İnsan Kaynakları ve İSG",
-    "tier": "Tam (1×)",
-    "modules": "Kokpit, İK & İSG, AI, KVKK",
-    "summary": "Özlük, Kart/QR PDKS puantajı, izin/masraf, ziyaretçi nizamiye ve resmi bordro."
+    "tier": "Tam Yetki",
+    "modules": "Kokpit, İK & İSG, yapay zekâ, KVKK",
+    "summary": "Özlük, Kart/QR kartlı ve QR yoklama puantajı, izin/masraf, ziyaretçi nizamiye ve resmi bordro."
   },
   {
     "id": "MAVI_YAKA_SAHA",
     "label": "Mavi Yaka / Üretim ve Depo",
-    "tier": "Operasyonel (0,3×)",
+    "tier": "Operasyonel Yetki",
     "modules": "Stok, Perakende, Üretim, Kutu",
-    "summary": "İş emirleri, depo el terminali barkod, Lot/FEFO, kantar ve VUK 507 kasa."
+    "summary": "İş emirleri, depo el terminali barkod, Lot/son kullanma öncelikli, kantar ve VUK 507 kasa."
   },
   {
     "id": "CALISAN_SELF_SERVIS",
     "label": "Çalışan Self-Servis",
-    "tier": "Self-Servis (0,05×)",
-    "modules": "Kokpit, İK (kendi), Proje",
-    "summary": "İzin/masraf talepleri, kişisel görevler ve sabah özeti (yalnızca kendi kayıtları)."
+    "tier": "Çalışan Öz-Hizmet",
+    "modules": "Kokpit, İK, Proje",
+    "summary": "İzin/masraf talepleri, kişisel görevler ve sabah özeti."
   },
   {
     "id": "HARICI_SMMM",
-    "label": "Mali Müşavir (SMMM)",
-    "tier": "Ücretsiz (0×)",
-    "modules": "Finans, KVKK (sınırlı)",
-    "summary": "3568 uyumlu ücretsiz büro çalışma alanı: TDHP, Mizan, KDV/MUHSGK ve e-Defter."
+    "label": "Mali Müşavir",
+    "tier": "Ücretsiz",
+    "modules": "Finans, KVKK",
+    "summary": "3568 uyumlu ücretsiz büro çalışma alanı: Hesap Planı, Mizan, KDV/MUHSGK ve e-Defter."
   }
 ];

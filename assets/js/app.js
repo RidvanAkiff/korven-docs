@@ -12,25 +12,25 @@ const SCREENSHOTS = [
   { file: 'phase1_live_cockpit.jpg', title: 'Canlı Yönetici Kokpiti', phase: 'f1', phaseLabel: 'Faz 1', desc: 'Günlük nakit akışı, onay kuyruğu ve modül durum özeti.' },
   { file: 'phase1_live_sales.jpg', title: 'Satış, CRM ve Akıllı Teklif', phase: 'f1', phaseLabel: 'Faz 1', desc: 'Fırsat hattı, taban kâr kontrolü ve sipariş dönüşümü.' },
   { file: 'phase1_live_finance.jpg', title: 'Finans, TDHP ve e-Belge', phase: 'f1', phaseLabel: 'Faz 1', desc: 'Çift taraflı yevmiye, GİB 16 haneli seri ve OCR girişi.' },
-  { file: 'phase1_live_hr.jpg', title: 'İK, PDKS ve Özlük Yönetimi', phase: 'f1', phaseLabel: 'Faz 1', desc: 'Biyometri engelli Kart/QR/PIN puantajı, izin ve masraf.' },
-  { file: 'phase1_live_kvkk.jpg', title: 'KVKK, Merkle ve Ed25519 Lisans', phase: 'f1', phaseLabel: 'Faz 1', desc: '145 yetenek durumu, TOTP/Passkey ve zamanlanmış görevler.' },
+  { file: 'phase1_live_hr.jpg', title: 'İK, PDKS ve Özlük Yönetimi', phase: 'f1', phaseLabel: 'Faz 1', desc: 'Biyometri kapalı kart, QR ve PIN yoklama, izin ve masraf.' },
+  { file: 'phase1_live_kvkk.jpg', title: 'KVKK, Merkle ve Ed25519 Lisans', phase: 'f1', phaseLabel: 'Faz 1', desc: 'Özellik durumları, iki adımlı giriş ve zamanlanmış görevler.' },
   { file: 'phase2_live_cockpit.jpg', title: 'Holding Konsolide Kokpit', phase: 'f2', phaseLabel: 'Faz 2', desc: 'Çoklu tüzel kişilik özeti ve canlı denetim bildirim akışı.' },
-  { file: 'phase2_live_finance.jpg', title: 'Hazine, Bütçe ve Vergi Radarı', phase: 'f2', phaseLabel: 'Faz 2', desc: 'What-If nakit simülasyonu, kredi/teminat ve ön kontrol radarı.' },
-  { file: 'phase2_live_industrial.jpg', title: 'MRP, Fason ve Kalite/NCR', phase: 'f2', phaseLabel: 'Faz 2', desc: 'Üretim planlama, malzeme ihtiyaçları ve lot karantina takibi.' },
-  { file: 'phase2_live_edge_secops.jpg', title: 'Kutu S/M, Filo ve SecOps', phase: 'f2', phaseLabel: 'Faz 2', desc: 'Saha cihaz sağlığı, OTA dağıtım ve güvenlik olay izleme.' },
-  { file: 'phase3_live_finance_ifrs.jpg', title: 'VUK + IFRS Paralel Kayıt', phase: 'f3', phaseLabel: 'Faz 3', desc: 'Dönem sonu IFRS düzeltmeleri ve SMMM bordro onay kuyruğu.' },
+  { file: 'phase2_live_finance.jpg', title: 'Hazine, Bütçe ve Vergi Radarı', phase: 'f2', phaseLabel: 'Faz 2', desc: 'Nakit senaryo analizi, kredi, teminat ve vergi ön kontrolü.' },
+  { file: 'phase2_live_industrial.jpg', title: 'Üretim Planlama ve Kalite', phase: 'f2', phaseLabel: 'Faz 2', desc: 'Üretim planlama, malzeme ihtiyaçları ve lot karantina takibi.' },
+  { file: 'phase2_live_edge_secops.jpg', title: 'Korven Kutu ve Cihaz İzleme', phase: 'f2', phaseLabel: 'Faz 2', desc: 'Saha cihaz sağlığı, OTA dağıtım ve güvenlik olay izleme.' },
+  { file: 'phase3_live_finance_ifrs.jpg', title: 'Paralel Muhasebe ve Bordro', phase: 'f3', phaseLabel: 'Faz 3', desc: 'Dönem sonu IFRS düzeltmeleri ve SMMM bordro onay kuyruğu.' },
   { file: 'phase3_live_verticals.jpg', title: '5 Sektörel Dikey Paket', phase: 'f3', phaseLabel: 'Faz 3', desc: 'HoReCa, randevu, mülk/TÜFE, tarım e-müstahsil ve oto servis.' },
   { file: 'phase3_live_hr_gov.jpg', title: 'Bordro, OKR, ISO ve SKDM', phase: 'f3', phaseLabel: 'Faz 3', desc: 'Resmi bordro/MUHSGK, OKR hedefleri, ISO denetimi ve karbon.' },
   { file: 'phase3_live_ai_studio.jpg', title: 'Mini-App Stüdyosu ve Yerel LLM', phase: 'f3', phaseLabel: 'Faz 3', desc: 'Özel iş ekranı tasarımcısı ve hava boşluklu model ayarı.' },
-  { file: 'phase3_live_edge_byok.jpg', title: 'Kutu L-AI, LPR ve BYOK/CMEK', phase: 'f3', phaseLabel: 'Faz 3', desc: 'Kamera/Andon köprüsü, KMS anahtar yönetimi ve kripto-imha.' },
+  { file: 'phase3_live_edge_byok.jpg', title: 'Saha Köprüsü ve Şifreleme', phase: 'f3', phaseLabel: 'Faz 3', desc: 'Kamera/Andon köprüsü, KMS anahtar yönetimi ve kripto-imha.' },
 ];
 
 const HERO_TABS = [
-  { id: 'kokpit', label: 'Kokpit', file: 'phase1_live_cockpit.jpg', captionTitle: 'Kokpit (Faz 1)', captionText: 'Canlı nakit, onay kuyruğu ve genel durum özeti' },
-  { id: 'finans', label: 'Finans & TDHP', file: 'phase1_live_finance.jpg', captionTitle: 'Finans (Faz 1)', captionText: 'Çift taraflı TDHP yevmiye, e-Fatura ve OCR belge akışı' },
-  { id: 'ifrs', label: 'VUK + IFRS', file: 'phase3_live_finance_ifrs.jpg', captionTitle: 'Finans (Faz 3)', captionText: 'Paralel VUK/IFRS defteri ve SMMM bordro onay kuyruğu' },
+  { id: 'kokpit', label: 'Özet', file: 'phase1_live_cockpit.jpg', captionTitle: 'Yönetici Özeti', captionText: 'Canlı nakit, onay kuyruğu ve genel durum özeti' },
+  { id: 'finans', label: 'Finans', file: 'phase1_live_finance.jpg', captionTitle: 'Finans & e-Belge', captionText: 'Çift taraflı TDHP yevmiye, e-Fatura ve OCR belge akışı' },
+  { id: 'ifrs', label: 'Raporlama', file: 'phase3_live_finance_ifrs.jpg', captionTitle: 'Paralel Muhasebe', captionText: 'Paralel VUK/IFRS defteri ve SMMM bordro onay kuyruğu' },
   { id: 'kvkk', label: 'KVKK & Lisans', file: 'phase1_live_kvkk.jpg', captionTitle: 'KVKK & Ayar', captionText: 'Ed25519 lisans manifestosu, Merkle mühür ve MFA yönetimi' },
-  { id: 'byok', label: 'Kutu L-AI & BYOK', file: 'phase3_live_edge_byok.jpg', captionTitle: 'Kutu / OT (Faz 3)', captionText: 'Saha cihaz filosu, LPR/Andon ve BYOK anahtar kontrolü' },
+  { id: 'byok', label: 'Korven Kutu', file: 'phase3_live_edge_byok.jpg', captionTitle: 'Korven Kutu & Saha', captionText: 'Saha cihaz filosu, LPR/Andon ve BYOK anahtar kontrolü' },
 ];
 
 const MODULES = [
@@ -41,8 +41,8 @@ const MODULES = [
     summary: 'Günlük nakit, onay kuyruğu, cari 360° rehberi ve çoklu şirket konsolidasyonunu tek merkezde toplar.',
     f1: 'Canlı yönetici kokpiti, günlük özet, cari rehber ve çoklu tüzel kişilikler arası geçiş.',
     f2: 'Grup içi elemeli konsolide nakit/bilanço, What-If etki simülasyonu ve mobil Passkey onayı.',
-    f3: 'İzole kum alanı (sandbox), beyaz etiket ve kurumsal yönetim kurulu raporları.',
-    roles: 'Yönetici/CFO, Beyaz Yaka, Satın Alma, İK & İSG, Çalışan Self-Servis',
+    f3: 'İzole deneme ortamı, beyaz etiket ve kurumsal yönetim kurulu raporları.',
+    roles: 'Yönetici, Ofis ve Satış, Satın Alma, İK ve İSG, Çalışan Öz-Hizmet',
     shot: 'phase2_live_cockpit.jpg',
     shotAlt: 'Holding konsolide kokpit ekranı',
   },
@@ -74,11 +74,11 @@ const MODULES = [
     id: 'finans',
     name: 'Finans ve Muhasebe',
     count: '03.01–04',
-    summary: 'Değiştirilemez çift taraflı TDHP yevmiye, 16 haneli GİB e-Belge, banka mutabakatı ve hazine yönetimidir.',
-    f1: 'TDHP yevmiye, mizan, KDV1/KDV2/MUHSGK, 16 haneli e-Fatura/e-Arşiv, çek/senet ve MSSQL göç.',
-    f2: 'Hazine, kredi/teminat, bütçe, ISO 20022 camt.053/MT940 banka ekstresi ve vergi radarı.',
-    f3: 'VUK + IFRS paralel defteri, XBRL-GL e-Defter/Berat ve SMMM Maker-Checker onayı.',
-    roles: 'Yönetici/CFO, Beyaz Yaka, Mali Müşavir (SMMM — 0×)',
+    summary: 'Değiştirilemez çift taraflı hesap planı yevmiye, e-Belge, banka mutabakatı ve hazine yönetimidir.',
+    f1: 'Hesap planı yevmiye, mizan, KDV1/KDV2/MUHSGK, e-Fatura/e-Arşiv, çek/senet ve veri aktarımı.',
+    f2: 'Hazine, kredi/teminat, bütçe, otomatik banka ekstresi aktarımı ve vergi radarı.',
+    f3: 'Yerel ve uluslararası paralel muhasebe defteri, e-Defter/Berat ve mali müşavir onay akışı.',
+    roles: 'Yönetici, Ofis ve Satış, Mali Müşavir',
     shot: 'phase3_live_finance_ifrs.jpg',
     shotAlt: 'Finans VUK ve IFRS ekranı',
   },
@@ -89,7 +89,7 @@ const MODULES = [
     summary: 'Mağaza kasası, pazaryeri entegrasyonları, sadakat programları ve çevrimdışı satış sürekliliğini sağlar.',
     f1: 'Sipariş eşleştirme, temel VUK 507 kasa akışı ve pazaryeri stok senkronizasyonu.',
     f2: 'Offline POS, sadakat/hediye çeki, kampanya kuralları ve iyzico/PayTR/Param webhook.',
-    f3: 'Çoklu şube dikey POS akışları (HoReCa masa/KDS bağlantısı).',
+    f3: 'Çoklu şube dikey satış noktası ve restoran mutfak akışları.',
     roles: 'Yönetici/CFO, Beyaz Yaka, Mavi Yaka',
     shot: 'phase2_live_finance.jpg',
     shotAlt: 'Hazine ve tahsilat ekranı',
@@ -99,9 +99,9 @@ const MODULES = [
     name: 'Üretim, MRP ve Sektörler',
     count: '05.01–08',
     summary: 'Ürün ağacından iş emrine, kalite kontrolünden 5 dikey sektör paketine kadar üretim operasyonunu yönetir.',
-    f1: 'BOM ürün ağacı, iş emri, fire kaydı ve geri düşüm (backflush) maliyet hesabı.',
-    f2: 'MRP malzeme planlama, fason takip, kapasite, maliyet sapması ve kalite/NCR karantinası.',
-    f3: 'HoReCa/KDS, randevu, mülk/TÜFE, tarım e-müstahsil ve oto servis dikey şablonları.',
+    f1: 'Ürün reçetesi, iş emri, fire kaydı ve otomatik hammadde düşümlü maliyet hesabı.',
+    f2: 'Malzeme ihtiyaç planlama, fason takip, kapasite, maliyet sapması ve kalite karantinası.',
+    f3: 'Restoran, randevu, mülk ve kira, tarım ve oto servis dikey şablonları.',
     roles: 'Yönetici/CFO, Beyaz Yaka, Mavi Yaka',
     shot: 'phase3_live_verticals.jpg',
     shotAlt: 'Sektörel dikey paketler ekranı',
@@ -110,11 +110,11 @@ const MODULES = [
     id: 'proje',
     name: 'Proje, Görev ve Hakediş',
     count: '05.03',
-    summary: 'İş kırılım yapısı (WBS), zaman/maliyet kaydı, saha görevleri ve taşeron hakedişlerini izler.',
+    summary: 'İş kırılım planı, zaman/maliyet kaydı, saha görevleri ve taşeron hakedişlerini izler.',
     f1: 'Proje tanımlama, görev atama, kişisel iş listesi ve temel süre takibi.',
     f2: 'WBS aşamaları, taşeron/müşteri hakediş dosyaları ve bütçe gerçekleşme farkları.',
     f3: 'Kurumsal KPI/OKR hedefleriyle otomatik proje ilerleme senkronizasyonu.',
-    roles: 'Yönetici/CFO, Beyaz Yaka, Çalışan Self-Servis',
+    roles: 'Yönetici, Ofis ve Satış, Çalışan Öz-Hizmet',
     shot: 'phase2_live_industrial.jpg',
     shotAlt: 'Proje ve endüstriyel takip ekranı',
   },
@@ -123,10 +123,10 @@ const MODULES = [
     name: 'İK, İSG ve Bordro',
     count: '06.01–08',
     summary: 'Özlük dosyasından biyometri yasaklı Kart/QR PDKS puantajına, EDYS/KEP ve 2026 bordroya kadar uzanır.',
-    f1: 'Özlük, izin, vardiya, Kart/QR/PIN PDKS, self-servis masraf/izin ve devir-teslim.',
+    f1: 'Özlük, izin, vardiya, kartlı ve QR yoklama, çalışan masraf/izin talebi ve devir-teslim.',
     f2: 'EDYS/e-İmza/KEP, şirket wiki/SOP, zimmet/filo, İSG, nizamiye ziyaretçi ve işe alım.',
     f3: '2026 kümülatif TR bordro, MUHSGK XML, OKR, ISO 9001/27001, SKDM ve hukuk/YK defteri.',
-    roles: 'Yönetici/CFO, İK & İSG, Çalışan Self-Servis',
+    roles: 'Yönetici, İK ve İSG, Çalışan Öz-Hizmet',
     shot: 'phase3_live_hr_gov.jpg',
     shotAlt: 'İK, bordro, OKR ve yönetişim ekranı',
   },
@@ -135,9 +135,9 @@ const MODULES = [
     name: 'Korven Yardımcı Zekâ ve Stüdyo',
     count: '07.01–04',
     summary: 'İzole Python yan servisi üzerinden PII maskeli özet, Tesseract OCR ve özel mini-app tasarımı sunar.',
-    f1: 'Ekran farkında yardımcı asistan, insan onaylı (HITL) taslak üretimi ve kredi takibi.',
-    f2: 'Tesseract (tur+eng) belge OCR, sesli komut taslağı, sözleşme özeti ve kaçak radarı.',
-    f3: 'Mini-App Stüdyosu (DRAFT kilitli) ve hava boşluklu yerel LLM (Ollama) desteği.',
+    f1: 'Ekran farkında yardımcı asistan, insan onaylı taslak üretimi ve kredi takibi.',
+    f2: 'Türkçe ve İngilizce belge okuma, sesli komut taslağı, sözleşme özeti ve kaçak radarı.',
+    f3: 'Özel ekran tasarımcısı ve internetsiz yerel yapay zekâ desteği.',
     roles: 'Yönetici/CFO, Beyaz Yaka, Satın Alma, İK & İSG',
     shot: 'phase3_live_ai_studio.jpg',
     shotAlt: 'Mini-App Stüdyosu ve yerel model ekranı',
@@ -174,7 +174,7 @@ const MODULES = [
     f1: 'Ed25519 manifesto, JSON/CSV/SQL veri ihracı, JIT destek kilidi, Panik Kilidi ve TOTP/Passkey.',
     f2: 'VERBİS envanteri, API anahtar kapsamları, SSRF korumalı webhook ve KVKK m.11 imha.',
     f3: 'BYOK/CMEK kripto-imha, Geo-DR hazırlığı ve RFC-3161 zaman damgası entegrasyonu.',
-    roles: 'Yönetici/CFO, İK & İSG, Mali Müşavir (sınırlı)',
+    roles: 'Yönetici, İK & İSG, Mali Müşavir',
     shot: 'phase1_live_kvkk.jpg',
     shotAlt: 'KVKK ve imzalı lisans manifestosu ekranı',
   },
@@ -626,9 +626,9 @@ catTab145?.addEventListener('click', () => switchCatTab('145'));
 
 const capDomainEl = document.getElementById('cap-domain');
 capDomainEl.innerHTML =
-  '<option value="ALL">Tüm alanlar (13 alan)</option>' +
+  '<option value="ALL">Tüm alanlar</option>' +
   DOMAIN_INDEX.map(
-    (d) => `<option value="${esc(d.code)}">${esc(d.code)} — ${esc(d.title)} (${d.count})</option>`,
+    (d) => `<option value="${esc(d.code)}">${esc(d.code)} — ${esc(d.title)} · ${d.count}</option>`,
   ).join('');
 
 const capSearchEl = document.getElementById('cap-search');
@@ -649,7 +649,7 @@ function renderCapabilities() {
     return true;
   });
 
-  capCountEl.textContent = `${rows.length} yetenek gösteriliyor (toplam 145).`;
+  capCountEl.textContent = `${rows.length} özellik listeleniyor · Toplam 145`;
   if (rows.length === 0) {
     capTbodyEl.innerHTML = '<tr><td colspan="5" class="muted-cell" style="text-align:center;padding:24px;">Seçili filtreye uygun yetenek bulunamadı.</td></tr>';
     return;
@@ -728,7 +728,7 @@ let currentLbIndex = 0;
 function showLightboxSlide(index) {
   currentLbIndex = (index + SCREENSHOTS.length) % SCREENSHOTS.length;
   const s = SCREENSHOTS[currentLbIndex];
-  lbTitle.textContent = `${s.title} (${s.phaseLabel})`;
+  lbTitle.textContent = `${s.title} · ${s.phaseLabel}`;
   lbImg.src = `./assets/screenshots/${s.file}`;
   lbImg.alt = s.title;
   lbDesc.textContent = s.desc;
@@ -809,11 +809,11 @@ lbModal?.addEventListener('click', (e) => {
 /* Reports Archive & Markdown Preview Modal */
 document.getElementById('bundle-title').textContent = BUNDLE_INFO.title;
 document.getElementById('bundle-meta').textContent =
-  `${BUNDLE_INFO.count} rapor (3 DOCX + 4 Markdown) tek ZIP arşivinde paketlenmiştir. Sıkıştırılmış boyut: ${BUNDLE_INFO.sizeLabel} (açık: ${BUNDLE_INFO.uncompressedLabel}).`;
+  `${BUNDLE_INFO.count} kurumsal rapor tek ZIP arşivinde paketlenmiştir. Boyut: ${BUNDLE_INFO.sizeLabel}.`;
 const bundleDl = document.getElementById('bundle-download');
 bundleDl.href = BUNDLE_INFO.href;
 bundleDl.setAttribute('download', BUNDLE_INFO.file);
-bundleDl.textContent = `Tüm Raporları İndir (${BUNDLE_INFO.sizeLabel})`;
+bundleDl.textContent = `Tüm Raporları İndir · ${BUNDLE_INFO.sizeLabel}`;
 
 const reportListEl = document.getElementById('report-list');
 let activeReportCat = 'ALL';

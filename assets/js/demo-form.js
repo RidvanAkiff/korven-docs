@@ -33,7 +33,7 @@ function validatePayload(payload) {
     return 'Telefon numarası en fazla 40 karakter olabilir.';
   }
   if (!payload.company_name || payload.company_name.length > 160) {
-    return 'Lütfen şirket adını girin (en fazla 160 karakter).';
+    return 'Lütfen şirket adını girin; en fazla 160 karakter olmalıdır.';
   }
   if (!ALLOWED_SIZES.has(payload.company_size)) {
     return 'Geçersiz çalışan sayısı seçimi.';
@@ -97,7 +97,7 @@ if (form && submitBtn && statusEl) {
       }
 
       if (response.status === 201 && data && typeof data.id !== 'undefined') {
-        setStatus(statusEl, `Talebiniz alındı (#${data.id}). Teşekkür ederiz.`, 'success');
+        setStatus(statusEl, `Talebiniz alındı. Kayıt numaranız: #${data.id}. Teşekkür ederiz.`, 'success');
         form.reset();
         return;
       }
