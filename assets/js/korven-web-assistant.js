@@ -218,6 +218,80 @@ function answerPublicQuestion(rawInput) {
   };
 }
 
+const ALLOWED_SECTION_IDS = new Set(['mimari', 'moduller', 'katalog', 'ekranlar', 'demo', 'raporlar']);
+
+function maskPublicPii(text) {
+  return String(text || '')
+    .replace(/\bTR(?:[\s._-]?\d){24}\b/gi, '[IBAN_MASKELI]')
+    .replace(/[\w.%+-]+@[\w.-]+\.[A-Za-z]{2,}/g, '[EPOSTA_MASKELI]')
+    .replace(/(?<!\d)(?:(?:\+|00)?90[\s.-]*|0[\s.-]*)?\(?(?:5\d{2}|2\d{2}|3\d{2}|4\d{2}|850)\)?[\s.-]*\d{3}[\s.-]*\d{2}[\s.-]*\d{2}(?!\d)/g, '[TEL_MASKELI]')
+    .replace(/(?<!\d)[1-9]\d{10}(?!\d)/g, '[TCKN_MASKELI]');
+}
+
+function isAllowedRemoteEndpoint(endpoint) {
+  const raw = String(endpoint || '').trim();
+  if (!raw) return false;
+  if (raw.startsWith('/api/')) return true;
+  try {
+    const parsed = new URL(raw);
+    return parsed.protocol === 'https:' && !parsed.username && !parsed.password;
+  } catch {
+    return false;
+  }
+}
+
+function createAssistantTransport(rawConfig) {
+  const cfg = {
+    mode: rawConfig && rawConfig.mode === 'remote' ? 'remote' : 'static',
+    remoteEndpoint: rawConfig && typeof rawConfig.remoteEndpoint === 'string' ? rawConfig.remoteEndpoint.trim() : '',
+    timeoutMs:
+      rawConfig && Number.isFinite(Number(rawConfig.timeoutMs))
+        ? Math.min(10000, Math.max(1000, Number(rawConfig.timeoutMs)))
+        : 4500,
+  };
+
+  return {
+    mode: cfg.mode,
+    async ask(rawInput) {
+      const localResult = answerPublicQuestion(rawInput);
+      if (localResult.blocked || cfg.mode !== 'remote' || !isAllowedRemoteEndpoint(cfg.remoteEndpoint)) {
+        return { ...localResult, source: 'static' };
+      }
+
+      const maskedQuestion = maskPublicPii(String(rawInput || '').trim().slice(0, 500));
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), cfg.timeoutMs);
+      try {
+        const res = await fetch(cfg.remoteEndpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ question: maskedQuestion }),
+          signal: controller.signal,
+        });
+        if (!res.ok) return { ...localResult, source: 'static-fallback' };
+        const data = await res.json();
+        if (!data || typeof data.reply !== 'string' || !data.reply.trim()) {
+          return { ...localResult, source: 'static-fallback' };
+        }
+        const safeSection =
+          typeof data.sectionId === 'string' && ALLOWED_SECTION_IDS.has(data.sectionId) ? data.sectionId : '';
+        return {
+          reply: maskPublicPii(data.reply.trim().slice(0, 900)),
+          sectionId: safeSection,
+          sectionLabel: safeSection && typeof data.sectionLabel === 'string' ? data.sectionLabel.slice(0, 48) : '',
+          fillDemo: Boolean(data.fillDemo),
+          demoNote: maskedQuestion,
+          source: 'remote',
+        };
+      } catch {
+        return { ...localResult, source: 'static-fallback' };
+      } finally {
+        clearTimeout(timer);
+      }
+    },
+  };
+}
+
 function prefillDemoForm({ size, interest, note }) {
   const form = document.getElementById('demo-form');
   const section = document.getElementById('demo');
@@ -234,12 +308,7 @@ function prefillDemoForm({ size, interest, note }) {
   if (note) {
     const ta = form.querySelector('[name="notes"]');
     if (ta && !ta.value.trim()) {
-      const maskedNote = String(note)
-        .replace(/\bTR(?:[\s._-]?\d){24}\b/gi, '[IBAN_MASKELI]')
-        .replace(/[\w.%+-]+@[\w.-]+\.[A-Za-z]{2,}/g, '[EPOSTA_MASKELI]')
-        .replace(/(?<!\d)(?:(?:\+|00)?90[\s.-]*|0[\s.-]*)?\(?(?:5\d{2}|2\d{2}|3\d{2}|4\d{2}|850)\)?[\s.-]*\d{3}[\s.-]*\d{2}[\s.-]*\d{2}(?!\d)/g, '[TEL_MASKELI]')
-        .replace(/(?<!\d)[1-9]\d{10}(?!\d)/g, '[TCKN_MASKELI]');
-      ta.value = `Yardımcı üzerinden not: ${maskedNote.slice(0, 300)}`;
+      ta.value = `Yardımcı üzerinden not: ${maskPublicPii(note).slice(0, 300)}`;
     }
   }
   const nameInput = form.querySelector('[name="full_name"]');
@@ -354,12 +423,20 @@ function mountWebAssistant() {
     body.scrollTop = body.scrollHeight;
   }
 
-  function handleAsk(questionText) {
+  const transport = createAssistantTransport(
+    typeof window !== 'undefined' ? window.KORVEN_ASSISTANT_CONFIG : undefined,
+  );
+  let requestSeq = 0;
+
+  async function handleAsk(questionText) {
     const q = String(questionText || '').trim();
     if (!q) return;
     addMessage('user', q);
-    const ans = answerPublicQuestion(q);
-    addMessage('assistant', ans.reply, ans);
+    const seq = ++requestSeq;
+    const ans = await transport.ask(q);
+    if (seq === requestSeq) {
+      addMessage('assistant', ans.reply, ans);
+    }
   }
 
   for (const qp of QUICK_PROMPTS) {
